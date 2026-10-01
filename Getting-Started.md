@@ -24,13 +24,13 @@ There are no wild crops in Tasty Vanilla. Your first seeds and vegetables come f
 - **Shipwrecks.** The supply chest can hold any of the eight crops (lettuce as seeds).
 - **The Wandering Trader.** He can sell something to plant for every crop (seeds for chili, tomato and lettuce), and every berry, for 1 Emerald each.
 
-Once you have one of a crop, you can grow as many as you like: see [[Crops|Crops]] for how each one is planted.
+Once you have one of a crop, you can grow as many as you like: see [Farming](Farming) for how each one is planted.
 
 ## Exploring the land
 
-Keep an eye out for **berry bushes**. Eight new kinds grow wild in many biomes, from plains and forests to snowy plains and badlands, already ripe, just like vanilla Sweet Berry bushes. Pick them with right-click, then plant the berries to grow your own. They scratch you when you walk through them, so mind your step. [[Berries and Jams|Berries-and-Jams]] lists where each one grows.
+Keep an eye out for **berry bushes**. Eight new kinds grow wild in many biomes, from plains and forests to snowy plains and badlands, already ripe, just like vanilla Sweet Berry bushes. Pick them with right-click, then plant the berries to grow your own. They scratch you when you walk through them, so mind your step. [Farming](Farming) lists where each one grows.
 
-Many more mobs now drop meat too: foxes, wolves, goats, horses, camels, llamas, bears, turtles, squid, dolphins, the sniffer and more. See [[Meat and Drops|Meat-and-Drops]].
+Many more mobs now drop meat too: foxes, wolves, goats, horses, camels, llamas, bears, turtles, squid, dolphins, the sniffer and more. See [Loot](Loot) and the [Food](Food) page.
 
 ## Your first farm
 
@@ -51,7 +51,7 @@ Bread in Tasty Vanilla starts with four basic ingredients:
 3. **Yeast:** a Mushroom, Sugar and seeds (Wheat, Beetroot, Melon, Pumpkin, Tomato, Lettuce or Chili) make 3 Yeast.
 4. **Butter:** a Milk Bucket and Salt make 3 Butter.
 
-Mix Flour with water or milk and the other ingredients to make a **dough**, then bake the dough in a furnace or smoker. Don't eat dough raw: it doesn't fill you up, and it will likely make you feel sick. Every dough and bread is on the [[Baking|Baking]] page.
+Mix Flour with water or milk and the other ingredients to make a **dough**, then bake the dough in a furnace or smoker. Don't eat dough raw: it doesn't fill you up, and it will likely make you feel sick. Every bread is listed on the [Food](Food) page, and each one has its own page with its dough, such as [Bagel](Bagel).
 
 ## Jams
 
@@ -64,10 +64,10 @@ Most meals are simply crafted. Bowl meals stack up to 16, and you get the bowl b
 - **Salad:** Bowl, Lettuce, Carrot and Tomato.
 - **Tomato Soup:** Bowl, Tomato and Salt.
 - **Wrap:** any cooked meat, Tomato, Lettuce and a Flatbread.
-- **Pies:** an Egg, Sugar or Salt, a filling, and often Butter. There are fifteen of them on the [[Pies|Pies]] page.
+- **Pies:** an Egg, Sugar or Salt, a filling, and often Butter. There are fifteen of them, all listed on the [Food](Food) page.
 
 ## Making a living
 
-Villagers love the new produce. Farmers buy the eight crops at their first level, butchers buy many of the new meats and berries, fishermen buy turtle, dolphin, squid, axolotl and nautilus, and clerics buy Frog Legs, Cat Eyes, Bat Wings and Allay Wings. See [[Villager Trades|Villager-Trades]].
+Villagers love the new produce. Farmers buy the eight crops at their first level, butchers buy many of the new meats and berries, fishermen buy turtle, dolphin, squid, axolotl and nautilus, and clerics buy Frog Legs, Cat Eyes, Bat Wings and Allay Wings. See [Villager Trades](Trading).
 
 Happy cooking!

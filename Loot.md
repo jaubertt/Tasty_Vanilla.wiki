@@ -1,87 +1,71 @@
-Tasty Vanilla adds food to some vanilla chests. Its items are **added** to each chest's vanilla loot, so these chests can still hold everything they did before, although each vanilla item shows up a little less often.
+## Generated loot
 
-*Weight* tells you how likely an item is compared to the other items in the same chest: the higher the weight, the more often it shows up.
+Tasty Vanilla adds food to some vanilla chests. Its items are added to the chest's vanilla loot, so the chests can still hold everything they did before, but with more items to pick from, each vanilla item shows up less often. Village butcher chests also get vanilla Raw Chicken and Raw Rabbit (1-3 each), and village fisher chests get extra Raw Cod and Raw Salmon.
 
-## Chests
+*Chance* is the chance of finding at least one in a newly generated chest, worked out from the vanilla 26.2 loot tables plus the mod's entries.
 
-### Village butcher
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Structure | Container | Quantity | Chance |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_horse.png" width="32" alt="Raw Horse" title="tastyvanilla:raw_meat_horse"> | **[Raw Horse](Raw-Horse)** | Village | Butcher's chest | 1-3 | 18.7% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bear.png" width="32" alt="Raw Bear" title="tastyvanilla:raw_meat_bear"> | **[Raw Bear](Raw-Bear)** | Village | Butcher's chest | 1-3 | 18.7% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_wolf.png" width="32" alt="Raw Wolf" title="tastyvanilla:raw_meat_wolf"> | **[Raw Wolf](Raw-Wolf)** | Village | Butcher's chest | 1-3 | 12.8% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_fox.png" width="32" alt="Raw Fox" title="tastyvanilla:raw_meat_fox"> | **[Raw Fox](Raw-Fox)** | Village | Butcher's chest | 1-3 | 12.8% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_frog.png" width="32" alt="Frog Legs" title="tastyvanilla:raw_meat_frog"> | **[Frog Legs](Frog-Legs)** | Village | Temple chest | 1-2 | 21.5% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bat.png" width="32" alt="Bat Wings" title="tastyvanilla:raw_meat_bat"> | **[Bat Wings](Bat-Wings)** | Village | Temple chest | 1-2 | 21.5% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="32" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"> | **[Cat Eye](Cat-Eye)** | Village | Temple chest | 1-2 | 21.5% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_allay.png" width="32" alt="Allay Wings" title="tastyvanilla:raw_meat_allay"> | **[Allay Wings](Allay-Wings)** | Village | Temple chest | 1-2 | 21.5% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_squid.png" width="32" alt="Raw Squid" title="tastyvanilla:raw_meat_squid"> | **[Raw Squid](Raw-Squid)** | Village | Fisher's chest | 1-3 | 46.2% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_turtle.png" width="32" alt="Raw Turtle" title="tastyvanilla:raw_meat_turtle"> | **[Raw Turtle](Raw-Turtle)** | Village | Fisher's chest | 1-3 | 18.3% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_dolphin.png" width="32" alt="Raw Dolphin" title="tastyvanilla:raw_meat_dolphin"> | **[Raw Dolphin](Raw-Dolphin)** | Village | Fisher's chest | 1-3 | 18.3% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="tastyvanilla:chilli"> | **[Chili](Chili)** | Desert village | House chest | 1-7 | 71.7% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_strawberries.png" width="32" alt="Strawberry" title="tastyvanilla:berry_strawberries"> | **[Strawberry](Strawberry)** | Plains village | House chest | 1-7 | 54.1% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="32" alt="Tomato" title="tastyvanilla:tomato"> | **[Tomato](Tomato)** | Plains village | House chest | 1-7 | 54.1% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/lettuce_seeds.png" width="32" alt="Lettuce Seeds" title="tastyvanilla:lettuce_seeds"> | **[Lettuce Seeds](Lettuce)** | Plains village | House chest | 1-7 | 54.1% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/eggplant.png" width="32" alt="Eggplant" title="tastyvanilla:eggplant"> | **[Eggplant](Eggplant)** | Savanna village | House chest | 1-7 | 57.9% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="tastyvanilla:sweet_potato"> | **[Sweet Potato](Sweet-Potato)** | Savanna village | House chest | 1-7 | 57.9% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_white_currant_berries.png" width="32" alt="White Currants" title="tastyvanilla:berry_white_currant_berries"> | **[White Currants](White-Currants)** | Snowy village | House chest | 1-5 | 54.1% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="32" alt="Cabbage" title="tastyvanilla:cabbage"> | **[Cabbage](Cabbage)** | Snowy village | House chest | 1-7 | 54.1% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/onion.png" width="32" alt="Onion" title="tastyvanilla:onion"> | **[Onion](Onion)** | Taiga village | House chest | 1-7 | 49.0% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="tastyvanilla:garlic"> | **[Garlic](Garlic)** | Taiga village | House chest | 1-7 | 49.0% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_blueberries.png" width="32" alt="Blueberries" title="tastyvanilla:berry_blueberries"> | **[Blueberries](Blueberries)** | Taiga village | House chest | 1-7 | 28.3% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_raspberries.png" width="32" alt="Raspberries" title="tastyvanilla:berry_raspberries"> | **[Raspberries](Raspberries)** | Taiga village | House chest | 1-7 | 28.3% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="32" alt="Cabbage" title="tastyvanilla:cabbage"> | **[Cabbage](Cabbage)** | Shipwreck | Supply chest | 2-8 | 25.7% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="tastyvanilla:chilli"> | **[Chili](Chili)** | Shipwreck | Supply chest | 2-8 | 25.7% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/eggplant.png" width="32" alt="Eggplant" title="tastyvanilla:eggplant"> | **[Eggplant](Eggplant)** | Shipwreck | Supply chest | 2-8 | 25.7% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="tastyvanilla:garlic"> | **[Garlic](Garlic)** | Shipwreck | Supply chest | 2-8 | 25.7% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/lettuce_seeds.png" width="32" alt="Lettuce Seeds" title="tastyvanilla:lettuce_seeds"> | **[Lettuce Seeds](Lettuce)** | Shipwreck | Supply chest | 2-8 | 25.7% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/onion.png" width="32" alt="Onion" title="tastyvanilla:onion"> | **[Onion](Onion)** | Shipwreck | Supply chest | 2-8 | 25.7% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="tastyvanilla:sweet_potato"> | **[Sweet Potato](Sweet-Potato)** | Shipwreck | Supply chest | 2-8 | 25.7% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="32" alt="Tomato" title="tastyvanilla:tomato"> | **[Tomato](Tomato)** | Shipwreck | Supply chest | 2-8 | 25.7% |
 
-| Item | Amount | Weight |
-|---|---|---|
-| Raw Chicken (vanilla) | 1-3 | 3 |
-| Raw Rabbit (vanilla) | 1-3 | 3 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_horse.png" width="24" height="24" alt="Raw Horse" title="tastyvanilla:raw_meat_horse"> Raw Horse | 1-3 | 3 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bear.png" width="24" height="24" alt="Raw Bear" title="tastyvanilla:raw_meat_bear"> Raw Bear | 1-3 | 3 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_wolf.png" width="24" height="24" alt="Raw Wolf" title="tastyvanilla:raw_meat_wolf"> Raw Wolf | 1-3 | 2 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_fox.png" width="24" height="24" alt="Raw Fox" title="tastyvanilla:raw_meat_fox"> Raw Fox | 1-3 | 2 |
-### Village temple (cleric)
+## Mob loot
 
-| Item | Amount | Weight |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_frog.png" width="24" height="24" alt="Frog Legs" title="tastyvanilla:raw_meat_frog"> Frog Legs | 1-2 | 1 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bat.png" width="24" height="24" alt="Bat Wings" title="tastyvanilla:raw_meat_bat"> Bat Wings | 1-2 | 1 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="24" height="24" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"> Cat Eye | 1-2 | 1 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_allay.png" width="24" height="24" alt="Allay Wings" title="tastyvanilla:raw_meat_allay"> Allay Wings | 1-2 | 1 |
-### Village fisher
+These drops are added on top of each mob's vanilla drops, except the Mooshroom, which drops Raw Veggie Meat **instead of** Raw Beef. Meat drops cooked if the mob was on fire or killed with Fire Aspect. Bat Wings, Allay Wings and Cat Eye never drop cooked.
 
-| Item | Amount | Weight |
-|---|---|---|
-| Raw Cod (vanilla) | 1-3 | 4 |
-| Raw Salmon (vanilla) | 1-3 | 5 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_squid.png" width="24" height="24" alt="Raw Squid" title="tastyvanilla:raw_meat_squid"> Raw Squid | 1-3 | 6 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_turtle.png" width="24" height="24" alt="Raw Turtle" title="tastyvanilla:raw_meat_turtle"> Raw Turtle | 1-3 | 2 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_dolphin.png" width="24" height="24" alt="Raw Dolphin" title="tastyvanilla:raw_meat_dolphin"> Raw Dolphin | 1-3 | 2 |
-### Desert village house
-
-| Item | Amount | Weight |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="24" height="24" alt="Chili" title="tastyvanilla:chilli"> Chili | 1-7 | 10 |
-### Plains village house
-
-| Item | Amount | Weight |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_strawberries.png" width="24" height="24" alt="Strawberry" title="tastyvanilla:berry_strawberries"> Strawberry | 1-7 | 10 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="24" height="24" alt="Tomato" title="tastyvanilla:tomato"> Tomato | 1-7 | 10 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/lettuce_seeds.png" width="24" height="24" alt="Lettuce Seeds" title="tastyvanilla:lettuce_seeds"> Lettuce Seeds | 1-7 | 10 |
-### Savanna village house
-
-| Item | Amount | Weight |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/eggplant.png" width="24" height="24" alt="Eggplant" title="tastyvanilla:eggplant"> Eggplant | 1-7 | 10 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="24" height="24" alt="Sweet Potato" title="tastyvanilla:sweet_potato"> Sweet Potato | 1-7 | 10 |
-### Snowy village house
-
-| Item | Amount | Weight |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_white_currant_berries.png" width="24" height="24" alt="White Currants" title="tastyvanilla:berry_white_currant_berries"> White Currants | 1-5 | 10 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="24" height="24" alt="Cabbage" title="tastyvanilla:cabbage"> Cabbage | 1-7 | 10 |
-### Taiga village house
-
-| Item | Amount | Weight |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/onion.png" width="24" height="24" alt="Onion" title="tastyvanilla:onion"> Onion | 1-7 | 10 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="24" height="24" alt="Garlic" title="tastyvanilla:garlic"> Garlic | 1-7 | 10 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_blueberries.png" width="24" height="24" alt="Blueberries" title="tastyvanilla:berry_blueberries"> Blueberries | 1-7 | 5 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_raspberries.png" width="24" height="24" alt="Raspberries" title="tastyvanilla:berry_raspberries"> Raspberries | 1-7 | 5 |
-### Shipwreck supply
-
-| Item | Amount | Weight |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="24" height="24" alt="Cabbage" title="tastyvanilla:cabbage"> Cabbage | 2-8 | 6 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="24" height="24" alt="Chili" title="tastyvanilla:chilli"> Chili | 2-8 | 6 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/eggplant.png" width="24" height="24" alt="Eggplant" title="tastyvanilla:eggplant"> Eggplant | 2-8 | 6 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="24" height="24" alt="Garlic" title="tastyvanilla:garlic"> Garlic | 2-8 | 6 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/lettuce_seeds.png" width="24" height="24" alt="Lettuce Seeds" title="tastyvanilla:lettuce_seeds"> Lettuce Seeds | 2-8 | 6 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/onion.png" width="24" height="24" alt="Onion" title="tastyvanilla:onion"> Onion | 2-8 | 6 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="24" height="24" alt="Sweet Potato" title="tastyvanilla:sweet_potato"> Sweet Potato | 2-8 | 6 |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="24" height="24" alt="Tomato" title="tastyvanilla:tomato"> Tomato | 2-8 | 6 |
-
-In the **village fisher** chest, the extra Cod and Salmon are added on top of the vanilla ones.
-
-## Mobs
-
-The new meat and drops from mobs are listed on the [[Meat and Drops|Meat-and-Drops]] page.
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Mob | Drop | Default | Looting I | Looting II | Looting III |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_frog.png" width="32" alt="Frog Legs" title="tastyvanilla:raw_meat_frog"> | Frog | **[Frog Legs](Frog-Legs)** | 1 | 1-2 | 1-3 | 1-4 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_parrot.png" width="32" alt="Raw Parrot" title="tastyvanilla:raw_meat_parrot"> | Parrot | **[Raw Parrot](Raw-Parrot)** | 1 | 1-2 | 1-3 | 1-4 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_axolotl.png" width="32" alt="Raw Axolotl" title="tastyvanilla:raw_meat_axolotl"> | Axolotl | **[Raw Axolotl](Raw-Axolotl)** | 1 | 1-2 | 1-3 | 1-4 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_allay.png" width="32" alt="Allay Wings" title="tastyvanilla:raw_meat_allay"> | Allay | **[Allay Wings](Allay-Wings)** | 1 | 1-2 | 1-3 | 1-4 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bat.png" width="32" alt="Bat Wings" title="tastyvanilla:raw_meat_bat"> | Bat | **[Bat Wings](Bat-Wings)** | 1 | 1-2 | 1-3 | 1-4 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_fox.png" width="32" alt="Raw Fox" title="tastyvanilla:raw_meat_fox"> | Fox | **[Raw Fox](Raw-Fox)** | 1-2 | 1-3 | 1-4 | 1-5 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_wolf.png" width="32" alt="Raw Wolf" title="tastyvanilla:raw_meat_wolf"> | Wolf | **[Raw Wolf](Raw-Wolf)** | 1-2 | 1-3 | 1-4 | 1-5 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_armadillo.png" width="32" alt="Raw Armadillo" title="tastyvanilla:raw_meat_armadillo"> | Armadillo | **[Raw Armadillo](Raw-Armadillo)** | 1-2 | 1-3 | 1-4 | 1-5 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_goat.png" width="32" alt="Raw Goat Chop" title="tastyvanilla:raw_meat_goat"> | Goat | **[Raw Goat Chop](Raw-Goat-Chop)** | 1-2 | 1-3 | 1-4 | 1-5 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_turtle.png" width="32" alt="Raw Turtle" title="tastyvanilla:raw_meat_turtle"> | Turtle | **[Raw Turtle](Raw-Turtle)** | 1-2 | 1-3 | 1-4 | 1-5 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_squid.png" width="32" alt="Raw Squid" title="tastyvanilla:raw_meat_squid"> | Squid, Glow Squid | **[Raw Squid](Raw-Squid)** | 1-2 | 1-3 | 1-4 | 1-5 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_nautilus.png" width="32" alt="Raw Nautilus" title="tastyvanilla:raw_meat_nautilus"> | Nautilus | **[Raw Nautilus](Raw-Nautilus)** | 1-2 | 1-3 | 1-4 | 1-5 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_dolphin.png" width="32" alt="Raw Dolphin" title="tastyvanilla:raw_meat_dolphin"> | Dolphin | **[Raw Dolphin](Raw-Dolphin)** | 1-2 | 1-3 | 1-4 | 1-5 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="32" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"> | Cat, Ocelot | **[Cat Eye](Cat-Eye)** | 0-2 | 0-3 | 0-4 | 0-5 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_horse.png" width="32" alt="Raw Horse" title="tastyvanilla:raw_meat_horse"> | Horse, Donkey, Mule | **[Raw Horse](Raw-Horse)** | 1-3 | 1-4 | 1-5 | 1-6 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_camel.png" width="32" alt="Raw Camel" title="tastyvanilla:raw_meat_camel"> | Camel | **[Raw Camel](Raw-Camel)** | 1-3 | 1-4 | 1-5 | 1-6 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_llama.png" width="32" alt="Raw Llama Chop" title="tastyvanilla:raw_meat_llama"> | Llama, Trader Llama | **[Raw Llama Chop](Raw-Llama-Chop)** | 1-3 | 1-4 | 1-5 | 1-6 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bear.png" width="32" alt="Raw Bear" title="tastyvanilla:raw_meat_bear"> | Polar Bear, Panda | **[Raw Bear](Raw-Bear)** | 1-3 | 1-4 | 1-5 | 1-6 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_sniffer.png" width="32" alt="Raw Sniffer" title="tastyvanilla:raw_meat_sniffer"> | Sniffer | **[Raw Sniffer](Raw-Sniffer)** | 1-3 | 1-4 | 1-5 | 1-6 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_ravager.png" width="32" alt="Raw Ravager" title="tastyvanilla:raw_meat_ravager"> | Ravager | **[Raw Ravager](Raw-Ravager)** | 1-3 | 1-4 | 1-5 | 1-6 |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_veggie.png" width="32" alt="Raw Veggie Meat" title="tastyvanilla:raw_meat_veggie"> | Mooshroom | **[Raw Veggie Meat](Raw-Veggie-Meat)** | 1-3 | 1-4 | 1-5 | 1-6 |
 
 ## Data packs
 
-The mod adds its loot while the game loads, on top of the vanilla tables. It only touches tables that come with the game or with mods, so a data pack that replaces one of these tables keeps full control of it. The one loot table the mod replaces outright is the **Mooshroom**'s (see [[Vanilla Changes|Vanilla-Changes]]).
+The mod adds its loot while the game loads, only to tables that come with the game or with mods, so a data pack that replaces one of these tables keeps full control of it. The one loot table the mod replaces outright is the Mooshroom's.

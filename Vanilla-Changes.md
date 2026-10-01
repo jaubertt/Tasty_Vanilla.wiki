@@ -6,7 +6,7 @@ Tasty Vanilla tries hard not to change vanilla. These are the few things it does
 
 ## Goats give Goat Milk
 
-Using a bucket on an adult goat now gives a [[Goat Milk Bucket|Other-Items]] instead of a Milk Bucket. It does the same thing when you drink it.
+Using a bucket on an adult goat now gives a [Goat Milk Bucket](Goat-Milk-Bucket) instead of a Milk Bucket. It does the same thing when you drink it.
 
 ## Mooshrooms drop Veggie Meat
 
@@ -23,15 +23,15 @@ Mooshrooms drop **1-3 Raw Veggie Meat** instead of Raw Beef. They still drop 0-2
 | Parrots | Chili Seeds, Tomato Seeds, Lettuce Seeds (taming) |
 | Foxes | All eight new berries (breeding) |
 
-All the new cookies are **poisonous to parrots**, like the vanilla Cookie. The new raw and cooked meats, except the veggie ones, are in the `minecraft:meat` tag, so tamed wolves accept them.
+All the new cookies are **poisonous to parrots**, like the vanilla Cookie. The new raw and cooked meats are in the `minecraft:meat` tag, except the veggie meats, Bat Wings, Allay Wings and Cat Eye, so tamed wolves accept them.
 
 ## Villagers
 
 - Villagers pick up the new crops and seeds, and Farmers plant them and harvest them.
 - Villagers count the eight new crops as food for breeding, like carrots or potatoes.
 - Farmers compost Chili, Tomato and Lettuce Seeds.
-- New trades are added to the Farmer, Butcher, Fisherman, Cleric and Wandering Trader (see [[Villager Trades|Villager-Trades]]).
+- New trades are added to the Farmer, Butcher, Fisherman, Cleric and Wandering Trader (see [Villager Trades](Trading)).
 
 ## Chests
 
-Some vanilla chests hold Tasty Vanilla food on top of their vanilla loot (see [[Loot|Loot]]).
+Some vanilla chests hold Tasty Vanilla food on top of their vanilla loot (see [Loot](Loot)).

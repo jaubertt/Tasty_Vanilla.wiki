@@ -1,26 +1,76 @@
-Tasty Vanilla doesn't add new status effects. Instead, some of its foods give you **vanilla effects** for a short time. This page lists all of them.
+Tasty Vanilla doesn't add new status effects. Some of its foods give **vanilla effects** for a short time, cure them, or teleport you.
 
-| Food | Effect | Chance | Duration |
-|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_allay.png" width="24" height="24" alt="Allay Wings" title="tastyvanilla:raw_meat_allay"> Allay Wings | Slow Falling | 100% | 10 s |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bat.png" width="24" height="24" alt="Bat Wings" title="tastyvanilla:raw_meat_bat"> Bat Wings | Blindness | 100% | 5 s |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="24" height="24" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"> Cat Eye | Night Vision | 100% | 20 s |
-| Most raw meats (see [[Meat and Drops|Meat-and-Drops]]) | Hunger | 30% | 30 s |
-| Any dough (see [[Baking|Baking]]) | Nausea | 80% | 30 s |
+## Food effects
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Food | Effect | Chance | Duration |
+| :---: | :--- | :--- | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_allay.png" width="32" alt="Allay Wings" title="tastyvanilla:raw_meat_allay"> | **[Allay Wings](Allay-Wings)** | Slow Falling | 100% | 10 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bat.png" width="32" alt="Bat Wings" title="tastyvanilla:raw_meat_bat"> | **[Bat Wings](Bat-Wings)** | Blindness | 100% | 5 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="32" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"> | **[Cat Eye](Cat-Eye)** | Night Vision | 100% | 20 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bear.png" width="32" alt="Raw Bear" title="tastyvanilla:raw_meat_bear"> | **[Raw Bear](Raw-Bear)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_camel.png" width="32" alt="Raw Camel" title="tastyvanilla:raw_meat_camel"> | **[Raw Camel](Raw-Camel)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_horse.png" width="32" alt="Raw Horse" title="tastyvanilla:raw_meat_horse"> | **[Raw Horse](Raw-Horse)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_sniffer.png" width="32" alt="Raw Sniffer" title="tastyvanilla:raw_meat_sniffer"> | **[Raw Sniffer](Raw-Sniffer)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_goat.png" width="32" alt="Raw Goat Chop" title="tastyvanilla:raw_meat_goat"> | **[Raw Goat Chop](Raw-Goat-Chop)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_llama.png" width="32" alt="Raw Llama Chop" title="tastyvanilla:raw_meat_llama"> | **[Raw Llama Chop](Raw-Llama-Chop)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_wolf.png" width="32" alt="Raw Wolf" title="tastyvanilla:raw_meat_wolf"> | **[Raw Wolf](Raw-Wolf)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_fox.png" width="32" alt="Raw Fox" title="tastyvanilla:raw_meat_fox"> | **[Raw Fox](Raw-Fox)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_parrot.png" width="32" alt="Raw Parrot" title="tastyvanilla:raw_meat_parrot"> | **[Raw Parrot](Raw-Parrot)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_frog.png" width="32" alt="Frog Legs" title="tastyvanilla:raw_meat_frog"> | **[Frog Legs](Frog-Legs)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_turtle.png" width="32" alt="Raw Turtle" title="tastyvanilla:raw_meat_turtle"> | **[Raw Turtle](Raw-Turtle)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_dolphin.png" width="32" alt="Raw Dolphin" title="tastyvanilla:raw_meat_dolphin"> | **[Raw Dolphin](Raw-Dolphin)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_axolotl.png" width="32" alt="Raw Axolotl" title="tastyvanilla:raw_meat_axolotl"> | **[Raw Axolotl](Raw-Axolotl)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_armadillo.png" width="32" alt="Raw Armadillo" title="tastyvanilla:raw_meat_armadillo"> | **[Raw Armadillo](Raw-Armadillo)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_ravager.png" width="32" alt="Raw Ravager" title="tastyvanilla:raw_meat_ravager"> | **[Raw Ravager](Raw-Ravager)** | Hunger | 30% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_baguel.png" width="32" alt="Bagel Dough" title="tastyvanilla:dough_baguel"> | **[Bagel Dough](Bagel)** | Nausea | 80% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_baguette.png" width="32" alt="Baguette Dough" title="tastyvanilla:dough_baguette"> | **[Baguette Dough](Baguette)** | Nausea | 80% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_baked_bread.png" width="32" alt="Bread Dough" title="tastyvanilla:dough_baked_bread"> | **[Bread Dough](Baked-Bread)** | Nausea | 80% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_brownie.png" width="32" alt="Brownie Dough" title="tastyvanilla:dough_brownie"> | **[Brownie Dough](Brownie)** | Nausea | 80% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_croissant.png" width="32" alt="Croissant Dough" title="tastyvanilla:dough_croissant"> | **[Croissant Dough](Croissant)** | Nausea | 80% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_flatbread.png" width="32" alt="Flatbread Dough" title="tastyvanilla:dough_flatbread"> | **[Flatbread Dough](Flatbread)** | Nausea | 80% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_focaccia.png" width="32" alt="Focaccia Dough" title="tastyvanilla:dough_focaccia"> | **[Focaccia Dough](Focaccia)** | Nausea | 80% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_honey.png" width="32" alt="Honey Dough" title="tastyvanilla:dough_honey"> | **[Honey Dough](Honey-Bread)** | Nausea | 80% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_multigrain.png" width="32" alt="Multigrain Dough" title="tastyvanilla:dough_multigrain"> | **[Multigrain Dough](Multigrain-Bread)** | Nausea | 80% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_pancakes.png" width="32" alt="Pancake Batter" title="tastyvanilla:dough_pancakes"> | **[Pancake Batter](Pancakes)** | Nausea | 80% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_sourdough.png" width="32" alt="Sourdough" title="tastyvanilla:dough_sourdough"> | **[Sourdough](Sourdough-Bread)** | Nausea | 80% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_sweet_roll.png" width="32" alt="Sweet Roll Dough" title="tastyvanilla:dough_sweet_roll"> | **[Sweet Roll Dough](Sweet-Roll)** | Nausea | 80% | 30 s |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_garlic.png" width="32" alt="Garlic Dough" title="tastyvanilla:dough_garlic"> | **[Garlic Dough](Garlic-Bread)** | Nausea | 80% | 30 s |
 
 ## Cures
 
-| Food | What it does |
-|---|---|
-| Any jam or mash (see [[Berries and Jams|Berries-and-Jams]]) | Cures Poison, like a Honey Bottle |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/goat_milk_bucket.png" width="24" height="24" alt="Goat Milk Bucket" title="tastyvanilla:goat_milk_bucket"> Goat Milk Bucket | Clears all effects, like a Milk Bucket |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Food | What it does |
+| :---: | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_blackberry.png" width="32" alt="Blackberry Jam" title="tastyvanilla:jam_blackberry"> | **[Blackberry Jam](Blackberries)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_blueberry.png" width="32" alt="Blueberry Jam" title="tastyvanilla:jam_blueberry"> | **[Blueberry Jam](Blueberries)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_elderberry.png" width="32" alt="Elderberry Jam" title="tastyvanilla:jam_elderberry"> | **[Elderberry Jam](Elderberries)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_goji_berry.png" width="32" alt="Goji Berry Jam" title="tastyvanilla:jam_goji_berry"> | **[Goji Berry Jam](Goji-Berries)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_gooseberry.png" width="32" alt="Gooseberry Jam" title="tastyvanilla:jam_gooseberry"> | **[Gooseberry Jam](Gooseberries)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_raspberry.png" width="32" alt="Raspberry Jam" title="tastyvanilla:jam_raspberry"> | **[Raspberry Jam](Raspberries)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_strawberry.png" width="32" alt="Strawberry Jam" title="tastyvanilla:jam_strawberry"> | **[Strawberry Jam](Strawberry)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_white_currant_berry.png" width="32" alt="White Currant Jam" title="tastyvanilla:jam_white_currant_berry"> | **[White Currant Jam](White-Currants)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_sweet_berry.png" width="32" alt="Sweet Berry Jam" title="tastyvanilla:jam_sweet_berry"> | **[Sweet Berry Jam](Sweet-Berry-Jam)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_blackberry_mash.png" width="32" alt="Blackberry Mash" title="tastyvanilla:jam_blackberry_mash"> | **[Blackberry Mash](Blackberries)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_blueberry_mash.png" width="32" alt="Blueberry Mash" title="tastyvanilla:jam_blueberry_mash"> | **[Blueberry Mash](Blueberries)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_elderberry_mash.png" width="32" alt="Elderberry Mash" title="tastyvanilla:jam_elderberry_mash"> | **[Elderberry Mash](Elderberries)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_goji_berry_mash.png" width="32" alt="Goji Berry Mash" title="tastyvanilla:jam_goji_berry_mash"> | **[Goji Berry Mash](Goji-Berries)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_gooseberry_mash.png" width="32" alt="Gooseberry Mash" title="tastyvanilla:jam_gooseberry_mash"> | **[Gooseberry Mash](Gooseberries)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_raspberry_mash.png" width="32" alt="Raspberry Mash" title="tastyvanilla:jam_raspberry_mash"> | **[Raspberry Mash](Raspberries)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_strawberry_mash.png" width="32" alt="Strawberry Mash" title="tastyvanilla:jam_strawberry_mash"> | **[Strawberry Mash](Strawberry)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_white_currant_berry_mash.png" width="32" alt="White Currant Mash" title="tastyvanilla:jam_white_currant_berry_mash"> | **[White Currant Mash](White-Currants)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_sweet_berry_mash.png" width="32" alt="Sweet Berry Mash" title="tastyvanilla:jam_sweet_berry_mash"> | **[Sweet Berry Mash](Sweet-Berry-Jam)** | Cures Poison, like a Honey Bottle |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/goat_milk_bucket.png" width="32" alt="Goat Milk Bucket" title="tastyvanilla:goat_milk_bucket"> | **[Goat Milk Bucket](Goat-Milk-Bucket)** | Clears all effects, like a Milk Bucket |
 
 ## Teleporting
 
-| Food | What it does |
-|---|---|
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/pie_chorus_fruit.png" width="24" height="24" alt="Chorus Fruit Pie" title="tastyvanilla:pie_chorus_fruit"> Chorus Fruit Pie | Teleports you randomly, like Chorus Fruit. Can be eaten when full |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Food | What it does |
+| :---: | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/pie_chorus_fruit.png" width="32" alt="Chorus Fruit Pie" title="tastyvanilla:pie_chorus_fruit"> | **[Chorus Fruit Pie](Chorus-Fruit-Pie)** | Teleports you randomly, like Chorus Fruit. Can be eaten when full. |
 
 ## Brewing
 
-Two drops brew vanilla potions from an Awkward Potion: **Allay Wings** make a Potion of Slow Falling and **Cat Eye** makes a Potion of Night Vision. See [[Meat and Drops|Meat-and-Drops]].
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Ingredient | Base potion | Result |
+| :---: | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_allay.png" width="32" alt="Allay Wings" title="tastyvanilla:raw_meat_allay"> | **[Allay Wings](Allay-Wings)** | Awkward Potion | Potion of Slow Falling |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="32" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"> | **[Cat Eye](Cat-Eye)** | Awkward Potion | Potion of Night Vision |
+
+The potions can be extended with Redstone and made into splash and lingering potions as usual. Bat Wings don't brew anything.
