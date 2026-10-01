@@ -1,12 +1,29 @@
 <table align="right">
 <tr><th colspan="2">Salt</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="64" alt="Salt" title="tastyvanilla:salt"><br><b>Salt</b></td></tr>
+<tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="64" alt="Salt" title="tastyvanilla:salt"><br><b>Salt</b></td></tr>
 <tr><th align="left">Rarity</th><td>Common</td></tr>
 <tr><th align="left">Renewable</th><td>No</td></tr>
 <tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Salt** is a crafting ingredient made from calcite, used in butter, doughs and savory food.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Crafting](#crafting)
+   - [Stonecutting](#stonecutting)
+2. [Usage](#usage)
+   - [Crafting ingredient](#crafting-ingredient)
+3. [Data values](#data-values)
+   - [ID](#id)
+4. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

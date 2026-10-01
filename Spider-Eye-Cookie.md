@@ -1,16 +1,34 @@
 <table align="right">
 <tr><th colspan="2">Spider Eye Cookie</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cookie_spider_eye.png" width="64" alt="Spider Eye Cookie" title="tastyvanilla:cookie_spider_eye"><br><b>Spider Eye Cookie</b></td></tr>
+<tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cookie_spider_eye.png" width="64" alt="Spider Eye Cookie" title="tastyvanilla:cookie_spider_eye"><br><b>Spider Eye Cookie</b></td></tr>
 <tr><th align="left">Rarity</th><td>Common</td></tr>
 <tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 <tr><th align="left">Hunger</th><td>2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>3.2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
+<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Spider Eye Cookie** is a food item crafted like a vanilla cookie, with Spider Eye as the flavor.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Crafting](#crafting)
+2. [Usage](#usage)
+   - [Food](#food)
+   - [Animal food](#animal-food)
+   - [Composting](#composting)
+3. [Data values](#data-values)
+   - [ID](#id)
+4. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

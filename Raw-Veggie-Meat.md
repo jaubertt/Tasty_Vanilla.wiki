@@ -1,16 +1,34 @@
 <table align="right">
-<tr><th colspan="3">Raw Veggie Meat</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_veggie.png" width="64" alt="Raw Veggie Meat" title="tastyvanilla:raw_meat_veggie"><br><b>Raw Veggie Meat</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_veggie.png" width="64" alt="Veggie Steak" title="tastyvanilla:cooked_meat_veggie"><br><b>Veggie Steak</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td><td>Yes</td></tr>
-<tr><th align="left">Hunger</th><td>2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td><td>6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Saturation</th><td>1.2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td><td>9.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td><td>32 game ticks (1.6 seconds)</td></tr>
-<tr><th align="left">Always consumable</th><td>No</td><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td><td>Yes (64)</td></tr>
+<tr><th colspan="2">Raw Veggie Meat</th></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_veggie.png" width="64" alt="Raw Veggie Meat" title="tastyvanilla:raw_meat_veggie"><br><b>Raw Veggie Meat</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_veggie.png" width="64" alt="Veggie Steak" title="tastyvanilla:cooked_meat_veggie"><br><b>Veggie Steak</b></td></tr>
+<tr><th align="left">Rarity</th><td>Common</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Hunger</th><td>Raw: 2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><br>Steak: 6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Saturation</th><td>Raw: 1.2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><br>Steak: 9.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Always consumable</th><td>No</td></tr>
 </table>
 
 **Raw Veggie Meat** is a food item dropped by mooshrooms when killed. It can be cooked into **Veggie Steak**.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Cooking](#cooking)
+   - [Mob loot](#mob-loot)
+2. [Usage](#usage)
+   - [Food](#food)
+   - [Trading](#trading)
+3. [Data values](#data-values)
+   - [ID](#id)
+4. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

@@ -1,16 +1,38 @@
 <table align="right">
-<tr><th colspan="3">Raw Squid</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_squid.png" width="64" alt="Raw Squid" title="tastyvanilla:raw_meat_squid"><br><b>Raw Squid</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_squid.png" width="64" alt="Cooked Squid" title="tastyvanilla:cooked_meat_squid"><br><b>Cooked Squid</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td><td>Yes</td></tr>
-<tr><th align="left">Hunger</th><td>2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td><td>5 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
-<tr><th align="left">Saturation</th><td>0.4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td><td>6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td><td>32 game ticks (1.6 seconds)</td></tr>
-<tr><th align="left">Always consumable</th><td>No</td><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td><td>Yes (64)</td></tr>
+<tr><th colspan="2">Raw Squid</th></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_squid.png" width="64" alt="Raw Squid" title="tastyvanilla:raw_meat_squid"><br><b>Raw Squid</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_squid.png" width="64" alt="Cooked Squid" title="tastyvanilla:cooked_meat_squid"><br><b>Cooked Squid</b></td></tr>
+<tr><th align="left">Rarity</th><td>Common</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Hunger</th><td>Raw: 2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><br>Cooked: 5 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
+<tr><th align="left">Saturation</th><td>Raw: 0.4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Cooked: 6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Always consumable</th><td>No</td></tr>
 </table>
 
 **Raw Squid** is a food item dropped by squid and glow squid when killed. It can be cooked into **Cooked Squid**.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Cooking](#cooking)
+   - [Mob loot](#mob-loot)
+   - [Generated loot](#generated-loot)
+2. [Usage](#usage)
+   - [Food](#food)
+   - [Recipes that take any cooked meat](#recipes-that-take-any-cooked-meat)
+   - [Crafting ingredient](#crafting-ingredient)
+   - [Animal food](#animal-food)
+   - [Trading](#trading)
+3. [Data values](#data-values)
+   - [ID](#id)
+4. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

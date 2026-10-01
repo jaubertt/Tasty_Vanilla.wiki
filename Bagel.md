@@ -1,17 +1,35 @@
 <table align="right">
-<tr><th colspan="3">Bagel</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_baguel.png" width="64" alt="Bagel Dough" title="tastyvanilla:dough_baguel"><br><b>Bagel Dough</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_baguel.png" width="64" alt="Bagel" title="tastyvanilla:bread_baguel"><br><b>Bagel</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>No</td><td>No</td></tr>
-<tr><th align="left">Hunger</th><td>0</td><td>6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Saturation</th><td>0</td><td>3.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>40 game ticks (2 seconds)</td><td>32 game ticks (1.6 seconds)</td></tr>
-<tr><th align="left">Status effects</th><td>Nausea (30 s, 80%)</td><td>-</td></tr>
-<tr><th align="left">Always consumable</th><td>No</td><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td><td>Yes (64)</td></tr>
+<tr><th colspan="2">Bagel</th></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_baguel.png" width="64" alt="Bagel Dough" title="tastyvanilla:dough_baguel"><br><b>Bagel Dough</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_baguel.png" width="64" alt="Bagel" title="tastyvanilla:bread_baguel"><br><b>Bagel</b></td></tr>
+<tr><th align="left">Rarity</th><td>Common</td></tr>
+<tr><th align="left">Renewable</th><td>No</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Hunger</th><td>Dough: 0<br>Bagel: 6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Saturation</th><td>Dough: 0<br>Bagel: 3.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Consumption time</th><td>Dough: 2 s (40 ticks)<br>Bagel: 1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Status effects</th><td>Dough: Nausea (30 s, 80%)</td></tr>
+<tr><th align="left">Always consumable</th><td>No</td></tr>
 </table>
 
 **Bagel** is a food item made by baking **Bagel Dough** in a furnace or smoker.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Crafting](#crafting)
+   - [Cooking](#cooking)
+2. [Usage](#usage)
+   - [Food](#food)
+   - [Composting](#composting)
+3. [Data values](#data-values)
+   - [ID](#id)
+4. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

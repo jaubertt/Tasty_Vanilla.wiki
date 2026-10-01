@@ -1,20 +1,48 @@
 <table align="right">
-<tr><th colspan="4">Chili</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="64" alt="Chili" title="tastyvanilla:chilli"><br><b>Chili</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli_seeds.png" width="64" alt="Chili Seeds" title="tastyvanilla:chilli_seeds"><br><b>Chili Seeds</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/chilli_crop_stage7.png" width="64" alt="Chili Crop"><br><b>Chili Crop</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td><td>Common</td><td>-</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td><td>Yes</td><td>-</td></tr>
-<tr><th align="left">Hunger</th><td>3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td><td>-</td><td>-</td></tr>
-<tr><th align="left">Saturation</th><td>3.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td><td>-</td><td>-</td></tr>
-<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td><td>-</td><td>-</td></tr>
-<tr><th align="left">Always consumable</th><td>No</td><td>-</td><td>-</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td><td>Yes (64)</td><td>-</td></tr>
-<tr><th align="left">Tool</th><td>-</td><td>-</td><td>None</td></tr>
-<tr><th align="left">Hardness</th><td>-</td><td>-</td><td>0</td></tr>
-<tr><th align="left">Blast resistance</th><td>-</td><td>-</td><td>0</td></tr>
-<tr><th align="left">Flammable</th><td>-</td><td>-</td><td>No</td></tr>
+<tr><th colspan="2">Chili</th></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="64" alt="Chili" title="tastyvanilla:chilli"><br><b>Chili</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli_seeds.png" width="64" alt="Chili Seeds" title="tastyvanilla:chilli_seeds"><br><b>Chili Seeds</b></td></tr>
+<tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/chilli_crop_stage7.png" width="64" alt="Chili Crop" title="Chili Crop"><br><b>Chili Crop</b></td></tr>
+<tr><th align="left">Rarity</th><td>Common</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Hunger</th><td>Chili: 3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
+<tr><th align="left">Saturation</th><td>Chili: 3.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Consumption time</th><td>Chili: 1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Always consumable</th><td>Chili: No</td></tr>
+<tr><th align="left">Tool</th><td>None</td></tr>
+<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Blast resistance</th><td>0</td></tr>
+<tr><th align="left">Flammable</th><td>No</td></tr>
 </table>
 
 **Chili** is a food item obtained from chili crops. **Chili Seeds** are used to plant them. Chili crops are planted on farmland and grow chilies.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Breaking](#breaking)
+   - [Crafting](#crafting)
+   - [Generated loot](#generated-loot)
+   - [Trading](#trading)
+2. [Usage](#usage)
+   - [Farming](#farming)
+   - [Food](#food)
+   - [Crafting ingredient](#crafting-ingredient)
+   - [Animal food](#animal-food)
+   - [Villagers](#villagers)
+   - [Composting](#composting)
+   - [Trading](#trading-1)
+3. [Seasons](#seasons)
+4. [Data values](#data-values)
+   - [ID](#id)
+   - [Block states](#block-states)
+5. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

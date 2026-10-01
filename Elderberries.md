@@ -1,21 +1,51 @@
 <table align="right">
-<tr><th colspan="5">Elderberries</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="64" alt="Elderberries" title="tastyvanilla:berry_elderberries"><br><b>Elderberries</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_elderberry_mash.png" width="64" alt="Elderberry Mash" title="tastyvanilla:jam_elderberry_mash"><br><b>Elderberry Mash</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_elderberry.png" width="64" alt="Elderberry Jam" title="tastyvanilla:jam_elderberry"><br><b>Elderberry Jam</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_elderberry_bush_stage3.png" width="64" alt="Elderberry Bush"><br><b>Elderberry Bush</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td><td>Common</td><td>Common</td><td>-</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td><td>Yes</td><td>Yes</td><td>-</td></tr>
-<tr><th align="left">Hunger</th><td>2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td><td>3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td><td>8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td><td>-</td></tr>
-<tr><th align="left">Saturation</th><td>0.4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td><td>0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td><td>1.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td><td>-</td></tr>
-<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td><td>40 game ticks (2 seconds)</td><td>40 game ticks (2 seconds)</td><td>-</td></tr>
-<tr><th align="left">Status effects</th><td>-</td><td>Cures Poison</td><td>Cures Poison</td><td>-</td></tr>
-<tr><th align="left">Always consumable</th><td>No</td><td>Yes</td><td>No</td><td>-</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td><td>Yes (16)</td><td>Yes (16)</td><td>-</td></tr>
-<tr><th align="left">Tool</th><td>-</td><td>-</td><td>-</td><td>None</td></tr>
-<tr><th align="left">Hardness</th><td>-</td><td>-</td><td>-</td><td>0</td></tr>
-<tr><th align="left">Blast resistance</th><td>-</td><td>-</td><td>-</td><td>0</td></tr>
-<tr><th align="left">Flammable</th><td>-</td><td>-</td><td>-</td><td>Yes</td></tr>
+<tr><th colspan="2">Elderberries</th></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="64" alt="Elderberries" title="tastyvanilla:berry_elderberries"><br><b>Elderberries</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_elderberry_mash.png" width="64" alt="Elderberry Mash" title="tastyvanilla:jam_elderberry_mash"><br><b>Elderberry Mash</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_elderberry.png" width="64" alt="Elderberry Jam" title="tastyvanilla:jam_elderberry"><br><b>Elderberry Jam</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_elderberry_bush_stage3.png" width="64" alt="Elderberry Bush" title="Elderberry Bush"><br><b>Elderberry Bush</b></td></tr>
+<tr><th align="left">Rarity</th><td>Common</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Elderberries: Yes (64)<br>Mash, Jam: Yes (16)</td></tr>
+<tr><th align="left">Hunger</th><td>Elderberries: 2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><br>Mash: 3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Jam: 8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Saturation</th><td>Elderberries: 0.4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Mash: 0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Jam: 1.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Consumption time</th><td>Elderberries:<br>1.6 s (32 ticks)<br>Mash, Jam: 2 s (40 ticks)</td></tr>
+<tr><th align="left">Status effects</th><td>Mash, Jam: Cures Poison</td></tr>
+<tr><th align="left">Always consumable</th><td>Elderberries, Jam: No<br>Mash: Yes</td></tr>
+<tr><th align="left">Tool</th><td>None</td></tr>
+<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Blast resistance</th><td>0</td></tr>
+<tr><th align="left">Flammable</th><td>Yes</td></tr>
 </table>
 
 **Elderberries** are a food item obtained from elderberry bushes and used to plant them. Elderberry bushes are thorny plants that grow wild in Birch Forest and Old Growth Birch Forest. Elderberries can be made into **Elderberry Mash** and then cooked into **Elderberry Jam**.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Natural generation](#natural-generation)
+   - [Harvesting](#harvesting)
+   - [Breaking](#breaking)
+   - [Crafting](#crafting)
+   - [Cooking](#cooking)
+   - [Trading](#trading)
+2. [Usage](#usage)
+   - [Placement and growth](#placement-and-growth)
+   - [Entity movement](#entity-movement)
+   - [Food](#food)
+   - [Jam](#jam)
+   - [Animal food](#animal-food)
+   - [Composting](#composting)
+   - [Trading](#trading-1)
+3. [Seasons](#seasons)
+4. [Data values](#data-values)
+   - [ID](#id)
+   - [Block states](#block-states)
+5. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

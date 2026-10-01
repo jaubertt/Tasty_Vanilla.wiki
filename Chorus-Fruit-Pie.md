@@ -1,17 +1,34 @@
 <table align="right">
 <tr><th colspan="2">Chorus Fruit Pie</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/pie_chorus_fruit.png" width="64" alt="Chorus Fruit Pie" title="tastyvanilla:pie_chorus_fruit"><br><b>Chorus Fruit Pie</b></td></tr>
+<tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/pie_chorus_fruit.png" width="64" alt="Chorus Fruit Pie" title="tastyvanilla:pie_chorus_fruit"><br><b>Chorus Fruit Pie</b></td></tr>
 <tr><th align="left">Rarity</th><td>Common</td></tr>
 <tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 <tr><th align="left">Hunger</th><td>8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>4.8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
-<tr><th align="left">Status effects</th><td>Teleports you randomly, like Chorus Fruit</td></tr>
+<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Status effects</th><td>Teleports you randomly,<br>like Chorus Fruit</td></tr>
 <tr><th align="left">Always consumable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Chorus Fruit Pie** is a food item crafted from an egg (any color), Sugar and Chorus Fruit. Like every Tasty Vanilla pie, it restores 8 hunger.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Crafting](#crafting)
+2. [Usage](#usage)
+   - [Food](#food)
+   - [Composting](#composting)
+3. [Data values](#data-values)
+   - [ID](#id)
+4. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

@@ -1,17 +1,35 @@
 <table align="right">
-<tr><th colspan="3">Sweet Berry Jam</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_sweet_berry_mash.png" width="64" alt="Sweet Berry Mash" title="tastyvanilla:jam_sweet_berry_mash"><br><b>Sweet Berry Mash</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_sweet_berry.png" width="64" alt="Sweet Berry Jam" title="tastyvanilla:jam_sweet_berry"><br><b>Sweet Berry Jam</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td><td>Yes</td></tr>
-<tr><th align="left">Hunger</th><td>3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td><td>8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Saturation</th><td>0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td><td>1.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>40 game ticks (2 seconds)</td><td>40 game ticks (2 seconds)</td></tr>
-<tr><th align="left">Status effects</th><td>Cures Poison</td><td>Cures Poison</td></tr>
-<tr><th align="left">Always consumable</th><td>Yes</td><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (16)</td><td>Yes (16)</td></tr>
+<tr><th colspan="2">Sweet Berry Jam</th></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_sweet_berry_mash.png" width="64" alt="Sweet Berry Mash" title="tastyvanilla:jam_sweet_berry_mash"><br><b>Sweet Berry Mash</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_sweet_berry.png" width="64" alt="Sweet Berry Jam" title="tastyvanilla:jam_sweet_berry"><br><b>Sweet Berry Jam</b></td></tr>
+<tr><th align="left">Rarity</th><td>Common</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (16)</td></tr>
+<tr><th align="left">Hunger</th><td>Mash: 3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Jam: 8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Saturation</th><td>Mash: 0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Jam: 1.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Consumption time</th><td>2 s (40 ticks)</td></tr>
+<tr><th align="left">Status effects</th><td>Cures Poison</td></tr>
+<tr><th align="left">Always consumable</th><td>Mash: Yes<br>Jam: No</td></tr>
 </table>
 
 **Sweet Berry Jam** is a food item made by cooking **Sweet Berry Mash**, which is crafted from vanilla sweet berries. It works like the other jams: see any berry page, such as [Blackberries](Blackberries).
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Crafting](#crafting)
+   - [Cooking](#cooking)
+2. [Usage](#usage)
+   - [Food](#food)
+   - [Jam](#jam)
+3. [Data values](#data-values)
+   - [ID](#id)
+4. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

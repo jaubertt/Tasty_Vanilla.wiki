@@ -1,21 +1,53 @@
 <table align="right">
-<tr><th colspan="5">Strawberry</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_strawberries.png" width="64" alt="Strawberry" title="tastyvanilla:berry_strawberries"><br><b>Strawberry</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_strawberry_mash.png" width="64" alt="Strawberry Mash" title="tastyvanilla:jam_strawberry_mash"><br><b>Strawberry Mash</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_strawberry.png" width="64" alt="Strawberry Jam" title="tastyvanilla:jam_strawberry"><br><b>Strawberry Jam</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_strawberry_bush_stage3.png" width="64" alt="Strawberry Bush"><br><b>Strawberry Bush</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td><td>Common</td><td>Common</td><td>-</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td><td>Yes</td><td>Yes</td><td>-</td></tr>
-<tr><th align="left">Hunger</th><td>2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td><td>3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td><td>8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td><td>-</td></tr>
-<tr><th align="left">Saturation</th><td>0.4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td><td>0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td><td>1.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td><td>-</td></tr>
-<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td><td>40 game ticks (2 seconds)</td><td>40 game ticks (2 seconds)</td><td>-</td></tr>
-<tr><th align="left">Status effects</th><td>-</td><td>Cures Poison</td><td>Cures Poison</td><td>-</td></tr>
-<tr><th align="left">Always consumable</th><td>No</td><td>Yes</td><td>No</td><td>-</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td><td>Yes (16)</td><td>Yes (16)</td><td>-</td></tr>
-<tr><th align="left">Tool</th><td>-</td><td>-</td><td>-</td><td>None</td></tr>
-<tr><th align="left">Hardness</th><td>-</td><td>-</td><td>-</td><td>0</td></tr>
-<tr><th align="left">Blast resistance</th><td>-</td><td>-</td><td>-</td><td>0</td></tr>
-<tr><th align="left">Flammable</th><td>-</td><td>-</td><td>-</td><td>Yes</td></tr>
+<tr><th colspan="2">Strawberry</th></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_strawberries.png" width="64" alt="Strawberry" title="tastyvanilla:berry_strawberries"><br><b>Strawberry</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_strawberry_mash.png" width="64" alt="Strawberry Mash" title="tastyvanilla:jam_strawberry_mash"><br><b>Strawberry Mash</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_strawberry.png" width="64" alt="Strawberry Jam" title="tastyvanilla:jam_strawberry"><br><b>Strawberry Jam</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_strawberry_bush_stage3.png" width="64" alt="Strawberry Bush" title="Strawberry Bush"><br><b>Strawberry Bush</b></td></tr>
+<tr><th align="left">Rarity</th><td>Common</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Strawberry: Yes (64)<br>Mash, Jam: Yes (16)</td></tr>
+<tr><th align="left">Hunger</th><td>Strawberry: 2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><br>Mash: 3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Jam: 8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Saturation</th><td>Strawberry: 0.4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Mash: 0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Jam: 1.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Consumption time</th><td>Strawberry: 1.6 s (32 ticks)<br>Mash, Jam: 2 s (40 ticks)</td></tr>
+<tr><th align="left">Status effects</th><td>Mash, Jam: Cures Poison</td></tr>
+<tr><th align="left">Always consumable</th><td>Strawberry, Jam: No<br>Mash: Yes</td></tr>
+<tr><th align="left">Tool</th><td>None</td></tr>
+<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Blast resistance</th><td>0</td></tr>
+<tr><th align="left">Flammable</th><td>Yes</td></tr>
 </table>
 
 **Strawberry** is a food item obtained from strawberry bushes and used to plant them. Strawberry bushes are thorny plants that grow wild in Flower Forest, Meadow and Plains. Strawberry can be made into **Strawberry Mash** and then cooked into **Strawberry Jam**.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Natural generation](#natural-generation)
+   - [Harvesting](#harvesting)
+   - [Breaking](#breaking)
+   - [Crafting](#crafting)
+   - [Cooking](#cooking)
+   - [Generated loot](#generated-loot)
+   - [Trading](#trading)
+2. [Usage](#usage)
+   - [Placement and growth](#placement-and-growth)
+   - [Entity movement](#entity-movement)
+   - [Food](#food)
+   - [Jam](#jam)
+   - [Crafting ingredient](#crafting-ingredient)
+   - [Animal food](#animal-food)
+   - [Composting](#composting)
+   - [Trading](#trading-1)
+3. [Seasons](#seasons)
+4. [Data values](#data-values)
+   - [ID](#id)
+   - [Block states](#block-states)
+5. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

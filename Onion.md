@@ -1,20 +1,45 @@
 <table align="right">
-<tr><th colspan="3">Onion</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/onion.png" width="64" alt="Onion" title="tastyvanilla:onion"><br><b>Onion</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/onion_crop_stage7.png" width="64" alt="Onion Crop"><br><b>Onion Crop</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td><td>-</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td><td>-</td></tr>
-<tr><th align="left">Hunger</th><td>3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td><td>-</td></tr>
-<tr><th align="left">Saturation</th><td>3.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td><td>-</td></tr>
-<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td><td>-</td></tr>
-<tr><th align="left">Always consumable</th><td>No</td><td>-</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td><td>-</td></tr>
-<tr><th align="left">Tool</th><td>-</td><td>None</td></tr>
-<tr><th align="left">Hardness</th><td>-</td><td>0</td></tr>
-<tr><th align="left">Blast resistance</th><td>-</td><td>0</td></tr>
-<tr><th align="left">Flammable</th><td>-</td><td>No</td></tr>
+<tr><th colspan="2">Onion</th></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/onion.png" width="64" alt="Onion" title="tastyvanilla:onion"><br><b>Onion</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/onion_crop_stage7.png" width="64" alt="Onion Crop" title="Onion Crop"><br><b>Onion Crop</b></td></tr>
+<tr><th align="left">Rarity</th><td>Common</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Hunger</th><td>3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
+<tr><th align="left">Saturation</th><td>3.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
+<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Tool</th><td>None</td></tr>
+<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Blast resistance</th><td>0</td></tr>
+<tr><th align="left">Flammable</th><td>No</td></tr>
 </table>
 
 **Onion** is a food item that is also used to plant onion crops, like a vanilla carrot or potato. Onion crops are planted on farmland and grow more onions.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Breaking](#breaking)
+   - [Generated loot](#generated-loot)
+   - [Trading](#trading)
+2. [Usage](#usage)
+   - [Farming](#farming)
+   - [Food](#food)
+   - [Crafting ingredient](#crafting-ingredient)
+   - [Villagers](#villagers)
+   - [Composting](#composting)
+   - [Trading](#trading-1)
+3. [Seasons](#seasons)
+4. [Data values](#data-values)
+   - [ID](#id)
+   - [Block states](#block-states)
+5. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

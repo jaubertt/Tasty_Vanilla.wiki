@@ -1,12 +1,28 @@
 <table align="right">
 <tr><th colspan="2">Yeast</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/yeast.png" width="64" alt="Yeast" title="tastyvanilla:yeast"><br><b>Yeast</b></td></tr>
+<tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/yeast.png" width="64" alt="Yeast" title="tastyvanilla:yeast"><br><b>Yeast</b></td></tr>
 <tr><th align="left">Rarity</th><td>Common</td></tr>
 <tr><th align="left">Renewable</th><td>Yes</td></tr>
 <tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Yeast** is a crafting ingredient used in leavened doughs.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Crafting](#crafting)
+2. [Usage](#usage)
+   - [Crafting ingredient](#crafting-ingredient)
+3. [Data values](#data-values)
+   - [ID](#id)
+4. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

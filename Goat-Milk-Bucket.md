@@ -1,12 +1,29 @@
 <table align="right">
 <tr><th colspan="2">Goat Milk Bucket</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/goat_milk_bucket.png" width="64" alt="Goat Milk Bucket" title="tastyvanilla:goat_milk_bucket"><br><b>Goat Milk Bucket</b></td></tr>
+<tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/goat_milk_bucket.png" width="64" alt="Goat Milk Bucket" title="tastyvanilla:goat_milk_bucket"><br><b>Goat Milk Bucket</b></td></tr>
 <tr><th align="left">Rarity</th><td>Common</td></tr>
 <tr><th align="left">Renewable</th><td>Yes</td></tr>
 <tr><th align="left">Stackable</th><td>No</td></tr>
 </table>
 
 **Goat Milk Bucket** is a bucket of milk obtained by milking a goat.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Milking](#milking)
+2. [Usage](#usage)
+   - [Drinking](#drinking)
+   - [Crafting ingredient](#crafting-ingredient)
+3. [Data values](#data-values)
+   - [ID](#id)
+4. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 

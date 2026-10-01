@@ -1,17 +1,36 @@
 <table align="right">
 <tr><th colspan="2">Cat Eye</th></tr>
-<tr><td></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="64" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"><br><b>Cat Eye</b></td></tr>
+<tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="64" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"><br><b>Cat Eye</b></td></tr>
 <tr><th align="left">Rarity</th><td>Common</td></tr>
 <tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 <tr><th align="left">Hunger</th><td>1 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
+<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
 <tr><th align="left">Status effects</th><td>Night Vision (20 s, 100%)</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Cat Eye** is a food item dropped by cats and ocelots when killed. It can't be cooked. Eating it gives a short potion effect.
+
+<table><tr><td>
+
+**Contents**
+
+1. [Obtaining](#obtaining)
+   - [Mob loot](#mob-loot)
+   - [Generated loot](#generated-loot)
+2. [Usage](#usage)
+   - [Food](#food)
+   - [Brewing](#brewing)
+   - [Trading](#trading)
+3. [Data values](#data-values)
+   - [ID](#id)
+4. [Navigation](#navigation)
+
+</td></tr></table>
+
+<br clear="all">
 
 ## Obtaining
 
