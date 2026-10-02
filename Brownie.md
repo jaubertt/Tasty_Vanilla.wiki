@@ -1,14 +1,15 @@
 <table align="right">
 <tr><th colspan="2">Brownie</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_brownie.png" width="64" alt="Brownie Dough" title="tastyvanilla:dough_brownie"><br><b>Brownie Dough</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_brownie.png" width="64" alt="Brownie" title="tastyvanilla:bread_brownie"><br><b>Brownie</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>Dough:<br>40 game ticks (2 seconds)<br>Brownie:<br>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>Dough: 0<br>Brownie: 8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>Dough: 0<br>Brownie: 4.8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>Dough: 2 s (40 ticks)<br>Brownie: 1.6 s (32 ticks)</td></tr>
-<tr><th align="left">Status effects</th><td>Dough: Nausea (30 s, 80%)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Brownie: Heals 3.2 HP in 1.6 s</td></tr>
+<tr><th align="left">Status effects</th><td>Dough:<br>Nausea (0:30) (80% chance)</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>No</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Brownie** is a food item made by baking **Brownie Dough** in a furnace or smoker.
@@ -37,19 +38,21 @@
 
 <table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b>Brownie Dough</b></td><td><a href="Flour">Flour</a> + Milk Bucket + <a href="Butter">Butter</a> + Sugar + Cocoa Beans</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/flour.png" width="32" alt="Flour" title="Flour"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/milk_bucket.png" width="32" alt="Milk Bucket" title="Milk Bucket"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/butter.png" width="32" alt="Butter" title="Butter"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_brownie.png" width="32" alt="Brownie Dough" title="Brownie Dough"><b>3</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/sugar.png" width="32" alt="Sugar" title="Sugar"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cocoa_beans.png" width="32" alt="Cocoa Beans" title="Cocoa Beans"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
 
+When crafting, the Milk Bucket leaves an empty Bucket in the crafting grid.
+
 ### Cooking
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_brownie.png" width="32" alt="Brownie" title="tastyvanilla:bread_brownie"> | **Brownie** | [Brownie Dough](Brownie) | 10 s | 5 s | - | 0.35 |
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Brownie</b></td><td><a href="Brownie">Brownie Dough</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_brownie.png" width="32" alt="Brownie Dough" title="Brownie Dough"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_brownie.png" width="32" alt="Brownie" title="Brownie"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Brownie Dough can be cooked in a furnace (10 seconds) or in a smoker (5 seconds), giving 0.35 experience.
 
 ## Usage
 
 ### Food
 
-**Brownie Dough** can be eaten, but restores no hunger or saturation. It has an 80% chance to give Nausea for 30 seconds.
+**Brownie Dough** can be eaten by pressing and holding use while it is selected in the hotbar. It plays the drinking animation, and restores no hunger or saturation. It has an 80% chance to give Nausea for 30 seconds.
 
-Eating **Brownie** restores 8 hunger and 4.8 saturation.
+To eat **Brownie**, press and hold use while it is selected in the hotbar. Eating one restores 8 hunger and 4.8 saturation.
 
 ### Composting
 
@@ -59,10 +62,10 @@ Placing Brownie Dough into a composter has a 65% chance of raising the compost l
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Brownie Dough** | `tastyvanilla:dough_brownie` | Item | `item.tastyvanilla.dough_brownie` | - |
-| **Brownie** | `tastyvanilla:bread_brownie` | Item | `item.tastyvanilla.bread_brownie` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Brownie Dough** | `tastyvanilla:dough_brownie` | Item | `item.tastyvanilla.dough_brownie` |
+| **Brownie** | `tastyvanilla:bread_brownie` | Item | `item.tastyvanilla.bread_brownie` |
 
 ## Navigation
 

@@ -1,13 +1,14 @@
 <table align="right">
 <tr><th colspan="2">Raw Veggie Meat</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_veggie.png" width="64" alt="Raw Veggie Meat" title="tastyvanilla:raw_meat_veggie"><br><b>Raw Veggie Meat</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_veggie.png" width="64" alt="Veggie Steak" title="tastyvanilla:cooked_meat_veggie"><br><b>Veggie Steak</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>Raw: 2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><br>Steak: 6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>Raw: 1.2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><br>Steak: 9.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Raw: Heals 0.8 HP in 0.4 s<br>Steak: Heals 6.4 HP in 3.2 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Raw Veggie Meat** is a food item dropped by mooshrooms when killed. It can be cooked into **Veggie Steak**.
@@ -17,8 +18,8 @@
 **Contents**
 
 1. [Obtaining](#obtaining)
-   - [Cooking](#cooking)
    - [Mob loot](#mob-loot)
+   - [Cooking](#cooking)
 2. [Usage](#usage)
    - [Food](#food)
    - [Trading](#trading)
@@ -32,42 +33,40 @@
 
 ## Obtaining
 
-### Cooking
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_veggie.png" width="32" alt="Veggie Steak" title="tastyvanilla:cooked_meat_veggie"> | **Veggie Steak** | [Raw Veggie Meat](Raw-Veggie-Meat) | 10 s | 5 s | 30 s | 0.35 |
-
 ### Mob loot
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Mob | Default | Looting I | Looting II | Looting III |
-| :---: | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_veggie.png" width="32" alt="Raw Veggie Meat" title="tastyvanilla:raw_meat_veggie"> | Mooshroom | 1-3 | 1-4 | 1-5 | 1-6 |
+<table><tr><th rowspan="2"></th><th rowspan="2">Mob</th><th colspan="4">Quantity</th></tr><tr><th>Default</th><th>Looting I</th><th>Looting II</th><th>Looting III</th></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_veggie.png" width="32" alt="Raw Veggie Meat" title="tastyvanilla:raw_meat_veggie"></td><td>Mooshroom</td><td align="center">1-3</td><td align="center">1-4</td><td align="center">1-5</td><td align="center">1-6</td></tr></table>
 
 If the mob dies while on fire, or is killed with a weapon enchanted with Fire Aspect, the meat drops already cooked. Mooshrooms drop Raw Veggie Meat instead of Raw Beef.
+
+### Cooking
+
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Veggie Steak</b></td><td><a href="Raw-Veggie-Meat">Raw Veggie Meat</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_veggie.png" width="32" alt="Raw Veggie Meat" title="Raw Veggie Meat"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_veggie.png" width="32" alt="Veggie Steak" title="Veggie Steak"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Raw Veggie Meat can be cooked in a furnace (10 seconds), in a smoker (5 seconds) or on a campfire (30 seconds), giving 0.35 experience (furnace and smoker only).
 
 ## Usage
 
 ### Food
 
-Eating **Raw Veggie Meat** restores 2 hunger and 1.2 saturation.
+To eat **Raw Veggie Meat**, press and hold use while it is selected in the hotbar. Eating one restores 2 hunger and 1.2 saturation.
 
-Eating **Veggie Steak** restores 6 hunger and 9.6 saturation.
+To eat **Veggie Steak**, press and hold use while it is selected in the hotbar. Eating one restores 6 hunger and 9.6 saturation.
 
 ### Trading
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_veggie.png" width="32" alt="Raw Veggie Meat" title="tastyvanilla:raw_meat_veggie"> | Butcher (Journeyman) | 10 Raw Veggie Meat | 1 Emerald | 16 | 20 | 0.05 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
+| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_veggie.png" width="32" alt="Raw Veggie Meat" title="tastyvanilla:raw_meat_veggie"> | Butcher (Journeyman) | 22.2% | 10 × Raw Veggie Meat | 1 × Emerald | 16 | 20 | 0.05 |
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Raw Veggie Meat** | `tastyvanilla:raw_meat_veggie` | Item | `item.tastyvanilla.raw_meat_veggie` | - |
-| **Veggie Steak** | `tastyvanilla:cooked_meat_veggie` | Item | `item.tastyvanilla.cooked_meat_veggie` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Raw Veggie Meat** | `tastyvanilla:raw_meat_veggie` | Item | `item.tastyvanilla.raw_meat_veggie` |
+| **Veggie Steak** | `tastyvanilla:cooked_meat_veggie` | Item | `item.tastyvanilla.cooked_meat_veggie` |
 
 ## Navigation
 

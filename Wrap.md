@@ -1,13 +1,14 @@
 <table align="right">
 <tr><th colspan="2">Wrap</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_wrap.png" width="64" alt="Wrap" title="tastyvanilla:food_wrap"><br><b>Wrap</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>10 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>12 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 8 HP in 4 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>No</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Wrap** is a food item crafted from any cooked meat, Tomato, Lettuce and Flatbread.
@@ -38,15 +39,15 @@
 
 ### Food
 
-Eating **Wrap** restores 10 hunger and 12 saturation.
+To eat **Wrap**, press and hold use while it is selected in the hotbar. Eating one restores 10 hunger and 12 saturation.
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Wrap** | `tastyvanilla:food_wrap` | Item | `item.tastyvanilla.food_wrap` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Wrap** | `tastyvanilla:food_wrap` | Item | `item.tastyvanilla.food_wrap` |
 
 ## Navigation
 

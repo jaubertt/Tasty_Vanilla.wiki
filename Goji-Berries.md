@@ -2,18 +2,23 @@
 <tr><th colspan="2">Goji Berries</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="64" alt="Goji Berries" title="tastyvanilla:berry_goji_berries"><br><b>Goji Berries</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_goji_berry_mash.png" width="64" alt="Goji Berry Mash" title="tastyvanilla:jam_goji_berry_mash"><br><b>Goji Berry Mash</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_goji_berry.png" width="64" alt="Goji Berry Jam" title="tastyvanilla:jam_goji_berry"><br><b>Goji Berry Jam</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_goji_berry_bush_stage3.png" width="64" alt="Goji Berry Bush" title="Goji Berry Bush"><br><b>Goji Berry Bush</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Berries: Yes (64)<br>Mash, Jam: Yes (16)</td></tr>
+<tr><th align="left">Consumption time</th><td>Berries:<br>32 game ticks (1.6 seconds)<br>Mash, Jam:<br>40 game ticks (2 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>Berries: 2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><br>Mash: 3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Jam: 8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>Berries: 0.4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Mash: 0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Jam: 1.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>Berries: 1.6 s (32 ticks)<br>Mash, Jam: 2 s (40 ticks)</td></tr>
-<tr><th align="left">Status effects</th><td>Mash, Jam: Cures Poison</td></tr>
+<tr><th align="left">Saturation boost</th><td>Berries:<br>Heals 0.27 HP in 0.13 s<br>Mash:<br>Heals 0.4 HP in 0.2 s<br>Jam:<br>Heals 1.07 HP in 0.53 s</td></tr>
+<tr><th align="left">Status effects</th><td>Mash, Jam: Clears Poison</td></tr>
 <tr><th align="left">Always consumable</th><td>Berries, Jam: No<br>Mash: Yes</td></tr>
-<tr><th align="left">Tool</th><td>None</td></tr>
-<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Berries: Yes (64)<br>Mash, Jam: Yes (16)</td></tr>
+<tr><th align="left">Tool</th><td>Any tool</td></tr>
 <tr><th align="left">Blast resistance</th><td>0</td></tr>
+<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Luminous</th><td>No</td></tr>
+<tr><th align="left">Transparent</th><td>Yes</td></tr>
 <tr><th align="left">Flammable</th><td>Yes</td></tr>
+<tr><th align="left">Catches fire from lava</th><td>No</td></tr>
+<tr><th align="left">Map color</th><td>7 PLANT</td></tr>
+<tr><th align="left">Note block instrument</th><td>Default (Harp)</td></tr>
 </table>
 
 **Goji Berries** are a food item obtained from goji berry bushes and used to plant them. Goji berry bushes are thorny plants that grow wild in Windswept Hills, Windswept Savanna, Savanna Plateau and Wooded Badlands. Goji Berries can be made into **Goji Berry Mash** and then cooked into **Goji Berry Jam**.
@@ -24,19 +29,19 @@
 
 1. [Obtaining](#obtaining)
    - [Natural generation](#natural-generation)
-   - [Harvesting](#harvesting)
    - [Breaking](#breaking)
+   - [Harvesting](#harvesting)
    - [Crafting](#crafting)
    - [Cooking](#cooking)
    - [Trading](#trading)
 2. [Usage](#usage)
-   - [Placement and growth](#placement-and-growth)
-   - [Entity movement](#entity-movement)
+   - [Placement](#placement)
+   - [Growth](#growth)
    - [Food](#food)
-   - [Jam](#jam)
-   - [Animal food](#animal-food)
    - [Composting](#composting)
+   - [Breeding](#breeding)
    - [Trading](#trading-1)
+   - [Entity movement](#entity-movement)
 3. [Seasons](#seasons)
 4. [Data values](#data-values)
    - [ID](#id)
@@ -58,10 +63,6 @@ Goji berry bushes generate fully grown, in small patches on grass blocks, placed
 - Savanna Plateau
 - Wooded Badlands
 
-### Harvesting
-
-Using a goji berry bush in its third growth stage drops 1-2 Goji Berries, and in its final stage 2-3 Goji Berries. The bush goes back to its second stage and grows again.
-
 ### Breaking
 
 | Growth stage | Default | Fortune I | Fortune II | Fortune III |
@@ -70,61 +71,67 @@ Using a goji berry bush in its third growth stage drops 1-2 Goji Berries, and in
 | Some berries (stage 3) | 1-2 Goji Berries | 1-3 Goji Berries | 1-4 Goji Berries | 1-5 Goji Berries |
 | Younger stages | Nothing | Nothing | Nothing | Nothing |
 
+### Harvesting
+
+Using a goji berry bush in its third growth stage drops 1-2 Goji Berries, and in its final stage 2-3 Goji Berries. The bush goes back to its second stage and grows again.
+
 ### Crafting
 
 <table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b>Goji Berry Mash</b></td><td>6 <a href="Goji-Berries">Goji Berries</a> + 2 Honey Bottle or Sugar + <a href="Glass-Jar">Glass Jar</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="32" alt="Goji Berries" title="Goji Berries"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="32" alt="Goji Berries" title="Goji Berries"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="32" alt="Goji Berries" title="Goji Berries"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_goji_berry_mash.png" width="32" alt="Goji Berry Mash" title="Goji Berry Mash"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="32" alt="Goji Berries" title="Goji Berries"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="32" alt="Goji Berries" title="Goji Berries"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="32" alt="Goji Berries" title="Goji Berries"></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/honey_bottle.png" width="32" alt="Honey Bottle or Sugar" title="Honey Bottle or Sugar"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/glass_jar.png" width="32" alt="Glass Jar" title="Glass Jar"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/honey_bottle.png" width="32" alt="Honey Bottle or Sugar" title="Honey Bottle or Sugar"></td></tr></table><br><i>Shapeless</i></td></tr></table>
 
+When crafting, the Honey Bottle leaves an empty Glass Bottle in the crafting grid.
+
 ### Cooking
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_goji_berry.png" width="32" alt="Goji Berry Jam" title="tastyvanilla:jam_goji_berry"> | **Goji Berry Jam** | [Goji Berry Mash](Goji-Berries) | 20 s | 10 s | - | 0.35 |
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Goji Berry Jam</b></td><td><a href="Goji-Berries">Goji Berry Mash</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_goji_berry_mash.png" width="32" alt="Goji Berry Mash" title="Goji Berry Mash"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_goji_berry.png" width="32" alt="Goji Berry Jam" title="Goji Berry Jam"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Goji Berry Mash can be cooked in a furnace (20 seconds) or in a smoker (10 seconds), giving 0.35 experience.
 
 ### Trading
 
-The Wandering Trader can sell it as one of his common trades.
+Wandering traders may sell goji berries for 1 emerald, as one of their ordinary trades.
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Price | Quantity | Trades in stock |
-| :---: | :--- | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="32" alt="Goji Berries" title="tastyvanilla:berry_goji_berries"> | **Goji Berries** | 1 Emerald | 1 | 12 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="32" alt="Goji Berries" title="tastyvanilla:berry_goji_berries"> | Wandering Trader | Ordinary (5.4%) | 1 × Emerald | 1 × Goji Berries | 12 |
 
 ## Usage
 
-### Placement and growth
+### Placement
 
-Goji Berries can be placed on the ground to plant a goji berry bush, like sweet berries. The bush grows through 4 stages. Bone Meal makes it grow faster, and bees help it grow too. Bushes catch fire and burn like sweet berry bushes.
+Goji Berries can be placed on the ground to plant a goji berry bush, like sweet berries. Bushes catch fire and burn like sweet berry bushes.
+
+### Growth
+
+The bush grows through 4 stages. Bone Meal makes it grow faster.
 
 <table><tr><th>Stage 1</th><th>Stage 2</th><th>Stage 3</th><th>Stage 4</th></tr><tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_goji_berry_bush_stage0.png" width="48" alt="Stage 1"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_goji_berry_bush_stage1.png" width="48" alt="Stage 2"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_goji_berry_bush_stage2.png" width="48" alt="Stage 3"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_goji_berry_bush_stage3.png" width="48" alt="Stage 4"></td></tr></table>
 
-### Entity movement
-
-A bush slows down any mob that walks through it, and hurts it while it moves, unless the bush is in its first stage. Foxes and bees are not affected. Other mobs walk around the bushes.
-
 ### Food
 
-Eating **Goji Berries** restores 2 hunger and 0.4 saturation.
+To eat **Goji Berries**, press and hold use while it is selected in the hotbar. Eating one restores 2 hunger and 0.4 saturation.
 
-Drinking **Goji Berry Mash** restores 3 hunger and 0.6 saturation. It cures Poison, like a Honey Bottle. It can be eaten even when the hunger bar is full. The Glass Jar is returned after eating.
+To drink **Goji Berry Mash**, press and hold use while it is selected in the hotbar. Drinking one restores 3 hunger and 0.6 saturation. It also removes any Poison effect, like a Honey Bottle. It can be drunk even when the hunger bar is full. The empty Glass Jar is returned to the player, and can be reused.
 
-Drinking **Goji Berry Jam** restores 8 hunger and 1.6 saturation. It cures Poison, like a Honey Bottle. The Glass Jar is returned after eating.
-
-### Jam
-
-Goji Berry Mash is crafted from 6 Goji Berries, 2 Sugar or Honey Bottles (they can be mixed) and a [Glass Jar](Glass-Jar). Cooking it in a furnace or smoker makes Goji Berry Jam. Both stack to 16.
-
-### Animal food
-
-Foxes can be fed Goji Berries to breed them.
+To drink **Goji Berry Jam**, press and hold use while it is selected in the hotbar. Drinking one restores 8 hunger and 1.6 saturation. It also removes any Poison effect, like a Honey Bottle. The empty Glass Jar is returned to the player, and can be reused.
 
 ### Composting
 
 Placing Goji Berries into a composter has a 30% chance of raising the compost level by 1.
 
+### Breeding
+
+Goji Berries can be used to breed foxes and make baby foxes grow up faster.
+
 ### Trading
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="32" alt="Goji Berries" title="tastyvanilla:berry_goji_berries"> | Butcher (Master) | 10 Goji Berries | 1 Emerald | 12 | 30 | 0.05 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
+| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="32" alt="Goji Berries" title="tastyvanilla:berry_goji_berries"> | Butcher (Master) | 22.2% | 10 × Goji Berries | 1 × Emerald | 12 | 30 | 0.05 |
+
+### Entity movement
+
+A bush slows down any mob or player inside it, at every stage. From its second stage on, it also hurts them while they move. Foxes and bees are not affected. Other mobs walk around the bushes.
 
 ## Seasons
 
@@ -140,12 +147,12 @@ Out of season it grows according to Serene Seasons' own settings. Without Serene
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Goji Berries** | `tastyvanilla:berry_goji_berries` | Item | `item.tastyvanilla.berry_goji_berries` | `#minecraft:fox_food`<br>`#sereneseasons:autumn_crops`<br>`#sereneseasons:summer_crops`<br>`#sereneseasons:winter_crops` |
-| **Goji Berry Mash** | `tastyvanilla:jam_goji_berry_mash` | Item | `item.tastyvanilla.jam_goji_berry_mash` | - |
-| **Goji Berry Jam** | `tastyvanilla:jam_goji_berry` | Item | `item.tastyvanilla.jam_goji_berry` | - |
-| **Goji Berry Bush** | `tastyvanilla:berry_goji_berry_bush` | Block | `block.tastyvanilla.berry_goji_berry_bush` | `#minecraft:bee_growables`<br>`#minecraft:fall_damage_resetting`<br>`#minecraft:happy_ghast_avoids`<br>`#minecraft:prevent_mob_spawning_inside`<br>`#sereneseasons:autumn_crops`<br>`#sereneseasons:summer_crops`<br>`#sereneseasons:winter_crops` |
+| Name | Identifier | Form | Block tags | Item tags | Translation key |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Goji Berries** | `tastyvanilla:berry_goji_berries` | Item | - | `fox_food`<br>`sereneseasons:autumn_crops`<br>`sereneseasons:summer_crops`<br>`sereneseasons:winter_crops` | `item.tastyvanilla.berry_goji_berries` |
+| **Goji Berry Mash** | `tastyvanilla:jam_goji_berry_mash` | Item | - | - | `item.tastyvanilla.jam_goji_berry_mash` |
+| **Goji Berry Jam** | `tastyvanilla:jam_goji_berry` | Item | - | - | `item.tastyvanilla.jam_goji_berry` |
+| **Goji Berry Bush** | `tastyvanilla:berry_goji_berry_bush` | Block | `bee_growables`<br>`fall_damage_resetting`<br>`happy_ghast_avoids`<br>`prevent_mob_spawning_inside`<br>`sereneseasons:autumn_crops`<br>`sereneseasons:summer_crops`<br>`sereneseasons:winter_crops` | - | `block.tastyvanilla.berry_goji_berry_bush` |
 
 ### Block states
 

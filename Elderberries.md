@@ -2,18 +2,23 @@
 <tr><th colspan="2">Elderberries</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="64" alt="Elderberries" title="tastyvanilla:berry_elderberries"><br><b>Elderberries</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_elderberry_mash.png" width="64" alt="Elderberry Mash" title="tastyvanilla:jam_elderberry_mash"><br><b>Elderberry Mash</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_elderberry.png" width="64" alt="Elderberry Jam" title="tastyvanilla:jam_elderberry"><br><b>Elderberry Jam</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_elderberry_bush_stage3.png" width="64" alt="Elderberry Bush" title="Elderberry Bush"><br><b>Elderberry Bush</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Elderberries: Yes (64)<br>Mash, Jam: Yes (16)</td></tr>
+<tr><th align="left">Consumption time</th><td>Elderberries:<br>32 game ticks (1.6 seconds)<br>Mash, Jam:<br>40 game ticks (2 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>Elderberries: 2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><br>Mash: 3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Jam: 8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>Elderberries: 0.4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Mash: 0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Jam: 1.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>Elderberries:<br>1.6 s (32 ticks)<br>Mash, Jam: 2 s (40 ticks)</td></tr>
-<tr><th align="left">Status effects</th><td>Mash, Jam: Cures Poison</td></tr>
+<tr><th align="left">Saturation boost</th><td>Elderberries:<br>Heals 0.27 HP in 0.13 s<br>Mash:<br>Heals 0.4 HP in 0.2 s<br>Jam:<br>Heals 1.07 HP in 0.53 s</td></tr>
+<tr><th align="left">Status effects</th><td>Mash, Jam: Clears Poison</td></tr>
 <tr><th align="left">Always consumable</th><td>Elderberries, Jam: No<br>Mash: Yes</td></tr>
-<tr><th align="left">Tool</th><td>None</td></tr>
-<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Elderberries: Yes (64)<br>Mash, Jam: Yes (16)</td></tr>
+<tr><th align="left">Tool</th><td>Any tool</td></tr>
 <tr><th align="left">Blast resistance</th><td>0</td></tr>
+<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Luminous</th><td>No</td></tr>
+<tr><th align="left">Transparent</th><td>Yes</td></tr>
 <tr><th align="left">Flammable</th><td>Yes</td></tr>
+<tr><th align="left">Catches fire from lava</th><td>No</td></tr>
+<tr><th align="left">Map color</th><td>7 PLANT</td></tr>
+<tr><th align="left">Note block instrument</th><td>Default (Harp)</td></tr>
 </table>
 
 **Elderberries** are a food item obtained from elderberry bushes and used to plant them. Elderberry bushes are thorny plants that grow wild in Birch Forest and Old Growth Birch Forest. Elderberries can be made into **Elderberry Mash** and then cooked into **Elderberry Jam**.
@@ -24,19 +29,19 @@
 
 1. [Obtaining](#obtaining)
    - [Natural generation](#natural-generation)
-   - [Harvesting](#harvesting)
    - [Breaking](#breaking)
+   - [Harvesting](#harvesting)
    - [Crafting](#crafting)
    - [Cooking](#cooking)
    - [Trading](#trading)
 2. [Usage](#usage)
-   - [Placement and growth](#placement-and-growth)
-   - [Entity movement](#entity-movement)
+   - [Placement](#placement)
+   - [Growth](#growth)
    - [Food](#food)
-   - [Jam](#jam)
-   - [Animal food](#animal-food)
    - [Composting](#composting)
+   - [Breeding](#breeding)
    - [Trading](#trading-1)
+   - [Entity movement](#entity-movement)
 3. [Seasons](#seasons)
 4. [Data values](#data-values)
    - [ID](#id)
@@ -56,10 +61,6 @@ Elderberry bushes generate fully grown, in small patches on grass blocks, placed
 - Birch Forest
 - Old Growth Birch Forest
 
-### Harvesting
-
-Using an elderberry bush in its third growth stage drops 1-2 Elderberries, and in its final stage 2-3 Elderberries. The bush goes back to its second stage and grows again.
-
 ### Breaking
 
 | Growth stage | Default | Fortune I | Fortune II | Fortune III |
@@ -68,61 +69,67 @@ Using an elderberry bush in its third growth stage drops 1-2 Elderberries, and i
 | Some berries (stage 3) | 1-2 Elderberries | 1-3 Elderberries | 1-4 Elderberries | 1-5 Elderberries |
 | Younger stages | Nothing | Nothing | Nothing | Nothing |
 
+### Harvesting
+
+Using an elderberry bush in its third growth stage drops 1-2 Elderberries, and in its final stage 2-3 Elderberries. The bush goes back to its second stage and grows again.
+
 ### Crafting
 
 <table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b>Elderberry Mash</b></td><td>6 <a href="Elderberries">Elderberries</a> + 2 Honey Bottle or Sugar + <a href="Glass-Jar">Glass Jar</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="32" alt="Elderberries" title="Elderberries"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="32" alt="Elderberries" title="Elderberries"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="32" alt="Elderberries" title="Elderberries"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_elderberry_mash.png" width="32" alt="Elderberry Mash" title="Elderberry Mash"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="32" alt="Elderberries" title="Elderberries"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="32" alt="Elderberries" title="Elderberries"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="32" alt="Elderberries" title="Elderberries"></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/honey_bottle.png" width="32" alt="Honey Bottle or Sugar" title="Honey Bottle or Sugar"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/glass_jar.png" width="32" alt="Glass Jar" title="Glass Jar"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/honey_bottle.png" width="32" alt="Honey Bottle or Sugar" title="Honey Bottle or Sugar"></td></tr></table><br><i>Shapeless</i></td></tr></table>
 
+When crafting, the Honey Bottle leaves an empty Glass Bottle in the crafting grid.
+
 ### Cooking
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_elderberry.png" width="32" alt="Elderberry Jam" title="tastyvanilla:jam_elderberry"> | **Elderberry Jam** | [Elderberry Mash](Elderberries) | 20 s | 10 s | - | 0.35 |
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Elderberry Jam</b></td><td><a href="Elderberries">Elderberry Mash</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_elderberry_mash.png" width="32" alt="Elderberry Mash" title="Elderberry Mash"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_elderberry.png" width="32" alt="Elderberry Jam" title="Elderberry Jam"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Elderberry Mash can be cooked in a furnace (20 seconds) or in a smoker (10 seconds), giving 0.35 experience.
 
 ### Trading
 
-The Wandering Trader can sell it as one of his common trades.
+Wandering traders may sell elderberries for 1 emerald, as one of their ordinary trades.
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Price | Quantity | Trades in stock |
-| :---: | :--- | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="32" alt="Elderberries" title="tastyvanilla:berry_elderberries"> | **Elderberries** | 1 Emerald | 1 | 12 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="32" alt="Elderberries" title="tastyvanilla:berry_elderberries"> | Wandering Trader | Ordinary (5.4%) | 1 × Emerald | 1 × Elderberries | 12 |
 
 ## Usage
 
-### Placement and growth
+### Placement
 
-Elderberries can be placed on the ground to plant an elderberry bush, like sweet berries. The bush grows through 4 stages. Bone Meal makes it grow faster, and bees help it grow too. Bushes catch fire and burn like sweet berry bushes.
+Elderberries can be placed on the ground to plant an elderberry bush, like sweet berries. Bushes catch fire and burn like sweet berry bushes.
+
+### Growth
+
+The bush grows through 4 stages. Bone Meal makes it grow faster.
 
 <table><tr><th>Stage 1</th><th>Stage 2</th><th>Stage 3</th><th>Stage 4</th></tr><tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_elderberry_bush_stage0.png" width="48" alt="Stage 1"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_elderberry_bush_stage1.png" width="48" alt="Stage 2"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_elderberry_bush_stage2.png" width="48" alt="Stage 3"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/berry_elderberry_bush_stage3.png" width="48" alt="Stage 4"></td></tr></table>
 
-### Entity movement
-
-A bush slows down any mob that walks through it, and hurts it while it moves, unless the bush is in its first stage. Foxes and bees are not affected. Other mobs walk around the bushes.
-
 ### Food
 
-Eating **Elderberries** restores 2 hunger and 0.4 saturation.
+To eat **Elderberries**, press and hold use while it is selected in the hotbar. Eating one restores 2 hunger and 0.4 saturation.
 
-Drinking **Elderberry Mash** restores 3 hunger and 0.6 saturation. It cures Poison, like a Honey Bottle. It can be eaten even when the hunger bar is full. The Glass Jar is returned after eating.
+To drink **Elderberry Mash**, press and hold use while it is selected in the hotbar. Drinking one restores 3 hunger and 0.6 saturation. It also removes any Poison effect, like a Honey Bottle. It can be drunk even when the hunger bar is full. The empty Glass Jar is returned to the player, and can be reused.
 
-Drinking **Elderberry Jam** restores 8 hunger and 1.6 saturation. It cures Poison, like a Honey Bottle. The Glass Jar is returned after eating.
-
-### Jam
-
-Elderberry Mash is crafted from 6 Elderberries, 2 Sugar or Honey Bottles (they can be mixed) and a [Glass Jar](Glass-Jar). Cooking it in a furnace or smoker makes Elderberry Jam. Both stack to 16.
-
-### Animal food
-
-Foxes can be fed Elderberries to breed them.
+To drink **Elderberry Jam**, press and hold use while it is selected in the hotbar. Drinking one restores 8 hunger and 1.6 saturation. It also removes any Poison effect, like a Honey Bottle. The empty Glass Jar is returned to the player, and can be reused.
 
 ### Composting
 
 Placing Elderberries into a composter has a 30% chance of raising the compost level by 1.
 
+### Breeding
+
+Elderberries can be used to breed foxes and make baby foxes grow up faster.
+
 ### Trading
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="32" alt="Elderberries" title="tastyvanilla:berry_elderberries"> | Butcher (Master) | 10 Elderberries | 1 Emerald | 12 | 30 | 0.05 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
+| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="32" alt="Elderberries" title="tastyvanilla:berry_elderberries"> | Butcher (Master) | 22.2% | 10 × Elderberries | 1 × Emerald | 12 | 30 | 0.05 |
+
+### Entity movement
+
+A bush slows down any mob or player inside it, at every stage. From its second stage on, it also hurts them while they move. Foxes and bees are not affected. Other mobs walk around the bushes.
 
 ## Seasons
 
@@ -138,12 +145,12 @@ Out of season it grows according to Serene Seasons' own settings. Without Serene
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Elderberries** | `tastyvanilla:berry_elderberries` | Item | `item.tastyvanilla.berry_elderberries` | `#minecraft:fox_food`<br>`#sereneseasons:autumn_crops`<br>`#sereneseasons:summer_crops` |
-| **Elderberry Mash** | `tastyvanilla:jam_elderberry_mash` | Item | `item.tastyvanilla.jam_elderberry_mash` | - |
-| **Elderberry Jam** | `tastyvanilla:jam_elderberry` | Item | `item.tastyvanilla.jam_elderberry` | - |
-| **Elderberry Bush** | `tastyvanilla:berry_elderberry_bush` | Block | `block.tastyvanilla.berry_elderberry_bush` | `#minecraft:bee_growables`<br>`#minecraft:fall_damage_resetting`<br>`#minecraft:happy_ghast_avoids`<br>`#minecraft:prevent_mob_spawning_inside`<br>`#sereneseasons:autumn_crops`<br>`#sereneseasons:summer_crops` |
+| Name | Identifier | Form | Block tags | Item tags | Translation key |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Elderberries** | `tastyvanilla:berry_elderberries` | Item | - | `fox_food`<br>`sereneseasons:autumn_crops`<br>`sereneseasons:summer_crops` | `item.tastyvanilla.berry_elderberries` |
+| **Elderberry Mash** | `tastyvanilla:jam_elderberry_mash` | Item | - | - | `item.tastyvanilla.jam_elderberry_mash` |
+| **Elderberry Jam** | `tastyvanilla:jam_elderberry` | Item | - | - | `item.tastyvanilla.jam_elderberry` |
+| **Elderberry Bush** | `tastyvanilla:berry_elderberry_bush` | Block | `bee_growables`<br>`fall_damage_resetting`<br>`happy_ghast_avoids`<br>`prevent_mob_spawning_inside`<br>`sereneseasons:autumn_crops`<br>`sereneseasons:summer_crops` | - | `block.tastyvanilla.berry_elderberry_bush` |
 
 ### Block states
 

@@ -1,14 +1,15 @@
 <table align="right">
 <tr><th colspan="2">Sourdough Bread</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_sourdough.png" width="64" alt="Sourdough" title="tastyvanilla:dough_sourdough"><br><b>Sourdough</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_sourdough.png" width="64" alt="Sourdough Bread" title="tastyvanilla:bread_sourdough"><br><b>Sourdough Bread</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>Sourdough:<br>40 game ticks (2 seconds)<br>Bread:<br>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>Sourdough: 0<br>Bread: 6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>Sourdough: 0<br>Bread: 7.2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>Sourdough: 2 s (40 ticks)<br>Bread: 1.6 s (32 ticks)</td></tr>
-<tr><th align="left">Status effects</th><td>Sourdough:<br>Nausea (30 s, 80%)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Bread: Heals 4.8 HP in 2.4 s</td></tr>
+<tr><th align="left">Status effects</th><td>Sourdough:<br>Nausea (0:30) (80% chance)</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>No</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Sourdough Bread** is a food item made by baking **Sourdough** in a furnace or smoker.
@@ -37,19 +38,21 @@
 
 <table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b>Sourdough</b></td><td><a href="Flour">Flour</a> + Water Bucket + <a href="Salt">Salt</a> + <a href="Yeast">Yeast</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/flour.png" width="32" alt="Flour" title="Flour"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/water_bucket.png" width="32" alt="Water Bucket" title="Water Bucket"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_sourdough.png" width="32" alt="Sourdough" title="Sourdough"><b>3</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/yeast.png" width="32" alt="Yeast" title="Yeast"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
 
+When crafting, the Water Bucket leaves an empty Bucket in the crafting grid.
+
 ### Cooking
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_sourdough.png" width="32" alt="Sourdough Bread" title="tastyvanilla:bread_sourdough"> | **Sourdough Bread** | [Sourdough](Sourdough-Bread) | 10 s | 5 s | - | 0.35 |
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Sourdough Bread</b></td><td><a href="Sourdough-Bread">Sourdough</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_sourdough.png" width="32" alt="Sourdough" title="Sourdough"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_sourdough.png" width="32" alt="Sourdough Bread" title="Sourdough Bread"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Sourdough can be cooked in a furnace (10 seconds) or in a smoker (5 seconds), giving 0.35 experience.
 
 ## Usage
 
 ### Food
 
-**Sourdough** can be eaten, but restores no hunger or saturation. It has an 80% chance to give Nausea for 30 seconds.
+**Sourdough** can be eaten by pressing and holding use while it is selected in the hotbar. It plays the drinking animation, and restores no hunger or saturation. It has an 80% chance to give Nausea for 30 seconds.
 
-Eating **Sourdough Bread** restores 6 hunger and 7.2 saturation.
+To eat **Sourdough Bread**, press and hold use while it is selected in the hotbar. Eating one restores 6 hunger and 7.2 saturation.
 
 ### Composting
 
@@ -59,10 +62,10 @@ Placing Sourdough into a composter has a 65% chance of raising the compost level
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Sourdough** | `tastyvanilla:dough_sourdough` | Item | `item.tastyvanilla.dough_sourdough` | - |
-| **Sourdough Bread** | `tastyvanilla:bread_sourdough` | Item | `item.tastyvanilla.bread_sourdough` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Sourdough** | `tastyvanilla:dough_sourdough` | Item | `item.tastyvanilla.dough_sourdough` |
+| **Sourdough Bread** | `tastyvanilla:bread_sourdough` | Item | `item.tastyvanilla.bread_sourdough` |
 
 ## Navigation
 

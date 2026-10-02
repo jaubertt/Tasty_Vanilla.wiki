@@ -1,14 +1,15 @@
 <table align="right">
 <tr><th colspan="2">Cat Eye</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="64" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"><br><b>Cat Eye</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>1 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
-<tr><th align="left">Status effects</th><td>Night Vision (20 s, 100%)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 0.4 HP in 0.2 s</td></tr>
+<tr><th align="left">Status effects</th><td>Night Vision (0:20)</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Cat Eye** is a food item dropped by cats and ocelots when killed. It can't be cooked. Eating it gives a short potion effect.
@@ -22,7 +23,7 @@
    - [Generated loot](#generated-loot)
 2. [Usage](#usage)
    - [Food](#food)
-   - [Brewing](#brewing)
+   - [Brewing ingredient](#brewing-ingredient)
    - [Trading](#trading)
 3. [Data values](#data-values)
    - [ID](#id)
@@ -36,9 +37,7 @@
 
 ### Mob loot
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Mob | Default | Looting I | Looting II | Looting III |
-| :---: | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="32" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"> | Cat, Ocelot | 0-2 | 0-3 | 0-4 | 0-5 |
+<table><tr><th rowspan="2"></th><th rowspan="2">Mob</th><th colspan="4">Quantity</th></tr><tr><th>Default</th><th>Looting I</th><th>Looting II</th><th>Looting III</th></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="32" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"></td><td>Cat, Ocelot</td><td align="center">0-2</td><td align="center">0-3</td><td align="center">0-4</td><td align="center">0-5</td></tr></table>
 
 ### Generated loot
 
@@ -52,9 +51,9 @@ Chance is the chance of finding at least one in a newly generated chest.
 
 ### Food
 
-Eating **Cat Eye** restores 1 hunger and 0.6 saturation. It gives Night Vision for 20 seconds.
+To eat **Cat Eye**, press and hold use while it is selected in the hotbar. Eating one restores 1 hunger and 0.6 saturation. It gives Night Vision for 20 seconds.
 
-### Brewing
+### Brewing ingredient
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Base potion | Result |
 | :---: | :--- | :--- |
@@ -64,17 +63,17 @@ The potions can be extended with Redstone and made into splash and lingering pot
 
 ### Trading
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="32" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"> | Cleric (Journeyman) | 2 Cat Eye | 1 Emerald | 12 | 20 | 0.05 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
+| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_cat.png" width="32" alt="Cat Eye" title="tastyvanilla:raw_meat_cat"> | Cleric (Journeyman) | 50% | 2 × Cat Eye | 1 × Emerald | 12 | 20 | 0.05 |
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Cat Eye** | `tastyvanilla:raw_meat_cat` | Item | `item.tastyvanilla.raw_meat_cat` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Cat Eye** | `tastyvanilla:raw_meat_cat` | Item | `item.tastyvanilla.raw_meat_cat` |
 
 ## Navigation
 

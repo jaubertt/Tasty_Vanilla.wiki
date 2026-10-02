@@ -1,13 +1,14 @@
 <table align="right">
 <tr><th colspan="2">Roasted Garlic</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_roasted_garlic.png" width="64" alt="Roasted Garlic" title="tastyvanilla:food_roasted_garlic"><br><b>Roasted Garlic</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>5 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 4 HP in 2 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Roasted Garlic** is a food item made by cooking Garlic in a furnace, smoker or campfire.
@@ -33,15 +34,15 @@
 
 ### Cooking
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_roasted_garlic.png" width="32" alt="Roasted Garlic" title="tastyvanilla:food_roasted_garlic"> | **Roasted Garlic** | [Garlic](Garlic) | 10 s | 5 s | 30 s | 0.35 |
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Roasted Garlic</b></td><td><a href="Garlic">Garlic</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="Garlic"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_roasted_garlic.png" width="32" alt="Roasted Garlic" title="Roasted Garlic"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Garlic can be cooked in a furnace (10 seconds), in a smoker (5 seconds) or on a campfire (30 seconds), giving 0.35 experience (furnace and smoker only).
 
 ## Usage
 
 ### Food
 
-Eating **Roasted Garlic** restores 5 hunger and 6 saturation.
+To eat **Roasted Garlic**, press and hold use while it is selected in the hotbar. Eating one restores 5 hunger and 6 saturation.
 
 ### Composting
 
@@ -51,9 +52,9 @@ Placing Roasted Garlic into a composter has an 85% chance of raising the compost
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Roasted Garlic** | `tastyvanilla:food_roasted_garlic` | Item | `item.tastyvanilla.food_roasted_garlic` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Roasted Garlic** | `tastyvanilla:food_roasted_garlic` | Item | `item.tastyvanilla.food_roasted_garlic` |
 
 ## Navigation
 

@@ -1,13 +1,14 @@
 <table align="right">
 <tr><th colspan="2">Sweet Berry Cookie</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cookie_sweet_berry.png" width="64" alt="Sweet Berry Cookie" title="tastyvanilla:cookie_sweet_berry"><br><b>Sweet Berry Cookie</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 0.4 HP in 0.2 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Sweet Berry Cookie** is a food item crafted like a vanilla cookie, with Sweet Berries as the flavor.
@@ -20,7 +21,6 @@
    - [Crafting](#crafting)
 2. [Usage](#usage)
    - [Food](#food)
-   - [Animal food](#animal-food)
    - [Composting](#composting)
 3. [Data values](#data-values)
    - [ID](#id)
@@ -40,11 +40,7 @@
 
 ### Food
 
-Eating **Sweet Berry Cookie** restores 3 hunger and 0.6 saturation.
-
-### Animal food
-
-Like the vanilla Cookie, Sweet Berry Cookie is poisonous to parrots.
+To eat **Sweet Berry Cookie**, press and hold use while it is selected in the hotbar. Eating one restores 3 hunger and 0.6 saturation. Like the vanilla Cookie, it is poisonous to parrots.
 
 ### Composting
 
@@ -54,9 +50,9 @@ Placing Sweet Berry Cookie into a composter has an 85% chance of raising the com
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
+| Name | Identifier | Form | Item tags | Translation key |
 | :--- | :--- | :--- | :--- | :--- |
-| **Sweet Berry Cookie** | `tastyvanilla:cookie_sweet_berry` | Item | `item.tastyvanilla.cookie_sweet_berry` | `#minecraft:parrot_poisonous_food` |
+| **Sweet Berry Cookie** | `tastyvanilla:cookie_sweet_berry` | Item | `parrot_poisonous_food` | `item.tastyvanilla.cookie_sweet_berry` |
 
 ## Navigation
 

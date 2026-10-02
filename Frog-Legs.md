@@ -1,14 +1,15 @@
 <table align="right">
 <tr><th colspan="2">Frog Legs</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_frog.png" width="64" alt="Frog Legs" title="tastyvanilla:raw_meat_frog"><br><b>Frog Legs</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_frog.png" width="64" alt="Cooked Frog Legs" title="tastyvanilla:cooked_meat_frog"><br><b>Cooked Frog Legs</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>Legs: 2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><br>Cooked: 5 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>Legs: 0.4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Cooked: 6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
-<tr><th align="left">Status effects</th><td>Legs: Hunger (30 s, 30%)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Legs: Heals 0.27 HP in 0.13 s<br>Cooked: Heals 4 HP in 2 s</td></tr>
+<tr><th align="left">Status effects</th><td>Legs:<br>Hunger (0:30) (30% chance)</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Frog Legs** are a food item dropped by frogs when killed. They can be cooked into **Cooked Frog Legs**.
@@ -18,14 +19,13 @@
 **Contents**
 
 1. [Obtaining](#obtaining)
-   - [Cooking](#cooking)
    - [Mob loot](#mob-loot)
+   - [Cooking](#cooking)
    - [Generated loot](#generated-loot)
 2. [Usage](#usage)
    - [Food](#food)
-   - [Recipes that take any cooked meat](#recipes-that-take-any-cooked-meat)
    - [Crafting ingredient](#crafting-ingredient)
-   - [Animal food](#animal-food)
+   - [Wolves](#wolves)
    - [Trading](#trading)
 3. [Data values](#data-values)
    - [ID](#id)
@@ -37,19 +37,17 @@
 
 ## Obtaining
 
-### Cooking
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_frog.png" width="32" alt="Cooked Frog Legs" title="tastyvanilla:cooked_meat_frog"> | **Cooked Frog Legs** | [Frog Legs](Frog-Legs) | 10 s | 5 s | 30 s | 0.35 |
-
 ### Mob loot
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Mob | Default | Looting I | Looting II | Looting III |
-| :---: | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_frog.png" width="32" alt="Frog Legs" title="tastyvanilla:raw_meat_frog"> | Frog | 1 | 1-2 | 1-3 | 1-4 |
+<table><tr><th rowspan="2"></th><th rowspan="2">Mob</th><th colspan="4">Quantity</th></tr><tr><th>Default</th><th>Looting I</th><th>Looting II</th><th>Looting III</th></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_frog.png" width="32" alt="Frog Legs" title="tastyvanilla:raw_meat_frog"></td><td>Frog</td><td align="center">1</td><td align="center">1-2</td><td align="center">1-3</td><td align="center">1-4</td></tr></table>
 
 If the mob dies while on fire, or is killed with a weapon enchanted with Fire Aspect, the meat drops already cooked.
+
+### Cooking
+
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Cooked Frog Legs</b></td><td><a href="Frog-Legs">Frog Legs</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_frog.png" width="32" alt="Frog Legs" title="Frog Legs"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_frog.png" width="32" alt="Cooked Frog Legs" title="Cooked Frog Legs"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Frog Legs can be cooked in a furnace (10 seconds), in a smoker (5 seconds) or on a campfire (30 seconds), giving 0.35 experience (furnace and smoker only).
 
 ### Generated loot
 
@@ -63,38 +61,34 @@ Chance is the chance of finding at least one in a newly generated chest.
 
 ### Food
 
-Eating **Frog Legs** restores 2 hunger and 0.4 saturation. It has a 30% chance to give Hunger for 30 seconds.
+To eat **Frog Legs**, press and hold use while it is selected in the hotbar. Eating one restores 2 hunger and 0.4 saturation. It has a 30% chance to give Hunger for 30 seconds.
 
-Eating **Cooked Frog Legs** restores 5 hunger and 6 saturation.
-
-### Recipes that take any cooked meat
-
-Cooked Frog Legs is in the `c:foods/cooked_meat` tag, so it works in every recipe that asks for any cooked meat: the [Wrap](Wrap), the [Chili Stew](Chili-Stew) and the [Meat Pie](Meat-Pie).
+To eat **Cooked Frog Legs**, press and hold use while it is selected in the hotbar. Eating one restores 5 hunger and 6 saturation.
 
 ### Crafting ingredient
 
-<table><tr><th>Name</th><th>Ingredients</th><th>Recipe</th></tr><tr><td><b><a href="Chili-Stew">Chili Stew</a></b></td><td>Bowl + Any Cooked Meat + <a href="Tomato">Tomato</a> + <a href="Chili">Chili</a> + <a href="Salt">Salt</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/bowl.png" width="32" alt="Bowl" title="Bowl"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="32" alt="Tomato" title="Tomato"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_chilli_stew.png" width="32" alt="Chili Stew" title="Chili Stew"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="Chili"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr><tr><td><b><a href="Meat-Pie">Meat Pie</a></b></td><td>Any Egg + <a href="Salt">Salt</a> + Any Cooked Meat + Potato</td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/egg.png" width="32" alt="Any Egg" title="Any Egg"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/pie_meat.png" width="32" alt="Meat Pie" title="Meat Pie"></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/potato.png" width="32" alt="Potato" title="Potato"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr><tr><td><b><a href="Wrap">Wrap</a></b></td><td>Any Cooked Meat + <a href="Tomato">Tomato</a> + <a href="Lettuce">Lettuce</a> + <a href="Flatbread">Flatbread</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="32" alt="Tomato" title="Tomato"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/lettuce.png" width="32" alt="Lettuce" title="Lettuce"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_wrap.png" width="32" alt="Wrap" title="Wrap"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_flatbread.png" width="32" alt="Flatbread" title="Flatbread"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
+Cooked Frog Legs are in the `c:foods/cooked_meat` tag, so they work in every recipe that takes any cooked meat.
 
-### Animal food
+<table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b><a href="Chili-Stew">Chili Stew</a></b></td><td>Bowl + Any Cooked Meat + <a href="Tomato">Tomato</a> + <a href="Chili">Chili</a> + <a href="Salt">Salt</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/bowl.png" width="32" alt="Bowl" title="Bowl"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="32" alt="Tomato" title="Tomato"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_chilli_stew.png" width="32" alt="Chili Stew" title="Chili Stew"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="Chili"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr><tr><td><b><a href="Meat-Pie">Meat Pie</a></b></td><td>Any Egg + <a href="Salt">Salt</a> + Any Cooked Meat + Potato</td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/egg.png" width="32" alt="Any Egg" title="Any Egg"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/pie_meat.png" width="32" alt="Meat Pie" title="Meat Pie"></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/potato.png" width="32" alt="Potato" title="Potato"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr><tr><td><b><a href="Wrap">Wrap</a></b></td><td>Any Cooked Meat + <a href="Tomato">Tomato</a> + <a href="Lettuce">Lettuce</a> + <a href="Flatbread">Flatbread</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="32" alt="Tomato" title="Tomato"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/lettuce.png" width="32" alt="Lettuce" title="Lettuce"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_wrap.png" width="32" alt="Wrap" title="Wrap"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_flatbread.png" width="32" alt="Flatbread" title="Flatbread"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
 
-Tamed wolves can be fed Frog Legs, because they are in the `minecraft:meat` tag.
+### Wolves
 
-Tamed wolves can be fed Cooked Frog Legs, because they are in the `minecraft:meat` tag.
+Frog Legs and Cooked Frog Legs can be used to breed and heal tamed wolves, and to make baby wolves grow up faster, because they are in the `minecraft:meat` tag.
 
 ### Trading
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_frog.png" width="32" alt="Frog Legs" title="tastyvanilla:raw_meat_frog"> | Cleric (Journeyman) | 6 Frog Legs | 1 Emerald | 12 | 20 | 0.05 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
+| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_frog.png" width="32" alt="Frog Legs" title="tastyvanilla:raw_meat_frog"> | Cleric (Journeyman) | 50% | 6 × Frog Legs | 1 × Emerald | 12 | 20 | 0.05 |
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
+| Name | Identifier | Form | Item tags | Translation key |
 | :--- | :--- | :--- | :--- | :--- |
-| **Frog Legs** | `tastyvanilla:raw_meat_frog` | Item | `item.tastyvanilla.raw_meat_frog` | `#minecraft:meat` |
-| **Cooked Frog Legs** | `tastyvanilla:cooked_meat_frog` | Item | `item.tastyvanilla.cooked_meat_frog` | `#c:foods/cooked_meat`<br>`#minecraft:meat` |
+| **Frog Legs** | `tastyvanilla:raw_meat_frog` | Item | `meat` | `item.tastyvanilla.raw_meat_frog` |
+| **Cooked Frog Legs** | `tastyvanilla:cooked_meat_frog` | Item | `c:foods/cooked_meat`<br>`meat` | `item.tastyvanilla.cooked_meat_frog` |
 
 ## Navigation
 

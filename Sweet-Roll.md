@@ -1,14 +1,15 @@
 <table align="right">
 <tr><th colspan="2">Sweet Roll</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_sweet_roll.png" width="64" alt="Sweet Roll Dough" title="tastyvanilla:dough_sweet_roll"><br><b>Sweet Roll Dough</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_sweet_roll.png" width="64" alt="Sweet Roll" title="tastyvanilla:bread_sweet_roll"><br><b>Sweet Roll</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>Dough:<br>40 game ticks (2 seconds)<br>Roll:<br>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>Dough: 0<br>Roll: 8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>Dough: 0<br>Roll: 4.8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>Dough: 2 s (40 ticks)<br>Roll: 1.6 s (32 ticks)</td></tr>
-<tr><th align="left">Status effects</th><td>Dough: Nausea (30 s, 80%)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Roll: Heals 3.2 HP in 1.6 s</td></tr>
+<tr><th align="left">Status effects</th><td>Dough:<br>Nausea (0:30) (80% chance)</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>No</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Sweet Roll** is a food item made by baking **Sweet Roll Dough** in a furnace or smoker.
@@ -37,19 +38,21 @@
 
 <table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b>Sweet Roll Dough</b></td><td><a href="Flour">Flour</a> + Milk Bucket + Sugar + <a href="Butter">Butter</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/flour.png" width="32" alt="Flour" title="Flour"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/milk_bucket.png" width="32" alt="Milk Bucket" title="Milk Bucket"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/sugar.png" width="32" alt="Sugar" title="Sugar"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_sweet_roll.png" width="32" alt="Sweet Roll Dough" title="Sweet Roll Dough"><b>3</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/butter.png" width="32" alt="Butter" title="Butter"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
 
+When crafting, the Milk Bucket leaves an empty Bucket in the crafting grid.
+
 ### Cooking
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_sweet_roll.png" width="32" alt="Sweet Roll" title="tastyvanilla:bread_sweet_roll"> | **Sweet Roll** | [Sweet Roll Dough](Sweet-Roll) | 10 s | 5 s | - | 0.35 |
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Sweet Roll</b></td><td><a href="Sweet-Roll">Sweet Roll Dough</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_sweet_roll.png" width="32" alt="Sweet Roll Dough" title="Sweet Roll Dough"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_sweet_roll.png" width="32" alt="Sweet Roll" title="Sweet Roll"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Sweet Roll Dough can be cooked in a furnace (10 seconds) or in a smoker (5 seconds), giving 0.35 experience.
 
 ## Usage
 
 ### Food
 
-**Sweet Roll Dough** can be eaten, but restores no hunger or saturation. It has an 80% chance to give Nausea for 30 seconds.
+**Sweet Roll Dough** can be eaten by pressing and holding use while it is selected in the hotbar. It plays the drinking animation, and restores no hunger or saturation. It has an 80% chance to give Nausea for 30 seconds.
 
-Eating **Sweet Roll** restores 8 hunger and 4.8 saturation.
+To eat **Sweet Roll**, press and hold use while it is selected in the hotbar. Eating one restores 8 hunger and 4.8 saturation.
 
 ### Composting
 
@@ -59,10 +62,10 @@ Placing Sweet Roll Dough into a composter has a 65% chance of raising the compos
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Sweet Roll Dough** | `tastyvanilla:dough_sweet_roll` | Item | `item.tastyvanilla.dough_sweet_roll` | - |
-| **Sweet Roll** | `tastyvanilla:bread_sweet_roll` | Item | `item.tastyvanilla.bread_sweet_roll` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Sweet Roll Dough** | `tastyvanilla:dough_sweet_roll` | Item | `item.tastyvanilla.dough_sweet_roll` |
+| **Sweet Roll** | `tastyvanilla:bread_sweet_roll` | Item | `item.tastyvanilla.bread_sweet_roll` |
 
 ## Navigation
 

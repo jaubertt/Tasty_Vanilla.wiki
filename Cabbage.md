@@ -1,17 +1,22 @@
 <table align="right">
 <tr><th colspan="2">Cabbage</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="64" alt="Cabbage" title="tastyvanilla:cabbage"><br><b>Cabbage</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/cabbage_crop_stage7.png" width="64" alt="Cabbage Crop" title="Cabbage Crop"><br><b>Cabbage Crop</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>3.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 2.4 HP in 1.2 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
-<tr><th align="left">Tool</th><td>None</td></tr>
-<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Tool</th><td>Any tool</td></tr>
 <tr><th align="left">Blast resistance</th><td>0</td></tr>
+<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Luminous</th><td>No</td></tr>
+<tr><th align="left">Transparent</th><td>Yes</td></tr>
 <tr><th align="left">Flammable</th><td>No</td></tr>
+<tr><th align="left">Catches fire from lava</th><td>No</td></tr>
+<tr><th align="left">Map color</th><td>7 PLANT</td></tr>
+<tr><th align="left">Note block instrument</th><td>Default (Harp)</td></tr>
 </table>
 
 **Cabbage** is a food item that is also used to plant cabbage crops, like a vanilla carrot or potato. Cabbage crops are planted on farmland and grow more cabbages.
@@ -25,13 +30,13 @@
    - [Generated loot](#generated-loot)
    - [Trading](#trading)
 2. [Usage](#usage)
-   - [Farming](#farming)
    - [Food](#food)
-   - [Crafting ingredient](#crafting-ingredient)
-   - [Animal food](#animal-food)
+   - [Farming](#farming)
+   - [Breeding](#breeding)
    - [Villagers](#villagers)
-   - [Composting](#composting)
    - [Trading](#trading-1)
+   - [Crafting ingredient](#crafting-ingredient)
+   - [Composting](#composting)
 3. [Seasons](#seasons)
 4. [Data values](#data-values)
    - [ID](#id)
@@ -55,20 +60,24 @@
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Structure | Container | Quantity | Chance |
 | :---: | :--- | :--- | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="32" alt="Cabbage" title="tastyvanilla:cabbage"> | **Cabbage** | Snowy village | House chest | 1-7 | 54.1% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="32" alt="Cabbage" title="tastyvanilla:cabbage"> | **Cabbage** | Village | Snowy house chest | 1-7 | 54.1% |
 | <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="32" alt="Cabbage" title="tastyvanilla:cabbage"> | **Cabbage** | Shipwreck | Supply chest | 2-8 | 25.7% |
 
 Chance is the chance of finding at least one in a newly generated chest.
 
 ### Trading
 
-The Wandering Trader can sell it as one of his common trades.
+Wandering traders may sell cabbages for 1 emerald, as one of their ordinary trades.
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Price | Quantity | Trades in stock |
-| :---: | :--- | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="32" alt="Cabbage" title="tastyvanilla:cabbage"> | **Cabbage** | 1 Emerald | 1 | 12 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="32" alt="Cabbage" title="tastyvanilla:cabbage"> | Wandering Trader | Ordinary (5.4%) | 1 × Emerald | 1 × Cabbage | 12 |
 
 ## Usage
+
+### Food
+
+To eat **Cabbage**, press and hold use while it is selected in the hotbar. Eating one restores 3 hunger and 3.6 saturation.
 
 ### Farming
 
@@ -76,31 +85,27 @@ Cabbage can be planted on farmland. The crop grows through 8 stages, like wheat 
 
 <table><tr><th>Stage 1</th><th>Stage 2</th><th>Stage 3</th><th>Stage 4</th><th>Stage 5</th><th>Stage 6</th><th>Stage 7</th><th>Stage 8</th></tr><tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/cabbage_crop_stage0.png" width="48" alt="Stage 1"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/cabbage_crop_stage1.png" width="48" alt="Stage 2"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/cabbage_crop_stage2.png" width="48" alt="Stage 3"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/cabbage_crop_stage3.png" width="48" alt="Stage 4"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/cabbage_crop_stage4.png" width="48" alt="Stage 5"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/cabbage_crop_stage5.png" width="48" alt="Stage 6"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/cabbage_crop_stage6.png" width="48" alt="Stage 7"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/cabbage_crop_stage7.png" width="48" alt="Stage 8"></td></tr></table>
 
-### Food
+### Breeding
 
-Eating **Cabbage** restores 3 hunger and 3.6 saturation.
-
-### Crafting ingredient
-
-<table><tr><th>Name</th><th>Ingredients</th><th>Recipe</th></tr><tr><td><b><a href="Coleslaw">Coleslaw</a></b></td><td>Bowl + Any Egg + <a href="Cabbage">Cabbage</a> + <a href="Lettuce">Lettuce</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/bowl.png" width="32" alt="Bowl" title="Bowl"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/egg.png" width="32" alt="Any Egg" title="Any Egg"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="32" alt="Cabbage" title="Cabbage"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_coleslaw.png" width="32" alt="Coleslaw" title="Coleslaw"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/lettuce.png" width="32" alt="Lettuce" title="Lettuce"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
-
-### Animal food
-
-Pigs and Rabbits can be fed Cabbage to breed them or lead them around.
+Cabbage can be used to breed pigs and rabbits, lead them around, and make their babies grow up faster.
 
 ### Villagers
 
 Villagers count Cabbage as food, worth 1 point like a carrot or potato, so they can share it and breed. Farmer villagers plant Cabbage on farmland and harvest the grown crops.
 
+### Trading
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
+| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="32" alt="Cabbage" title="tastyvanilla:cabbage"> | Farmer (Novice) | 15.4% | 20 × Cabbage | 1 × Emerald | 16 | 2 | 0.05 |
+
+### Crafting ingredient
+
+<table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b><a href="Coleslaw">Coleslaw</a></b></td><td>Bowl + Any Egg + <a href="Cabbage">Cabbage</a> + <a href="Lettuce">Lettuce</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/bowl.png" width="32" alt="Bowl" title="Bowl"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/egg.png" width="32" alt="Any Egg" title="Any Egg"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="32" alt="Cabbage" title="Cabbage"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_coleslaw.png" width="32" alt="Coleslaw" title="Coleslaw"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/lettuce.png" width="32" alt="Lettuce" title="Lettuce"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
+
 ### Composting
 
 Placing Cabbage into a composter has a 65% chance of raising the compost level by 1.
-
-### Trading
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cabbage.png" width="32" alt="Cabbage" title="tastyvanilla:cabbage"> | Farmer (Novice) | 20 Cabbage | 1 Emerald | 16 | 2 | 0.05 |
 
 ## Seasons
 
@@ -116,16 +121,16 @@ Out of season it grows according to Serene Seasons' own settings. Without Serene
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Cabbage** | `tastyvanilla:cabbage` | Item | `item.tastyvanilla.cabbage` | `#minecraft:pig_food`<br>`#minecraft:rabbit_food`<br>`#minecraft:villager_picks_up`<br>`#minecraft:villager_plantable_seeds`<br>`#sereneseasons:autumn_crops`<br>`#sereneseasons:spring_crops` |
-| **Cabbage Crop** | `tastyvanilla:cabbage_crop` | Block | `block.tastyvanilla.cabbage_crop` | `#minecraft:crops`<br>`#minecraft:maintains_farmland`<br>`#sereneseasons:autumn_crops`<br>`#sereneseasons:spring_crops` |
+| Name | Identifier | Form | Block tags | Item tags | Translation key |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Cabbage** | `tastyvanilla:cabbage` | Item | - | `pig_food`<br>`rabbit_food`<br>`villager_picks_up`<br>`villager_plantable_seeds`<br>`sereneseasons:autumn_crops`<br>`sereneseasons:spring_crops` | `item.tastyvanilla.cabbage` |
+| **Cabbage Crop** | `tastyvanilla:cabbage_crop` | Block | `crops`<br>`maintains_farmland`<br>`sereneseasons:autumn_crops`<br>`sereneseasons:spring_crops` | - | `block.tastyvanilla.cabbage_crop` |
 
 ### Block states
 
 | Name | Default value | Allowed values | Description |
 | :--- | :--- | :--- | :--- |
-| age | 0 | 0 to 7 | The growth stage. 7 is fully grown. |
+| age | 0 | 0, 1, 2, 3, 4, 5, 6, 7 | The growth stage. 7 is fully grown. |
 
 ## Navigation
 

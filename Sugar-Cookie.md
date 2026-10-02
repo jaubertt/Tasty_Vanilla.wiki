@@ -1,13 +1,14 @@
 <table align="right">
 <tr><th colspan="2">Sugar Cookie</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cookie_sugar.png" width="64" alt="Sugar Cookie" title="tastyvanilla:cookie_sugar"><br><b>Sugar Cookie</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>0.4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 0.27 HP in 0.13 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Sugar Cookie** is a food item crafted like a vanilla cookie, with Sugar as the flavor.
@@ -20,7 +21,6 @@
    - [Crafting](#crafting)
 2. [Usage](#usage)
    - [Food](#food)
-   - [Animal food](#animal-food)
    - [Composting](#composting)
 3. [Data values](#data-values)
    - [ID](#id)
@@ -40,11 +40,7 @@
 
 ### Food
 
-Eating **Sugar Cookie** restores 2 hunger and 0.4 saturation.
-
-### Animal food
-
-Like the vanilla Cookie, Sugar Cookie is poisonous to parrots.
+To eat **Sugar Cookie**, press and hold use while it is selected in the hotbar. Eating one restores 2 hunger and 0.4 saturation. Like the vanilla Cookie, it is poisonous to parrots.
 
 ### Composting
 
@@ -54,9 +50,9 @@ Placing Sugar Cookie into a composter has an 85% chance of raising the compost l
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
+| Name | Identifier | Form | Item tags | Translation key |
 | :--- | :--- | :--- | :--- | :--- |
-| **Sugar Cookie** | `tastyvanilla:cookie_sugar` | Item | `item.tastyvanilla.cookie_sugar` | `#minecraft:parrot_poisonous_food` |
+| **Sugar Cookie** | `tastyvanilla:cookie_sugar` | Item | `parrot_poisonous_food` | `item.tastyvanilla.cookie_sugar` |
 
 ## Navigation
 

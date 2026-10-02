@@ -1,13 +1,14 @@
 <table align="right">
 <tr><th colspan="2">Fungus Pie</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/pie_fungus.png" width="64" alt="Fungus Pie" title="tastyvanilla:pie_fungus"><br><b>Fungus Pie</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>9.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 6.4 HP in 3.2 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>No</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Fungus Pie** is a food item crafted from an egg (any color), Salt, Crimson Fungus, Warped Fungus and Butter. Like every Tasty Vanilla pie, it restores 8 hunger.
@@ -39,19 +40,19 @@
 
 ### Food
 
-Eating **Fungus Pie** restores 8 hunger and 9.6 saturation.
+To eat **Fungus Pie**, press and hold use while it is selected in the hotbar. Eating one restores 8 hunger and 9.6 saturation.
 
 ### Composting
 
-Placing Fungus Pie into a composter has a 100% chance of raising the compost level by 1.
+Placing Fungus Pie into a composter raises the compost level by 1.
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Fungus Pie** | `tastyvanilla:pie_fungus` | Item | `item.tastyvanilla.pie_fungus` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Fungus Pie** | `tastyvanilla:pie_fungus` | Item | `item.tastyvanilla.pie_fungus` |
 
 ## Navigation
 

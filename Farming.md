@@ -32,18 +32,20 @@ There are no wild crops yet. The first seeds and vegetables come from chests and
 
 ## Berry bushes
 
-Bushes grow wild, fully ripe, in small patches on grass, like vanilla sweet berry patches. Plant the berries to grow your own. A bush grows through 4 stages; use it in its third stage for 1-2 berries or in its last stage for 2-3. Bushes slow down and hurt mobs walking through them, except foxes and bees.
+Bushes grow wild, fully ripe, in small patches on grass, like vanilla sweet berry patches. Plant the berries to grow your own. A bush grows through 4 stages; use it in its third stage for 1-2 berries or in its last stage for 2-3. Bushes slow down mobs and players inside them, and from their second stage on they also hurt them while they move. Foxes and bees are not affected.
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Berry | Grows wild in |
-| :---: | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_blackberries.png" width="32" alt="Blackberries" title="tastyvanilla:berry_blackberries"> | **[Blackberries](Blackberries)** | Forest, Dark Forest |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_blueberries.png" width="32" alt="Blueberries" title="tastyvanilla:berry_blueberries"> | **[Blueberries](Blueberries)** | Taiga, Old Growth Spruce Taiga, Old Growth Pine Taiga |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="32" alt="Elderberries" title="tastyvanilla:berry_elderberries"> | **[Elderberries](Elderberries)** | Birch Forest, Old Growth Birch Forest |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="32" alt="Goji Berries" title="tastyvanilla:berry_goji_berries"> | **[Goji Berries](Goji-Berries)** | Windswept Hills, Windswept Savanna, Savanna Plateau, Wooded Badlands |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_gooseberries.png" width="32" alt="Gooseberries" title="tastyvanilla:berry_gooseberries"> | **[Gooseberries](Gooseberries)** | Old Growth Spruce Taiga, Old Growth Birch Forest |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_raspberries.png" width="32" alt="Raspberries" title="tastyvanilla:berry_raspberries"> | **[Raspberries](Raspberries)** | Forest, Flower Forest, Old Growth Spruce Taiga |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_strawberries.png" width="32" alt="Strawberry" title="tastyvanilla:berry_strawberries"> | **[Strawberry](Strawberry)** | Flower Forest, Meadow, Plains |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_white_currant_berries.png" width="32" alt="White Currants" title="tastyvanilla:berry_white_currant_berries"> | **[White Currants](White-Currants)** | Windswept Forest, Snowy Plains |
+Besides growing wild, some berries can be found in village house chests, and the Wandering Trader can sell all of them.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Berry | Grows wild in | Village house chest | Wandering Trader |
+| :---: | :--- | :--- | :--- | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_blackberries.png" width="32" alt="Blackberries" title="tastyvanilla:berry_blackberries"> | **[Blackberries](Blackberries)** | Forest, Dark Forest | - | 1 Emerald |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_blueberries.png" width="32" alt="Blueberries" title="tastyvanilla:berry_blueberries"> | **[Blueberries](Blueberries)** | Taiga, Old Growth Spruce Taiga, Old Growth Pine Taiga | Taiga (1-7) | 1 Emerald |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_elderberries.png" width="32" alt="Elderberries" title="tastyvanilla:berry_elderberries"> | **[Elderberries](Elderberries)** | Birch Forest, Old Growth Birch Forest | - | 1 Emerald |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_goji_berries.png" width="32" alt="Goji Berries" title="tastyvanilla:berry_goji_berries"> | **[Goji Berries](Goji-Berries)** | Windswept Hills, Windswept Savanna, Savanna Plateau, Wooded Badlands | - | 1 Emerald |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_gooseberries.png" width="32" alt="Gooseberries" title="tastyvanilla:berry_gooseberries"> | **[Gooseberries](Gooseberries)** | Old Growth Spruce Taiga, Old Growth Birch Forest | - | 1 Emerald |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_raspberries.png" width="32" alt="Raspberries" title="tastyvanilla:berry_raspberries"> | **[Raspberries](Raspberries)** | Forest, Flower Forest, Old Growth Spruce Taiga | Taiga (1-7) | 1 Emerald |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_strawberries.png" width="32" alt="Strawberry" title="tastyvanilla:berry_strawberries"> | **[Strawberry](Strawberry)** | Flower Forest, Meadow, Plains | Plains (1-7) | 1 Emerald |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/berry_white_currant_berries.png" width="32" alt="White Currants" title="tastyvanilla:berry_white_currant_berries"> | **[White Currants](White-Currants)** | Windswept Forest, Snowy Plains | Snowy (1-5) | 1 Emerald |
 
 ## Seasons
 

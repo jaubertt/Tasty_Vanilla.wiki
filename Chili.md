@@ -2,17 +2,22 @@
 <tr><th colspan="2">Chili</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="64" alt="Chili" title="tastyvanilla:chilli"><br><b>Chili</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli_seeds.png" width="64" alt="Chili Seeds" title="tastyvanilla:chilli_seeds"><br><b>Chili Seeds</b></td></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/chilli_crop_stage7.png" width="64" alt="Chili Crop" title="Chili Crop"><br><b>Chili Crop</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Consumption time</th><td>Chili:<br>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>Chili: 3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>Chili: 3.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>Chili: 1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Chili: Heals 2.4 HP in 1.2 s</td></tr>
 <tr><th align="left">Always consumable</th><td>Chili: No</td></tr>
-<tr><th align="left">Tool</th><td>None</td></tr>
-<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Tool</th><td>Any tool</td></tr>
 <tr><th align="left">Blast resistance</th><td>0</td></tr>
+<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Luminous</th><td>No</td></tr>
+<tr><th align="left">Transparent</th><td>Yes</td></tr>
 <tr><th align="left">Flammable</th><td>No</td></tr>
+<tr><th align="left">Catches fire from lava</th><td>No</td></tr>
+<tr><th align="left">Map color</th><td>7 PLANT</td></tr>
+<tr><th align="left">Note block instrument</th><td>Default (Harp)</td></tr>
 </table>
 
 **Chili** is a food item obtained from chili crops. **Chili Seeds** are used to plant them. Chili crops are planted on farmland and grow chilies.
@@ -27,13 +32,14 @@
    - [Generated loot](#generated-loot)
    - [Trading](#trading)
 2. [Usage](#usage)
-   - [Farming](#farming)
    - [Food](#food)
-   - [Crafting ingredient](#crafting-ingredient)
-   - [Animal food](#animal-food)
+   - [Farming](#farming)
+   - [Breeding](#breeding)
+   - [Taming](#taming)
    - [Villagers](#villagers)
-   - [Composting](#composting)
    - [Trading](#trading-1)
+   - [Crafting ingredient](#crafting-ingredient)
+   - [Composting](#composting)
 3. [Seasons](#seasons)
 4. [Data values](#data-values)
    - [ID](#id)
@@ -61,20 +67,24 @@
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Structure | Container | Quantity | Chance |
 | :---: | :--- | :--- | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="tastyvanilla:chilli"> | **Chili** | Desert village | House chest | 1-7 | 71.7% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="tastyvanilla:chilli"> | **Chili** | Village | Desert house chest | 1-7 | 71.7% |
 | <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="tastyvanilla:chilli"> | **Chili** | Shipwreck | Supply chest | 2-8 | 25.7% |
 
 Chance is the chance of finding at least one in a newly generated chest.
 
 ### Trading
 
-The Wandering Trader can sell it as one of his common trades.
+Wandering traders may sell chili seeds for 1 emerald, as one of their ordinary trades.
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Price | Quantity | Trades in stock |
-| :---: | :--- | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli_seeds.png" width="32" alt="Chili Seeds" title="tastyvanilla:chilli_seeds"> | **Chili Seeds** | 1 Emerald | 1 | 12 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli_seeds.png" width="32" alt="Chili Seeds" title="tastyvanilla:chilli_seeds"> | Wandering Trader | Ordinary (5.4%) | 1 × Emerald | 1 × Chili Seeds | 12 |
 
 ## Usage
+
+### Food
+
+To eat **Chili**, press and hold use while it is selected in the hotbar. Eating one restores 3 hunger and 3.6 saturation.
 
 ### Farming
 
@@ -82,31 +92,31 @@ Chili Seeds can be planted on farmland. The crop grows through 8 stages, like wh
 
 <table><tr><th>Stage 1</th><th>Stage 2</th><th>Stage 3</th><th>Stage 4</th><th>Stage 5</th><th>Stage 6</th><th>Stage 7</th><th>Stage 8</th></tr><tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/chilli_crop_stage0.png" width="48" alt="Stage 1"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/chilli_crop_stage1.png" width="48" alt="Stage 2"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/chilli_crop_stage2.png" width="48" alt="Stage 3"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/chilli_crop_stage3.png" width="48" alt="Stage 4"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/chilli_crop_stage4.png" width="48" alt="Stage 5"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/chilli_crop_stage5.png" width="48" alt="Stage 6"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/chilli_crop_stage6.png" width="48" alt="Stage 7"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/chilli_crop_stage7.png" width="48" alt="Stage 8"></td></tr></table>
 
-### Food
+### Breeding
 
-Eating **Chili** restores 3 hunger and 3.6 saturation.
+Chili Seeds can be used to breed chickens, lead them around, and make their babies grow up faster.
 
-### Crafting ingredient
+### Taming
 
-<table><tr><th>Name</th><th>Ingredients</th><th>Recipe</th></tr><tr><td><b><a href="Chili-Stew">Chili Stew</a></b></td><td>Bowl + Any Cooked Meat + <a href="Tomato">Tomato</a> + <a href="Chili">Chili</a> + <a href="Salt">Salt</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/bowl.png" width="32" alt="Bowl" title="Bowl"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="32" alt="Tomato" title="Tomato"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_chilli_stew.png" width="32" alt="Chili Stew" title="Chili Stew"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="Chili"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr><tr><td><b><a href="Yeast">Yeast</a></b></td><td>Mushroom (brown or red) + Sugar + Beetroot Seeds or Melon Seeds or Pumpkin Seeds or Wheat Seeds or <a href="Tomato">Tomato Seeds</a> or <a href="Lettuce">Lettuce Seeds</a> or <a href="Chili">Chili Seeds</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/brown_mushroom.png" width="32" alt="Mushroom (brown or red)" title="Mushroom (brown or red)"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/sugar.png" width="32" alt="Sugar" title="Sugar"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/beetroot_seeds.png" width="32" alt="Beetroot Seeds or Melon Seeds or Pumpkin Seeds or Wheat Seeds or Tomato Seeds or Lettuce Seeds or Chili Seeds" title="Beetroot Seeds or Melon Seeds or Pumpkin Seeds or Wheat Seeds or Tomato Seeds or Lettuce Seeds or Chili Seeds"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/yeast.png" width="32" alt="Yeast" title="Yeast"><b>3</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
-
-### Animal food
-
-Chickens can be fed Chili Seeds to breed them or lead them around. Parrots can be tamed with it.
+Chili Seeds can be used to tame parrots.
 
 ### Villagers
 
 Villagers count Chili as food, worth 1 point like a carrot or potato, so they can share it and breed. Farmer villagers plant Chili Seeds on farmland and harvest the grown crops. Farmer villagers put Chili Seeds in their composter.
 
+### Trading
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
+| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="tastyvanilla:chilli"> | Farmer (Novice) | 15.4% | 22 × Chili | 1 × Emerald | 16 | 2 | 0.05 |
+
+### Crafting ingredient
+
+<table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b><a href="Chili-Stew">Chili Stew</a></b></td><td>Bowl + Any Cooked Meat + <a href="Tomato">Tomato</a> + <a href="Chili">Chili</a> + <a href="Salt">Salt</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/bowl.png" width="32" alt="Bowl" title="Bowl"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="32" alt="Tomato" title="Tomato"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_chilli_stew.png" width="32" alt="Chili Stew" title="Chili Stew"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="Chili"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr><tr><td><b><a href="Yeast">Yeast</a></b></td><td>Mushroom (brown or red) + Sugar + Beetroot Seeds or Melon Seeds or Pumpkin Seeds or Wheat Seeds or <a href="Tomato">Tomato Seeds</a> or <a href="Lettuce">Lettuce Seeds</a> or <a href="Chili">Chili Seeds</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/brown_mushroom.png" width="32" alt="Mushroom (brown or red)" title="Mushroom (brown or red)"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/sugar.png" width="32" alt="Sugar" title="Sugar"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/beetroot_seeds.png" width="32" alt="Beetroot Seeds or Melon Seeds or Pumpkin Seeds or Wheat Seeds or Tomato Seeds or Lettuce Seeds or Chili Seeds" title="Beetroot Seeds or Melon Seeds or Pumpkin Seeds or Wheat Seeds or Tomato Seeds or Lettuce Seeds or Chili Seeds"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/yeast.png" width="32" alt="Yeast" title="Yeast"><b>3</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
+
 ### Composting
 
 Placing Chili into a composter has a 65% chance of raising the compost level by 1. Placing Chili Seeds into a composter has a 30% chance of raising the compost level by 1.
-
-### Trading
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="tastyvanilla:chilli"> | Farmer (Novice) | 22 Chili | 1 Emerald | 16 | 2 | 0.05 |
 
 ## Seasons
 
@@ -122,17 +132,17 @@ Out of season it grows according to Serene Seasons' own settings. Without Serene
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Chili** | `tastyvanilla:chilli` | Item | `item.tastyvanilla.chilli` | `#minecraft:villager_picks_up`<br>`#sereneseasons:spring_crops`<br>`#sereneseasons:summer_crops` |
-| **Chili Seeds** | `tastyvanilla:chilli_seeds` | Item | `item.tastyvanilla.chilli_seeds` | `#minecraft:chicken_food`<br>`#minecraft:parrot_food`<br>`#minecraft:villager_picks_up`<br>`#minecraft:villager_plantable_seeds`<br>`#sereneseasons:spring_crops`<br>`#sereneseasons:summer_crops` |
-| **Chili Crop** | `tastyvanilla:chilli_crop` | Block | `block.tastyvanilla.chilli_crop` | `#minecraft:crops`<br>`#minecraft:maintains_farmland`<br>`#sereneseasons:spring_crops`<br>`#sereneseasons:summer_crops` |
+| Name | Identifier | Form | Block tags | Item tags | Translation key |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Chili** | `tastyvanilla:chilli` | Item | - | `villager_picks_up`<br>`sereneseasons:spring_crops`<br>`sereneseasons:summer_crops` | `item.tastyvanilla.chilli` |
+| **Chili Seeds** | `tastyvanilla:chilli_seeds` | Item | - | `chicken_food`<br>`parrot_food`<br>`villager_picks_up`<br>`villager_plantable_seeds`<br>`sereneseasons:spring_crops`<br>`sereneseasons:summer_crops` | `item.tastyvanilla.chilli_seeds` |
+| **Chili Crop** | `tastyvanilla:chilli_crop` | Block | `crops`<br>`maintains_farmland`<br>`sereneseasons:spring_crops`<br>`sereneseasons:summer_crops` | - | `block.tastyvanilla.chilli_crop` |
 
 ### Block states
 
 | Name | Default value | Allowed values | Description |
 | :--- | :--- | :--- | :--- |
-| age | 0 | 0 to 7 | The growth stage. 7 is fully grown. |
+| age | 0 | 0, 1, 2, 3, 4, 5, 6, 7 | The growth stage. 7 is fully grown. |
 
 ## Navigation
 

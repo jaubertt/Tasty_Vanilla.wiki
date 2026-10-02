@@ -1,14 +1,15 @@
 <table align="right">
 <tr><th colspan="2">Raw Fox</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_fox.png" width="64" alt="Raw Fox" title="tastyvanilla:raw_meat_fox"><br><b>Raw Fox</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_fox.png" width="64" alt="Cooked Fox" title="tastyvanilla:cooked_meat_fox"><br><b>Cooked Fox</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>Raw: 2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><br>Cooked: 5 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>Raw: 0.4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Cooked: 6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
-<tr><th align="left">Status effects</th><td>Raw: Hunger (30 s, 30%)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Raw: Heals 0.27 HP in 0.13 s<br>Cooked: Heals 4 HP in 2 s</td></tr>
+<tr><th align="left">Status effects</th><td>Raw: Hunger (0:30) (30% chance)</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Raw Fox** is a food item dropped by foxes when killed. It can be cooked into **Cooked Fox**.
@@ -18,14 +19,13 @@
 **Contents**
 
 1. [Obtaining](#obtaining)
-   - [Cooking](#cooking)
    - [Mob loot](#mob-loot)
+   - [Cooking](#cooking)
    - [Generated loot](#generated-loot)
 2. [Usage](#usage)
    - [Food](#food)
-   - [Recipes that take any cooked meat](#recipes-that-take-any-cooked-meat)
    - [Crafting ingredient](#crafting-ingredient)
-   - [Animal food](#animal-food)
+   - [Wolves](#wolves)
    - [Trading](#trading)
 3. [Data values](#data-values)
    - [ID](#id)
@@ -37,19 +37,17 @@
 
 ## Obtaining
 
-### Cooking
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_fox.png" width="32" alt="Cooked Fox" title="tastyvanilla:cooked_meat_fox"> | **Cooked Fox** | [Raw Fox](Raw-Fox) | 10 s | 5 s | 30 s | 0.35 |
-
 ### Mob loot
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Mob | Default | Looting I | Looting II | Looting III |
-| :---: | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_fox.png" width="32" alt="Raw Fox" title="tastyvanilla:raw_meat_fox"> | Fox | 1-2 | 1-3 | 1-4 | 1-5 |
+<table><tr><th rowspan="2"></th><th rowspan="2">Mob</th><th colspan="4">Quantity</th></tr><tr><th>Default</th><th>Looting I</th><th>Looting II</th><th>Looting III</th></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_fox.png" width="32" alt="Raw Fox" title="tastyvanilla:raw_meat_fox"></td><td>Fox</td><td align="center">1-2</td><td align="center">1-3</td><td align="center">1-4</td><td align="center">1-5</td></tr></table>
 
 If the mob dies while on fire, or is killed with a weapon enchanted with Fire Aspect, the meat drops already cooked.
+
+### Cooking
+
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Cooked Fox</b></td><td><a href="Raw-Fox">Raw Fox</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_fox.png" width="32" alt="Raw Fox" title="Raw Fox"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cooked_meat_fox.png" width="32" alt="Cooked Fox" title="Cooked Fox"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Raw Fox can be cooked in a furnace (10 seconds), in a smoker (5 seconds) or on a campfire (30 seconds), giving 0.35 experience (furnace and smoker only).
 
 ### Generated loot
 
@@ -63,38 +61,34 @@ Chance is the chance of finding at least one in a newly generated chest.
 
 ### Food
 
-Eating **Raw Fox** restores 2 hunger and 0.4 saturation. It has a 30% chance to give Hunger for 30 seconds.
+To eat **Raw Fox**, press and hold use while it is selected in the hotbar. Eating one restores 2 hunger and 0.4 saturation. It has a 30% chance to give Hunger for 30 seconds.
 
-Eating **Cooked Fox** restores 5 hunger and 6 saturation.
-
-### Recipes that take any cooked meat
-
-Cooked Fox is in the `c:foods/cooked_meat` tag, so it works in every recipe that asks for any cooked meat: the [Wrap](Wrap), the [Chili Stew](Chili-Stew) and the [Meat Pie](Meat-Pie).
+To eat **Cooked Fox**, press and hold use while it is selected in the hotbar. Eating one restores 5 hunger and 6 saturation.
 
 ### Crafting ingredient
 
-<table><tr><th>Name</th><th>Ingredients</th><th>Recipe</th></tr><tr><td><b><a href="Chili-Stew">Chili Stew</a></b></td><td>Bowl + Any Cooked Meat + <a href="Tomato">Tomato</a> + <a href="Chili">Chili</a> + <a href="Salt">Salt</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/bowl.png" width="32" alt="Bowl" title="Bowl"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="32" alt="Tomato" title="Tomato"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_chilli_stew.png" width="32" alt="Chili Stew" title="Chili Stew"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="Chili"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr><tr><td><b><a href="Meat-Pie">Meat Pie</a></b></td><td>Any Egg + <a href="Salt">Salt</a> + Any Cooked Meat + Potato</td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/egg.png" width="32" alt="Any Egg" title="Any Egg"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/pie_meat.png" width="32" alt="Meat Pie" title="Meat Pie"></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/potato.png" width="32" alt="Potato" title="Potato"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr><tr><td><b><a href="Wrap">Wrap</a></b></td><td>Any Cooked Meat + <a href="Tomato">Tomato</a> + <a href="Lettuce">Lettuce</a> + <a href="Flatbread">Flatbread</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="32" alt="Tomato" title="Tomato"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/lettuce.png" width="32" alt="Lettuce" title="Lettuce"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_wrap.png" width="32" alt="Wrap" title="Wrap"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_flatbread.png" width="32" alt="Flatbread" title="Flatbread"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
+Cooked Fox is in the `c:foods/cooked_meat` tag, so it works in every recipe that takes any cooked meat.
 
-### Animal food
+<table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b><a href="Chili-Stew">Chili Stew</a></b></td><td>Bowl + Any Cooked Meat + <a href="Tomato">Tomato</a> + <a href="Chili">Chili</a> + <a href="Salt">Salt</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/bowl.png" width="32" alt="Bowl" title="Bowl"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="32" alt="Tomato" title="Tomato"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_chilli_stew.png" width="32" alt="Chili Stew" title="Chili Stew"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/chilli.png" width="32" alt="Chili" title="Chili"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr><tr><td><b><a href="Meat-Pie">Meat Pie</a></b></td><td>Any Egg + <a href="Salt">Salt</a> + Any Cooked Meat + Potato</td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/egg.png" width="32" alt="Any Egg" title="Any Egg"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/pie_meat.png" width="32" alt="Meat Pie" title="Meat Pie"></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/potato.png" width="32" alt="Potato" title="Potato"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr><tr><td><b><a href="Wrap">Wrap</a></b></td><td>Any Cooked Meat + <a href="Tomato">Tomato</a> + <a href="Lettuce">Lettuce</a> + <a href="Flatbread">Flatbread</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/cooked_beef.png" width="32" alt="Any Cooked Meat" title="Any Cooked Meat"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/tomato.png" width="32" alt="Tomato" title="Tomato"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/lettuce.png" width="32" alt="Lettuce" title="Lettuce"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_wrap.png" width="32" alt="Wrap" title="Wrap"></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_flatbread.png" width="32" alt="Flatbread" title="Flatbread"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
 
-Tamed wolves can be fed Raw Fox, because it is in the `minecraft:meat` tag.
+### Wolves
 
-Tamed wolves can be fed Cooked Fox, because it is in the `minecraft:meat` tag.
+Raw Fox and Cooked Fox can be used to breed and heal tamed wolves, and to make baby wolves grow up faster, because they are in the `minecraft:meat` tag.
 
 ### Trading
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_fox.png" width="32" alt="Raw Fox" title="tastyvanilla:raw_meat_fox"> | Butcher (Novice) | 4 Raw Fox | 1 Emerald | 16 | 5 | 0.05 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
+| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_fox.png" width="32" alt="Raw Fox" title="tastyvanilla:raw_meat_fox"> | Butcher (Novice) | 25% | 4 × Raw Fox | 1 × Emerald | 16 | 5 | 0.05 |
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
+| Name | Identifier | Form | Item tags | Translation key |
 | :--- | :--- | :--- | :--- | :--- |
-| **Raw Fox** | `tastyvanilla:raw_meat_fox` | Item | `item.tastyvanilla.raw_meat_fox` | `#minecraft:meat` |
-| **Cooked Fox** | `tastyvanilla:cooked_meat_fox` | Item | `item.tastyvanilla.cooked_meat_fox` | `#c:foods/cooked_meat`<br>`#minecraft:meat` |
+| **Raw Fox** | `tastyvanilla:raw_meat_fox` | Item | `meat` | `item.tastyvanilla.raw_meat_fox` |
+| **Cooked Fox** | `tastyvanilla:cooked_meat_fox` | Item | `c:foods/cooked_meat`<br>`meat` | `item.tastyvanilla.cooked_meat_fox` |
 
 ## Navigation
 

@@ -1,13 +1,14 @@
 <table align="right">
 <tr><th colspan="2">Glow Berry Pie</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/pie_glow_berry.png" width="64" alt="Glow Berry Pie" title="tastyvanilla:pie_glow_berry"><br><b>Glow Berry Pie</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>4.8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 3.2 HP in 1.6 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Glow Berry Pie** is a food item crafted from an egg (any color), Sugar and Glow Berries. Like every Tasty Vanilla pie, it restores 8 hunger.
@@ -39,19 +40,19 @@
 
 ### Food
 
-Eating **Glow Berry Pie** restores 8 hunger and 4.8 saturation.
+To eat **Glow Berry Pie**, press and hold use while it is selected in the hotbar. Eating one restores 8 hunger and 4.8 saturation.
 
 ### Composting
 
-Placing Glow Berry Pie into a composter has a 100% chance of raising the compost level by 1.
+Placing Glow Berry Pie into a composter raises the compost level by 1.
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Glow Berry Pie** | `tastyvanilla:pie_glow_berry` | Item | `item.tastyvanilla.pie_glow_berry` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Glow Berry Pie** | `tastyvanilla:pie_glow_berry` | Item | `item.tastyvanilla.pie_glow_berry` |
 
 ## Navigation
 

@@ -9,6 +9,7 @@ Tasty Vanilla is a Fabric mod. You need:
 - Minecraft **26.2**
 - [Fabric Loader](https://fabricmc.net/use/) **0.18.5** or newer
 - [Fabric API](https://modrinth.com/mod/fabric-api)
+- Java **25** or newer
 
 On a server, install the mod on the server and on every player's game.
 
@@ -55,7 +56,7 @@ Mix Flour with water or milk and the other ingredients to make a **dough**, then
 
 ## Jams
 
-Craft **Glass Jars** from glass (7 Glass in a U shape makes 7 jars). Six berries, two Sugar or Honey Bottles and a jar make a **Mash**. Cook the mash in a furnace or smoker and it becomes **Jam**: a sweet drink that fills 4 shanks, cures Poison like honey, and gives you the jar back.
+Craft **Glass Jars** from glass (7 Glass in a U shape makes 7 jars). Six berries, two Sugar or Honey Bottles and a jar make a **Mash**. Cook the mash in a furnace or smoker and it becomes **Jam**: a sweet drink that fills 4 drumsticks, cures Poison like honey, and gives you the jar back.
 
 ## Cooking
 
@@ -68,6 +69,6 @@ Most meals are simply crafted. Bowl meals stack up to 16, and you get the bowl b
 
 ## Making a living
 
-Villagers love the new produce. Farmers buy the eight crops at their first level, butchers buy many of the new meats and berries, fishermen buy turtle, dolphin, squid, axolotl and nautilus, and clerics buy Frog Legs, Cat Eyes, Bat Wings and Allay Wings. See [Villager Trades](Trading).
+Villagers love the new produce. Farmers buy the eight crops at their first level, butchers buy many of the new meats and berries, fishermen buy turtle, dolphin, squid, axolotl and nautilus, and clerics buy Frog Legs, Cat Eyes, Bat Wings and Allay Wings. See [Trading](Trading).
 
 Happy cooking!

@@ -1,13 +1,14 @@
 <table align="right">
 <tr><th colspan="2">Tomato Soup</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_tomato_soup.png" width="64" alt="Tomato Soup" title="tastyvanilla:food_tomato_soup"><br><b>Tomato Soup</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (16)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>7.2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 4.8 HP in 2.4 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>No</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (16)</td></tr>
 </table>
 
 **Tomato Soup** is a food item served in a bowl, crafted from Bowl, Tomato and Salt. The bowl is returned after eating, and it stacks up to 16.
@@ -38,15 +39,15 @@
 
 ### Food
 
-Eating **Tomato Soup** restores 6 hunger and 7.2 saturation. The bowl is returned after eating.
+To eat **Tomato Soup**, press and hold use while it is selected in the hotbar. Eating one restores 6 hunger and 7.2 saturation. The bowl is returned to the player empty after it has been eaten, and can be reused.
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Tomato Soup** | `tastyvanilla:food_tomato_soup` | Item | `item.tastyvanilla.food_tomato_soup` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Tomato Soup** | `tastyvanilla:food_tomato_soup` | Item | `item.tastyvanilla.food_tomato_soup` |
 
 ## Navigation
 

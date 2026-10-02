@@ -1,14 +1,15 @@
 <table align="right">
 <tr><th colspan="2">Pancakes</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_pancakes.png" width="64" alt="Pancake Batter" title="tastyvanilla:dough_pancakes"><br><b>Pancake Batter</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_pancakes.png" width="64" alt="Pancakes" title="tastyvanilla:bread_pancakes"><br><b>Pancakes</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>Batter:<br>40 game ticks (2 seconds)<br>Pancakes:<br>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>Batter: 0<br>Pancakes: 6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>Batter: 0<br>Pancakes: 3.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>Batter: 2 s (40 ticks)<br>Pancakes: 1.6 s (32 ticks)</td></tr>
-<tr><th align="left">Status effects</th><td>Batter: Nausea (30 s, 80%)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Pancakes: Heals 2.4 HP in 1.2 s</td></tr>
+<tr><th align="left">Status effects</th><td>Batter:<br>Nausea (0:30) (80% chance)</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>No</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Pancakes** are a food item made by baking **Pancake Batter** in a furnace or smoker.
@@ -37,19 +38,21 @@
 
 <table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b>Pancake Batter</b></td><td><a href="Flour">Flour</a> + Milk Bucket + Any Egg + <a href="Butter">Butter</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/flour.png" width="32" alt="Flour" title="Flour"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/milk_bucket.png" width="32" alt="Milk Bucket" title="Milk Bucket"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/egg.png" width="32" alt="Any Egg" title="Any Egg"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_pancakes.png" width="32" alt="Pancake Batter" title="Pancake Batter"><b>3</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/butter.png" width="32" alt="Butter" title="Butter"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
 
+When crafting, the Milk Bucket leaves an empty Bucket in the crafting grid.
+
 ### Cooking
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_pancakes.png" width="32" alt="Pancakes" title="tastyvanilla:bread_pancakes"> | **Pancakes** | [Pancake Batter](Pancakes) | 10 s | 5 s | - | 0.35 |
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Pancakes</b></td><td><a href="Pancakes">Pancake Batter</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_pancakes.png" width="32" alt="Pancake Batter" title="Pancake Batter"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_pancakes.png" width="32" alt="Pancakes" title="Pancakes"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Pancake Batter can be cooked in a furnace (10 seconds) or in a smoker (5 seconds), giving 0.35 experience.
 
 ## Usage
 
 ### Food
 
-**Pancake Batter** can be eaten, but restores no hunger or saturation. It has an 80% chance to give Nausea for 30 seconds.
+**Pancake Batter** can be eaten by pressing and holding use while it is selected in the hotbar. It plays the drinking animation, and restores no hunger or saturation. It has an 80% chance to give Nausea for 30 seconds.
 
-Eating **Pancakes** restores 6 hunger and 3.6 saturation.
+To eat **Pancakes**, press and hold use while it is selected in the hotbar. Eating one restores 6 hunger and 3.6 saturation.
 
 ### Composting
 
@@ -59,10 +62,10 @@ Placing Pancake Batter into a composter has a 65% chance of raising the compost 
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Pancake Batter** | `tastyvanilla:dough_pancakes` | Item | `item.tastyvanilla.dough_pancakes` | - |
-| **Pancakes** | `tastyvanilla:bread_pancakes` | Item | `item.tastyvanilla.bread_pancakes` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Pancake Batter** | `tastyvanilla:dough_pancakes` | Item | `item.tastyvanilla.dough_pancakes` |
+| **Pancakes** | `tastyvanilla:bread_pancakes` | Item | `item.tastyvanilla.bread_pancakes` |
 
 ## Navigation
 

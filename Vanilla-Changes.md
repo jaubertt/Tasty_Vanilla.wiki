@@ -18,7 +18,7 @@ Mooshrooms drop **1-3 Raw Veggie Meat** instead of Raw Beef. They still drop 0-2
 |---|---|
 | Pigs | Cabbage, Eggplant, Sweet Potato |
 | Rabbits | Tomato, Lettuce, Cabbage |
-| Cows, Goats, Sheep | Lettuce |
+| Cows, Mooshrooms, Goats, Sheep | Lettuce |
 | Chickens | Chili Seeds, Tomato Seeds, Lettuce Seeds |
 | Parrots | Chili Seeds, Tomato Seeds, Lettuce Seeds (taming) |
 | Foxes | All eight new berries (breeding) |
@@ -30,7 +30,15 @@ All the new cookies are **poisonous to parrots**, like the vanilla Cookie. The n
 - Villagers pick up the new crops and seeds, and Farmers plant them and harvest them.
 - Villagers count the eight new crops as food for breeding, like carrots or potatoes.
 - Farmers compost Chili, Tomato and Lettuce Seeds.
-- New trades are added to the Farmer, Butcher, Fisherman, Cleric and Wandering Trader (see [Villager Trades](Trading)).
+- New trades are added to the Farmer, Butcher, Fisherman, Cleric and Wandering Trader (see [Trading](Trading)).
+
+## Mob drops
+
+26 vanilla mobs now also drop new meat or drops, on top of their vanilla loot (see [Loot](Loot)).
+
+## Brewing
+
+Two new brewing recipes use vanilla potions: Awkward Potion + [Allay Wings](Allay-Wings) makes a Potion of Slow Falling, and Awkward Potion + [Cat Eye](Cat-Eye) makes a Potion of Night Vision (see [Effects](Effects)).
 
 ## Chests
 

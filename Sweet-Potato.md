@@ -1,17 +1,22 @@
 <table align="right">
 <tr><th colspan="2">Sweet Potato</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="64" alt="Sweet Potato" title="tastyvanilla:sweet_potato"><br><b>Sweet Potato</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/sweet_potato_crop_stage7.png" width="64" alt="Sweet Potato Crop" title="Sweet Potato Crop"><br><b>Sweet Potato Crop</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>3.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 2.4 HP in 1.2 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
-<tr><th align="left">Tool</th><td>None</td></tr>
-<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Tool</th><td>Any tool</td></tr>
 <tr><th align="left">Blast resistance</th><td>0</td></tr>
+<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Luminous</th><td>No</td></tr>
+<tr><th align="left">Transparent</th><td>Yes</td></tr>
 <tr><th align="left">Flammable</th><td>No</td></tr>
+<tr><th align="left">Catches fire from lava</th><td>No</td></tr>
+<tr><th align="left">Map color</th><td>7 PLANT</td></tr>
+<tr><th align="left">Note block instrument</th><td>Default (Harp)</td></tr>
 </table>
 
 **Sweet Potato** is a food item that is also used to plant sweet potato crops, like a vanilla carrot or potato. Sweet Potato crops are planted on farmland and grow more sweet potatoes.
@@ -25,13 +30,14 @@
    - [Generated loot](#generated-loot)
    - [Trading](#trading)
 2. [Usage](#usage)
-   - [Farming](#farming)
    - [Food](#food)
-   - [Crafting ingredient](#crafting-ingredient)
-   - [Animal food](#animal-food)
+   - [Farming](#farming)
+   - [Breeding](#breeding)
    - [Villagers](#villagers)
-   - [Composting](#composting)
    - [Trading](#trading-1)
+   - [Crafting ingredient](#crafting-ingredient)
+   - [Smelting ingredient](#smelting-ingredient)
+   - [Composting](#composting)
 3. [Seasons](#seasons)
 4. [Data values](#data-values)
    - [ID](#id)
@@ -55,20 +61,24 @@
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Structure | Container | Quantity | Chance |
 | :---: | :--- | :--- | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="tastyvanilla:sweet_potato"> | **Sweet Potato** | Savanna village | House chest | 1-7 | 57.9% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="tastyvanilla:sweet_potato"> | **Sweet Potato** | Village | Savanna house chest | 1-7 | 57.9% |
 | <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="tastyvanilla:sweet_potato"> | **Sweet Potato** | Shipwreck | Supply chest | 2-8 | 25.7% |
 
 Chance is the chance of finding at least one in a newly generated chest.
 
 ### Trading
 
-The Wandering Trader can sell it as one of his common trades.
+Wandering traders may sell sweet potatoes for 1 emerald, as one of their ordinary trades.
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Price | Quantity | Trades in stock |
-| :---: | :--- | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="tastyvanilla:sweet_potato"> | **Sweet Potato** | 1 Emerald | 1 | 12 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="tastyvanilla:sweet_potato"> | Wandering Trader | Ordinary (5.4%) | 1 × Emerald | 1 × Sweet Potato | 12 |
 
 ## Usage
+
+### Food
+
+To eat **Sweet Potato**, press and hold use while it is selected in the hotbar. Eating one restores 3 hunger and 3.6 saturation.
 
 ### Farming
 
@@ -76,31 +86,33 @@ Sweet Potato can be planted on farmland. The crop grows through 8 stages, like w
 
 <table><tr><th>Stage 1</th><th>Stage 2</th><th>Stage 3</th><th>Stage 4</th><th>Stage 5</th><th>Stage 6</th><th>Stage 7</th><th>Stage 8</th></tr><tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/sweet_potato_crop_stage0.png" width="48" alt="Stage 1"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/sweet_potato_crop_stage1.png" width="48" alt="Stage 2"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/sweet_potato_crop_stage2.png" width="48" alt="Stage 3"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/sweet_potato_crop_stage3.png" width="48" alt="Stage 4"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/sweet_potato_crop_stage4.png" width="48" alt="Stage 5"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/sweet_potato_crop_stage5.png" width="48" alt="Stage 6"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/sweet_potato_crop_stage6.png" width="48" alt="Stage 7"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/sweet_potato_crop_stage7.png" width="48" alt="Stage 8"></td></tr></table>
 
-### Food
+### Breeding
 
-Eating **Sweet Potato** restores 3 hunger and 3.6 saturation.
-
-### Crafting ingredient
-
-<table><tr><th>Name</th><th>Ingredients</th><th>Recipe</th></tr><tr><td><b><a href="Baked-Sweet-Potato">Baked Sweet Potato</a></b></td><td><a href="Sweet-Potato">Sweet Potato</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="Sweet Potato"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_baked_sweet_potato.png" width="32" alt="Baked Sweet Potato" title="Baked Sweet Potato"></td></tr><tr><td><i>fuel</i></td></tr></table></td></tr><tr><td><b><a href="Sweet-Potato-Fries">Sweet Potato Fries</a></b></td><td>Bowl + <a href="Sweet-Potato">Sweet Potato</a> + <a href="Salt">Salt</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/bowl.png" width="32" alt="Bowl" title="Bowl"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="Sweet Potato"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_sweet_potato_fries.png" width="32" alt="Sweet Potato Fries" title="Sweet Potato Fries"></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
-
-### Animal food
-
-Pigs can be fed Sweet Potato to breed them or lead them around.
+Sweet Potato can be used to breed pigs, lead them around, and make their babies grow up faster.
 
 ### Villagers
 
 Villagers count Sweet Potato as food, worth 1 point like a carrot or potato, so they can share it and breed. Farmer villagers plant Sweet Potato on farmland and harvest the grown crops.
 
+### Trading
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
+| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="tastyvanilla:sweet_potato"> | Farmer (Novice) | 15.4% | 22 × Sweet Potato | 1 × Emerald | 16 | 2 | 0.05 |
+
+### Crafting ingredient
+
+<table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b><a href="Sweet-Potato-Fries">Sweet Potato Fries</a></b></td><td>Bowl + <a href="Sweet-Potato">Sweet Potato</a> + <a href="Salt">Salt</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/bowl.png" width="32" alt="Bowl" title="Bowl"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="Sweet Potato"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_sweet_potato_fries.png" width="32" alt="Sweet Potato Fries" title="Sweet Potato Fries"></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
+
+### Smelting ingredient
+
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b><a href="Baked-Sweet-Potato">Baked Sweet Potato</a></b></td><td><a href="Sweet-Potato">Sweet Potato</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="Sweet Potato"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_baked_sweet_potato.png" width="32" alt="Baked Sweet Potato" title="Baked Sweet Potato"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Sweet Potato can be cooked in a furnace (10 seconds), in a smoker (5 seconds) or on a campfire (30 seconds), giving 0.35 experience (furnace and smoker only).
+
 ### Composting
 
 Placing Sweet Potato into a composter has a 65% chance of raising the compost level by 1.
-
-### Trading
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="tastyvanilla:sweet_potato"> | Farmer (Novice) | 22 Sweet Potato | 1 Emerald | 16 | 2 | 0.05 |
 
 ## Seasons
 
@@ -116,16 +128,16 @@ Out of season it grows according to Serene Seasons' own settings. Without Serene
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Sweet Potato** | `tastyvanilla:sweet_potato` | Item | `item.tastyvanilla.sweet_potato` | `#minecraft:pig_food`<br>`#minecraft:villager_picks_up`<br>`#minecraft:villager_plantable_seeds`<br>`#sereneseasons:summer_crops` |
-| **Sweet Potato Crop** | `tastyvanilla:sweet_potato_crop` | Block | `block.tastyvanilla.sweet_potato_crop` | `#minecraft:crops`<br>`#minecraft:maintains_farmland`<br>`#sereneseasons:summer_crops` |
+| Name | Identifier | Form | Block tags | Item tags | Translation key |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Sweet Potato** | `tastyvanilla:sweet_potato` | Item | - | `pig_food`<br>`villager_picks_up`<br>`villager_plantable_seeds`<br>`sereneseasons:summer_crops` | `item.tastyvanilla.sweet_potato` |
+| **Sweet Potato Crop** | `tastyvanilla:sweet_potato_crop` | Block | `crops`<br>`maintains_farmland`<br>`sereneseasons:summer_crops` | - | `block.tastyvanilla.sweet_potato_crop` |
 
 ### Block states
 
 | Name | Default value | Allowed values | Description |
 | :--- | :--- | :--- | :--- |
-| age | 0 | 0 to 7 | The growth stage. 7 is fully grown. |
+| age | 0 | 0, 1, 2, 3, 4, 5, 6, 7 | The growth stage. 7 is fully grown. |
 
 ## Navigation
 

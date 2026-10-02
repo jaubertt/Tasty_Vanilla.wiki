@@ -1,14 +1,15 @@
 <table align="right">
 <tr><th colspan="2">Sweet Berry Jam</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_sweet_berry_mash.png" width="64" alt="Sweet Berry Mash" title="tastyvanilla:jam_sweet_berry_mash"><br><b>Sweet Berry Mash</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_sweet_berry.png" width="64" alt="Sweet Berry Jam" title="tastyvanilla:jam_sweet_berry"><br><b>Sweet Berry Jam</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (16)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>40 game ticks (2 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>Mash: 3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Jam: 8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>Mash: 0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""><br>Jam: 1.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>2 s (40 ticks)</td></tr>
-<tr><th align="left">Status effects</th><td>Cures Poison</td></tr>
+<tr><th align="left">Saturation boost</th><td>Mash: Heals 0.4 HP in 0.2 s<br>Jam: Heals 1.07 HP in 0.53 s</td></tr>
+<tr><th align="left">Status effects</th><td>Clears Poison</td></tr>
 <tr><th align="left">Always consumable</th><td>Mash: Yes<br>Jam: No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (16)</td></tr>
 </table>
 
 **Sweet Berry Jam** is a food item made by cooking **Sweet Berry Mash**, which is crafted from vanilla sweet berries. It works like the other jams: see any berry page, such as [Blackberries](Blackberries).
@@ -22,7 +23,6 @@
    - [Cooking](#cooking)
 2. [Usage](#usage)
    - [Food](#food)
-   - [Jam](#jam)
 3. [Data values](#data-values)
    - [ID](#id)
 4. [Navigation](#navigation)
@@ -37,32 +37,30 @@
 
 <table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b>Sweet Berry Mash</b></td><td>6 Sweet Berries + 2 Honey Bottle or Sugar + <a href="Glass-Jar">Glass Jar</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/sweet_berries.png" width="32" alt="Sweet Berries" title="Sweet Berries"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/sweet_berries.png" width="32" alt="Sweet Berries" title="Sweet Berries"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/sweet_berries.png" width="32" alt="Sweet Berries" title="Sweet Berries"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_sweet_berry_mash.png" width="32" alt="Sweet Berry Mash" title="Sweet Berry Mash"></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/sweet_berries.png" width="32" alt="Sweet Berries" title="Sweet Berries"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/sweet_berries.png" width="32" alt="Sweet Berries" title="Sweet Berries"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/sweet_berries.png" width="32" alt="Sweet Berries" title="Sweet Berries"></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/honey_bottle.png" width="32" alt="Honey Bottle or Sugar" title="Honey Bottle or Sugar"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/glass_jar.png" width="32" alt="Glass Jar" title="Glass Jar"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/honey_bottle.png" width="32" alt="Honey Bottle or Sugar" title="Honey Bottle or Sugar"></td></tr></table><br><i>Shapeless</i></td></tr></table>
 
+When crafting, the Honey Bottle leaves an empty Glass Bottle in the crafting grid.
+
 ### Cooking
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_sweet_berry.png" width="32" alt="Sweet Berry Jam" title="tastyvanilla:jam_sweet_berry"> | **Sweet Berry Jam** | [Sweet Berry Mash](Sweet-Berry-Jam) | 20 s | 10 s | - | 0.35 |
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Sweet Berry Jam</b></td><td><a href="Sweet-Berry-Jam">Sweet Berry Mash</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_sweet_berry_mash.png" width="32" alt="Sweet Berry Mash" title="Sweet Berry Mash"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/jam_sweet_berry.png" width="32" alt="Sweet Berry Jam" title="Sweet Berry Jam"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Sweet Berry Mash can be cooked in a furnace (20 seconds) or in a smoker (10 seconds), giving 0.35 experience.
 
 ## Usage
 
 ### Food
 
-Drinking **Sweet Berry Mash** restores 3 hunger and 0.6 saturation. It cures Poison, like a Honey Bottle. It can be eaten even when the hunger bar is full. The Glass Jar is returned after eating.
+To drink **Sweet Berry Mash**, press and hold use while it is selected in the hotbar. Drinking one restores 3 hunger and 0.6 saturation. It also removes any Poison effect, like a Honey Bottle. It can be drunk even when the hunger bar is full. The empty Glass Jar is returned to the player, and can be reused.
 
-Drinking **Sweet Berry Jam** restores 8 hunger and 1.6 saturation. It cures Poison, like a Honey Bottle. The Glass Jar is returned after eating.
-
-### Jam
-
-Sweet Berry Mash is crafted from 6 Sweet Berries, 2 Sugar or Honey Bottles (they can be mixed) and a [Glass Jar](Glass-Jar). Cooking it in a furnace or smoker makes Sweet Berry Jam. Both stack to 16.
+To drink **Sweet Berry Jam**, press and hold use while it is selected in the hotbar. Drinking one restores 8 hunger and 1.6 saturation. It also removes any Poison effect, like a Honey Bottle. The empty Glass Jar is returned to the player, and can be reused.
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Sweet Berry Mash** | `tastyvanilla:jam_sweet_berry_mash` | Item | `item.tastyvanilla.jam_sweet_berry_mash` | - |
-| **Sweet Berry Jam** | `tastyvanilla:jam_sweet_berry` | Item | `item.tastyvanilla.jam_sweet_berry` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Sweet Berry Mash** | `tastyvanilla:jam_sweet_berry_mash` | Item | `item.tastyvanilla.jam_sweet_berry_mash` |
+| **Sweet Berry Jam** | `tastyvanilla:jam_sweet_berry` | Item | `item.tastyvanilla.jam_sweet_berry` |
 
 ## Navigation
 

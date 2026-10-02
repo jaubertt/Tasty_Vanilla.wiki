@@ -1,15 +1,17 @@
 <table align="right">
 <tr><th colspan="2">Block of Sugar</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/sugar_block.png" width="64" alt="Block of Sugar" title="tastyvanilla:sugar_block"><br><b>Block of Sugar</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
 <tr><th align="left">Renewable</th><td>Yes</td></tr>
 <tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 <tr><th align="left">Tool</th><td>Pickaxe</td></tr>
-<tr><th align="left">Hardness</th><td>0.75</td></tr>
 <tr><th align="left">Blast resistance</th><td>0.75</td></tr>
+<tr><th align="left">Hardness</th><td>0.75</td></tr>
+<tr><th align="left">Luminous</th><td>No</td></tr>
+<tr><th align="left">Transparent</th><td>No</td></tr>
 <tr><th align="left">Flammable</th><td>No</td></tr>
-<tr><th align="left">Note block instrument</th><td>Bass drum</td></tr>
-<tr><th align="left">Sound</th><td>Calcite</td></tr>
+<tr><th align="left">Catches fire from lava</th><td>No</td></tr>
+<tr><th align="left">Map color</th><td>36 TERRACOTTA_WHITE</td></tr>
+<tr><th align="left">Note block instrument</th><td>Bass Drum</td></tr>
 </table>
 
 **Block of Sugar** is a storage block made from 9 Sugar.
@@ -46,19 +48,19 @@ Block of Sugar is mined fastest with a pickaxe, but drops itself when broken wit
 
 ### Building
 
-Mobs can't spawn on Block of Sugar. It can be crafted back into 9 Sugar.
+Mobs can't spawn on Block of Sugar. It makes the same sounds as Calcite.
 
 ### Crafting ingredient
 
-<table><tr><th>Name</th><th>Ingredients</th><th>Recipe</th></tr><tr><td><b>Sugar</b></td><td><a href="Block-of-Sugar">Block of Sugar</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/sugar_block.png" width="32" alt="Block of Sugar" title="Block of Sugar"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/sugar.png" width="32" alt="Sugar" title="Sugar"><b>9</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
+<table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b>Sugar</b></td><td><a href="Block-of-Sugar">Block of Sugar</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/sugar_block.png" width="32" alt="Block of Sugar" title="Block of Sugar"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/sugar.png" width="32" alt="Sugar" title="Sugar"><b>9</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
+| Name | Identifier | Form | Block tags | Translation key |
 | :--- | :--- | :--- | :--- | :--- |
-| **Block of Sugar** | `tastyvanilla:sugar_block` | Block and item | `block.tastyvanilla.sugar_block` | `#minecraft:mineable/pickaxe` |
+| **Block of Sugar** | `tastyvanilla:sugar_block` | Block & Item | `mineable/pickaxe` | `block.tastyvanilla.sugar_block` |
 
 ## Navigation
 

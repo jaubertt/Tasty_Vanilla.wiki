@@ -1,13 +1,14 @@
 <table align="right">
 <tr><th colspan="2">Apple Cookie</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cookie_apple.png" width="64" alt="Apple Cookie" title="tastyvanilla:cookie_apple"><br><b>Apple Cookie</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>2.4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 1.6 HP in 0.8 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Apple Cookie** is a food item crafted like a vanilla cookie, with Apple as the flavor.
@@ -20,7 +21,6 @@
    - [Crafting](#crafting)
 2. [Usage](#usage)
    - [Food](#food)
-   - [Animal food](#animal-food)
    - [Composting](#composting)
 3. [Data values](#data-values)
    - [ID](#id)
@@ -40,11 +40,7 @@
 
 ### Food
 
-Eating **Apple Cookie** restores 4 hunger and 2.4 saturation.
-
-### Animal food
-
-Like the vanilla Cookie, Apple Cookie is poisonous to parrots.
+To eat **Apple Cookie**, press and hold use while it is selected in the hotbar. Eating one restores 4 hunger and 2.4 saturation. Like the vanilla Cookie, it is poisonous to parrots.
 
 ### Composting
 
@@ -54,9 +50,9 @@ Placing Apple Cookie into a composter has an 85% chance of raising the compost l
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
+| Name | Identifier | Form | Item tags | Translation key |
 | :--- | :--- | :--- | :--- | :--- |
-| **Apple Cookie** | `tastyvanilla:cookie_apple` | Item | `item.tastyvanilla.cookie_apple` | `#minecraft:parrot_poisonous_food` |
+| **Apple Cookie** | `tastyvanilla:cookie_apple` | Item | `parrot_poisonous_food` | `item.tastyvanilla.cookie_apple` |
 
 ## Navigation
 

@@ -1,17 +1,22 @@
 <table align="right">
 <tr><th colspan="2">Garlic</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="64" alt="Garlic" title="tastyvanilla:garlic"><br><b>Garlic</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/garlic_crop_stage7.png" width="64" alt="Garlic Crop" title="Garlic Crop"><br><b>Garlic Crop</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>3 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>3.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 2.4 HP in 1.2 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
-<tr><th align="left">Tool</th><td>None</td></tr>
-<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Tool</th><td>Any tool</td></tr>
 <tr><th align="left">Blast resistance</th><td>0</td></tr>
+<tr><th align="left">Hardness</th><td>0</td></tr>
+<tr><th align="left">Luminous</th><td>No</td></tr>
+<tr><th align="left">Transparent</th><td>Yes</td></tr>
 <tr><th align="left">Flammable</th><td>No</td></tr>
+<tr><th align="left">Catches fire from lava</th><td>No</td></tr>
+<tr><th align="left">Map color</th><td>7 PLANT</td></tr>
+<tr><th align="left">Note block instrument</th><td>Default (Harp)</td></tr>
 </table>
 
 **Garlic** is a food item that is also used to plant garlic crops, like a vanilla carrot or potato. Garlic crops are planted on farmland and grow more garlic.
@@ -25,12 +30,13 @@
    - [Generated loot](#generated-loot)
    - [Trading](#trading)
 2. [Usage](#usage)
-   - [Farming](#farming)
    - [Food](#food)
-   - [Crafting ingredient](#crafting-ingredient)
+   - [Farming](#farming)
    - [Villagers](#villagers)
-   - [Composting](#composting)
    - [Trading](#trading-1)
+   - [Crafting ingredient](#crafting-ingredient)
+   - [Smelting ingredient](#smelting-ingredient)
+   - [Composting](#composting)
 3. [Seasons](#seasons)
 4. [Data values](#data-values)
    - [ID](#id)
@@ -54,20 +60,24 @@
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Structure | Container | Quantity | Chance |
 | :---: | :--- | :--- | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="tastyvanilla:garlic"> | **Garlic** | Taiga village | House chest | 1-7 | 49.0% |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="tastyvanilla:garlic"> | **Garlic** | Village | Taiga house chest | 1-7 | 49.0% |
 | <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="tastyvanilla:garlic"> | **Garlic** | Shipwreck | Supply chest | 2-8 | 25.7% |
 
 Chance is the chance of finding at least one in a newly generated chest.
 
 ### Trading
 
-The Wandering Trader can sell it as one of his common trades.
+Wandering traders may sell garlic for 1 emerald, as one of their ordinary trades.
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Price | Quantity | Trades in stock |
-| :---: | :--- | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="tastyvanilla:garlic"> | **Garlic** | 1 Emerald | 1 | 12 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="tastyvanilla:garlic"> | Wandering Trader | Ordinary (5.4%) | 1 × Emerald | 1 × Garlic | 12 |
 
 ## Usage
+
+### Food
+
+To eat **Garlic**, press and hold use while it is selected in the hotbar. Eating one restores 3 hunger and 3.6 saturation.
 
 ### Farming
 
@@ -75,27 +85,31 @@ Garlic can be planted on farmland. The crop grows through 8 stages, like wheat o
 
 <table><tr><th>Stage 1</th><th>Stage 2</th><th>Stage 3</th><th>Stage 4</th><th>Stage 5</th><th>Stage 6</th><th>Stage 7</th><th>Stage 8</th></tr><tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/garlic_crop_stage0.png" width="48" alt="Stage 1"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/garlic_crop_stage1.png" width="48" alt="Stage 2"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/garlic_crop_stage2.png" width="48" alt="Stage 3"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/garlic_crop_stage3.png" width="48" alt="Stage 4"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/garlic_crop_stage4.png" width="48" alt="Stage 5"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/garlic_crop_stage5.png" width="48" alt="Stage 6"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/garlic_crop_stage6.png" width="48" alt="Stage 7"></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/block/garlic_crop_stage7.png" width="48" alt="Stage 8"></td></tr></table>
 
-### Food
-
-Eating **Garlic** restores 3 hunger and 3.6 saturation.
-
-### Crafting ingredient
-
-<table><tr><th>Name</th><th>Ingredients</th><th>Recipe</th></tr><tr><td><b><a href="Garlic-Bread">Garlic Dough</a></b></td><td><a href="Flour">Flour</a> + Water Bucket + <a href="Salt">Salt</a> + <a href="Butter">Butter</a> + <a href="Garlic">Garlic</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/flour.png" width="32" alt="Flour" title="Flour"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/water_bucket.png" width="32" alt="Water Bucket" title="Water Bucket"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_garlic.png" width="32" alt="Garlic Dough" title="Garlic Dough"><b>3</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/butter.png" width="32" alt="Butter" title="Butter"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="Garlic"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr><tr><td><b><a href="Roasted-Garlic">Roasted Garlic</a></b></td><td><a href="Garlic">Garlic</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="Garlic"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_roasted_garlic.png" width="32" alt="Roasted Garlic" title="Roasted Garlic"></td></tr><tr><td><i>fuel</i></td></tr></table></td></tr></table>
-
 ### Villagers
 
 Villagers count Garlic as food, worth 1 point like a carrot or potato, so they can share it and breed. Farmer villagers plant Garlic on farmland and harvest the grown crops.
 
+### Trading
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
+| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="tastyvanilla:garlic"> | Farmer (Novice) | 15.4% | 20 × Garlic | 1 × Emerald | 16 | 2 | 0.05 |
+
+### Crafting ingredient
+
+<table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b><a href="Garlic-Bread">Garlic Dough</a></b></td><td><a href="Flour">Flour</a> + Water Bucket + <a href="Salt">Salt</a> + <a href="Butter">Butter</a> + <a href="Garlic">Garlic</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/flour.png" width="32" alt="Flour" title="Flour"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/water_bucket.png" width="32" alt="Water Bucket" title="Water Bucket"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_garlic.png" width="32" alt="Garlic Dough" title="Garlic Dough"><b>3</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/butter.png" width="32" alt="Butter" title="Butter"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="Garlic"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
+
+When crafting, the Water Bucket leaves an empty Bucket in the crafting grid.
+
+### Smelting ingredient
+
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b><a href="Roasted-Garlic">Roasted Garlic</a></b></td><td><a href="Garlic">Garlic</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="Garlic"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_roasted_garlic.png" width="32" alt="Roasted Garlic" title="Roasted Garlic"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Garlic can be cooked in a furnace (10 seconds), in a smoker (5 seconds) or on a campfire (30 seconds), giving 0.35 experience (furnace and smoker only).
+
 ### Composting
 
 Placing Garlic into a composter has a 65% chance of raising the compost level by 1.
-
-### Trading
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/garlic.png" width="32" alt="Garlic" title="tastyvanilla:garlic"> | Farmer (Novice) | 20 Garlic | 1 Emerald | 16 | 2 | 0.05 |
 
 ## Seasons
 
@@ -111,16 +125,16 @@ Out of season it grows according to Serene Seasons' own settings. Without Serene
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Garlic** | `tastyvanilla:garlic` | Item | `item.tastyvanilla.garlic` | `#minecraft:villager_picks_up`<br>`#minecraft:villager_plantable_seeds`<br>`#sereneseasons:autumn_crops`<br>`#sereneseasons:winter_crops` |
-| **Garlic Crop** | `tastyvanilla:garlic_crop` | Block | `block.tastyvanilla.garlic_crop` | `#minecraft:crops`<br>`#minecraft:maintains_farmland`<br>`#sereneseasons:autumn_crops`<br>`#sereneseasons:winter_crops` |
+| Name | Identifier | Form | Block tags | Item tags | Translation key |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Garlic** | `tastyvanilla:garlic` | Item | - | `villager_picks_up`<br>`villager_plantable_seeds`<br>`sereneseasons:autumn_crops`<br>`sereneseasons:winter_crops` | `item.tastyvanilla.garlic` |
+| **Garlic Crop** | `tastyvanilla:garlic_crop` | Block | `crops`<br>`maintains_farmland`<br>`sereneseasons:autumn_crops`<br>`sereneseasons:winter_crops` | - | `block.tastyvanilla.garlic_crop` |
 
 ### Block states
 
 | Name | Default value | Allowed values | Description |
 | :--- | :--- | :--- | :--- |
-| age | 0 | 0 to 7 | The growth stage. 7 is fully grown. |
+| age | 0 | 0, 1, 2, 3, 4, 5, 6, 7 | The growth stage. 7 is fully grown. |
 
 ## Navigation
 

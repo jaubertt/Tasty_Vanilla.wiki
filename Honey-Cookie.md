@@ -1,13 +1,14 @@
 <table align="right">
 <tr><th colspan="2">Honey Cookie</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cookie_honey.png" width="64" alt="Honey Cookie" title="tastyvanilla:cookie_honey"><br><b>Honey Cookie</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>4 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>0.8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 0.53 HP in 0.27 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Honey Cookie** is a food item crafted like a vanilla cookie, with Honey Bottle as the flavor.
@@ -20,7 +21,6 @@
    - [Crafting](#crafting)
 2. [Usage](#usage)
    - [Food](#food)
-   - [Animal food](#animal-food)
    - [Composting](#composting)
 3. [Data values](#data-values)
    - [ID](#id)
@@ -36,15 +36,13 @@
 
 <table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b>Honey Cookie</b></td><td>2 Wheat + Honey Bottle</td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/cookie_honey.png" width="32" alt="Honey Cookie" title="Honey Cookie"><b>8</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/wheat.png" width="32" alt="Wheat" title="Wheat"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/honey_bottle.png" width="32" alt="Honey Bottle" title="Honey Bottle"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/wheat.png" width="32" alt="Wheat" title="Wheat"></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table></td></tr></table>
 
+When crafting, the Honey Bottle leaves an empty Glass Bottle in the crafting grid.
+
 ## Usage
 
 ### Food
 
-Eating **Honey Cookie** restores 4 hunger and 0.8 saturation.
-
-### Animal food
-
-Like the vanilla Cookie, Honey Cookie is poisonous to parrots.
+To eat **Honey Cookie**, press and hold use while it is selected in the hotbar. Eating one restores 4 hunger and 0.8 saturation. Like the vanilla Cookie, it is poisonous to parrots.
 
 ### Composting
 
@@ -54,9 +52,9 @@ Placing Honey Cookie into a composter has an 85% chance of raising the compost l
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
+| Name | Identifier | Form | Item tags | Translation key |
 | :--- | :--- | :--- | :--- | :--- |
-| **Honey Cookie** | `tastyvanilla:cookie_honey` | Item | `item.tastyvanilla.cookie_honey` | `#minecraft:parrot_poisonous_food` |
+| **Honey Cookie** | `tastyvanilla:cookie_honey` | Item | `parrot_poisonous_food` | `item.tastyvanilla.cookie_honey` |
 
 ## Navigation
 

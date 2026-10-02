@@ -1,7 +1,10 @@
 <table align="right">
 <tr><th colspan="2">Goat Milk Bucket</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/goat_milk_bucket.png" width="64" alt="Goat Milk Bucket" title="tastyvanilla:goat_milk_bucket"><br><b>Goat Milk Bucket</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
+<tr><th align="left">Status effects</th><td>Clears all</td></tr>
+<tr><th align="left">Always consumable</th><td>Yes</td></tr>
 <tr><th align="left">Renewable</th><td>Yes</td></tr>
 <tr><th align="left">Stackable</th><td>No</td></tr>
 </table>
@@ -13,7 +16,7 @@
 **Contents**
 
 1. [Obtaining](#obtaining)
-   - [Milking](#milking)
+   - [Harvesting](#harvesting)
 2. [Usage](#usage)
    - [Drinking](#drinking)
    - [Crafting ingredient](#crafting-ingredient)
@@ -27,27 +30,31 @@
 
 ## Obtaining
 
-### Milking
+### Harvesting
 
-Using an empty Bucket on an adult goat gives a Goat Milk Bucket. Goats no longer give the vanilla Milk Bucket.
+Adult goats can be milked by pressing use while looking at them with an empty Bucket, which gives a Goat Milk Bucket. Goats no longer give the vanilla Milk Bucket.
 
 ## Usage
 
 ### Drinking
 
-Drinking a Goat Milk Bucket clears all status effects, like a Milk Bucket, and leaves an empty bucket. It takes 32 game ticks (1.6 seconds).
+To drink a Goat Milk Bucket, press and hold use while it is selected in the hotbar. Drinking it immediately removes all status effects from the player and returns an empty bucket, like a Milk Bucket.
 
 ### Crafting ingredient
 
-Goat Milk Bucket is in the `c:buckets/milk` tag, so it works in recipes that accept any milk: [Butter](Butter). The doughs that need milk take only the vanilla Milk Bucket.
+Goat Milk Bucket is in the `c:buckets/milk` tag, so it works in recipes that take any milk bucket. The doughs that need milk, and vanilla Cake, take only the vanilla Milk Bucket.
+
+<table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b><a href="Butter">Butter</a></b></td><td>Any Milk Bucket + <a href="Salt">Salt</a></td><td><table><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/milk_bucket.png" width="32" alt="Any Milk Bucket" title="Any Milk Bucket"></td><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/salt.png" width="32" alt="Salt" title="Salt"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/butter.png" width="32" alt="Butter" title="Butter"><b>3</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
+
+When crafting, the Milk Bucket leaves an empty Bucket in the crafting grid.
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
+| Name | Identifier | Form | Item tags | Translation key |
 | :--- | :--- | :--- | :--- | :--- |
-| **Goat Milk Bucket** | `tastyvanilla:goat_milk_bucket` | Item | `item.tastyvanilla.goat_milk_bucket` | `#c:buckets/milk` |
+| **Goat Milk Bucket** | `tastyvanilla:goat_milk_bucket` | Item | `c:buckets/milk` | `item.tastyvanilla.goat_milk_bucket` |
 
 ## Navigation
 

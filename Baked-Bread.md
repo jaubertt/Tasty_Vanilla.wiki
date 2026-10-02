@@ -1,14 +1,15 @@
 <table align="right">
 <tr><th colspan="2">Baked Bread</th></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_baked_bread.png" width="64" alt="Bread Dough" title="tastyvanilla:dough_baked_bread"><br><b>Bread Dough</b></td><td align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_baked.png" width="64" alt="Baked Bread" title="tastyvanilla:bread_baked"><br><b>Baked Bread</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>Dough:<br>40 game ticks (2 seconds)<br>Bread:<br>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>Dough: 0<br>Bread: 6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>Dough: 0<br>Bread: 7.2 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>Dough: 2 s (40 ticks)<br>Bread: 1.6 s (32 ticks)</td></tr>
-<tr><th align="left">Status effects</th><td>Dough: Nausea (30 s, 80%)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Bread: Heals 4.8 HP in 2.4 s</td></tr>
+<tr><th align="left">Status effects</th><td>Dough:<br>Nausea (0:30) (80% chance)</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Baked Bread** is a food item made by baking **Bread Dough** in a furnace or smoker.
@@ -37,19 +38,21 @@
 
 <table><tr><th>Name</th><th>Ingredients</th><th>Crafting recipe</th></tr><tr><td><b>Bread Dough</b></td><td><a href="Flour">Flour</a> + Water Bucket</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/flour.png" width="32" alt="Flour" title="Flour"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/vanilla/water_bucket.png" width="32" alt="Water Bucket" title="Water Bucket"></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td rowspan="3">&rarr;</td><td rowspan="3"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_baked_bread.png" width="32" alt="Bread Dough" title="Bread Dough"><b>3</b></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr><tr><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td><td><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/blank.png" width="32" alt=""></td></tr></table><br><i>Shapeless</i></td></tr></table>
 
+When crafting, the Water Bucket leaves an empty Bucket in the crafting grid.
+
 ### Cooking
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_baked.png" width="32" alt="Baked Bread" title="tastyvanilla:bread_baked"> | **Baked Bread** | [Bread Dough](Baked-Bread) | 10 s | 5 s | - | 0.35 |
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Baked Bread</b></td><td><a href="Baked-Bread">Bread Dough</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/dough_baked_bread.png" width="32" alt="Bread Dough" title="Bread Dough"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/bread_baked.png" width="32" alt="Baked Bread" title="Baked Bread"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Bread Dough can be cooked in a furnace (10 seconds) or in a smoker (5 seconds), giving 0.35 experience.
 
 ## Usage
 
 ### Food
 
-**Bread Dough** can be eaten, but restores no hunger or saturation. It has an 80% chance to give Nausea for 30 seconds.
+**Bread Dough** can be eaten by pressing and holding use while it is selected in the hotbar. It plays the drinking animation, and restores no hunger or saturation. It has an 80% chance to give Nausea for 30 seconds.
 
-Eating **Baked Bread** restores 6 hunger and 7.2 saturation.
+To eat **Baked Bread**, press and hold use while it is selected in the hotbar. Eating one restores 6 hunger and 7.2 saturation.
 
 ### Composting
 
@@ -59,10 +62,10 @@ Placing Bread Dough into a composter has a 65% chance of raising the compost lev
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Bread Dough** | `tastyvanilla:dough_baked_bread` | Item | `item.tastyvanilla.dough_baked_bread` | - |
-| **Baked Bread** | `tastyvanilla:bread_baked` | Item | `item.tastyvanilla.bread_baked` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Bread Dough** | `tastyvanilla:dough_baked_bread` | Item | `item.tastyvanilla.dough_baked_bread` |
+| **Baked Bread** | `tastyvanilla:bread_baked` | Item | `item.tastyvanilla.bread_baked` |
 
 ## Navigation
 

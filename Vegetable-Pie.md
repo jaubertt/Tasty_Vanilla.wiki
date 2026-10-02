@@ -1,13 +1,14 @@
 <table align="right">
 <tr><th colspan="2">Vegetable Pie</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/pie_vegetable.png" width="64" alt="Vegetable Pie" title="tastyvanilla:pie_vegetable"><br><b>Vegetable Pie</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>No</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>8 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>9.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 6.4 HP in 3.2 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>No</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Vegetable Pie** is a food item crafted from an egg (any color), Salt, Mushroom (brown or red), Potato and Carrot. Like every Tasty Vanilla pie, it restores 8 hunger.
@@ -39,19 +40,19 @@
 
 ### Food
 
-Eating **Vegetable Pie** restores 8 hunger and 9.6 saturation.
+To eat **Vegetable Pie**, press and hold use while it is selected in the hotbar. Eating one restores 8 hunger and 9.6 saturation.
 
 ### Composting
 
-Placing Vegetable Pie into a composter has a 100% chance of raising the compost level by 1.
+Placing Vegetable Pie into a composter raises the compost level by 1.
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Vegetable Pie** | `tastyvanilla:pie_vegetable` | Item | `item.tastyvanilla.pie_vegetable` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Vegetable Pie** | `tastyvanilla:pie_vegetable` | Item | `item.tastyvanilla.pie_vegetable` |
 
 ## Navigation
 

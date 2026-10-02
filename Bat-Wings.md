@@ -1,14 +1,15 @@
 <table align="right">
 <tr><th colspan="2">Bat Wings</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bat.png" width="64" alt="Bat Wings" title="tastyvanilla:raw_meat_bat"><br><b>Bat Wings</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>1 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>0.6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
-<tr><th align="left">Status effects</th><td>Blindness (5 s, 100%)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 0.4 HP in 0.2 s</td></tr>
+<tr><th align="left">Status effects</th><td>Blindness (0:05)</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Bat Wings** are a food item dropped by bats when killed. They can't be cooked. Eating them gives a short potion effect.
@@ -35,9 +36,7 @@
 
 ### Mob loot
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Mob | Default | Looting I | Looting II | Looting III |
-| :---: | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bat.png" width="32" alt="Bat Wings" title="tastyvanilla:raw_meat_bat"> | Bat | 1 | 1-2 | 1-3 | 1-4 |
+<table><tr><th rowspan="2"></th><th rowspan="2">Mob</th><th colspan="4">Quantity</th></tr><tr><th>Default</th><th>Looting I</th><th>Looting II</th><th>Looting III</th></tr><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bat.png" width="32" alt="Bat Wings" title="tastyvanilla:raw_meat_bat"></td><td>Bat</td><td align="center">1</td><td align="center">1-2</td><td align="center">1-3</td><td align="center">1-4</td></tr></table>
 
 ### Generated loot
 
@@ -51,21 +50,21 @@ Chance is the chance of finding at least one in a newly generated chest.
 
 ### Food
 
-Eating **Bat Wings** restores 1 hunger and 0.6 saturation. It gives Blindness for 5 seconds.
+To eat **Bat Wings**, press and hold use while it is selected in the hotbar. Eating one restores 1 hunger and 0.6 saturation. It gives Blindness for 5 seconds.
 
 ### Trading
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bat.png" width="32" alt="Bat Wings" title="tastyvanilla:raw_meat_bat"> | Cleric (Expert) | 4 Bat Wings | 1 Emerald | 12 | 30 | 0.05 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Villager | Probability | Villager wants | Player receives | Trades in stock | Villager experience | Price multiplier |
+| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/raw_meat_bat.png" width="32" alt="Bat Wings" title="tastyvanilla:raw_meat_bat"> | Cleric (Expert) | 40% | 4 × Bat Wings | 1 × Emerald | 12 | 30 | 0.05 |
 
 ## Data values
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Bat Wings** | `tastyvanilla:raw_meat_bat` | Item | `item.tastyvanilla.raw_meat_bat` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Bat Wings** | `tastyvanilla:raw_meat_bat` | Item | `item.tastyvanilla.raw_meat_bat` |
 
 ## Navigation
 

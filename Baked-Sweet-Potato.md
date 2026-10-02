@@ -1,13 +1,14 @@
 <table align="right">
 <tr><th colspan="2">Baked Sweet Potato</th></tr>
 <tr><td colspan="2" align="center"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_baked_sweet_potato.png" width="64" alt="Baked Sweet Potato" title="tastyvanilla:food_baked_sweet_potato"><br><b>Baked Sweet Potato</b></td></tr>
-<tr><th align="left">Rarity</th><td>Common</td></tr>
-<tr><th align="left">Renewable</th><td>Yes</td></tr>
-<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
+<tr><th align="left">Rarity tier</th><td>Common</td></tr>
+<tr><th align="left">Consumption time</th><td>32 game ticks (1.6 seconds)</td></tr>
 <tr><th align="left">Hunger</th><td>5 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_half.png" width="18" alt=""></td></tr>
 <tr><th align="left">Saturation</th><td>6 <img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""><img src="https://raw.githubusercontent.com/wiki/jaubertt/Tasty_Vanilla/images/food_full.png" width="18" alt=""></td></tr>
-<tr><th align="left">Consumption time</th><td>1.6 s (32 ticks)</td></tr>
+<tr><th align="left">Saturation boost</th><td>Heals 4 HP in 2 s</td></tr>
 <tr><th align="left">Always consumable</th><td>No</td></tr>
+<tr><th align="left">Renewable</th><td>Yes</td></tr>
+<tr><th align="left">Stackable</th><td>Yes (64)</td></tr>
 </table>
 
 **Baked Sweet Potato** is a food item made by cooking Sweet Potato in a furnace, smoker or campfire.
@@ -33,15 +34,15 @@
 
 ### Cooking
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Ingredient | Furnace | Smoker | Campfire | Experience |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_baked_sweet_potato.png" width="32" alt="Baked Sweet Potato" title="tastyvanilla:food_baked_sweet_potato"> | **Baked Sweet Potato** | [Sweet Potato](Sweet-Potato) | 10 s | 5 s | 30 s | 0.35 |
+<table><tr><th>Name</th><th>Ingredients</th><th>Smelting recipe</th></tr><tr><td><b>Baked Sweet Potato</b></td><td><a href="Sweet-Potato">Sweet Potato</a> + Any fuel</td><td><table><tr><td><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/sweet_potato.png" width="32" alt="Sweet Potato" title="Sweet Potato"></td><td rowspan="2">&rarr;</td><td rowspan="2"><img src="https://raw.githubusercontent.com/jaubertt/Tasty_Vanilla/26.2/src/main/resources/assets/tastyvanilla/textures/item/food_baked_sweet_potato.png" width="32" alt="Baked Sweet Potato" title="Baked Sweet Potato"></td></tr><tr><td><i>Any fuel</i></td></tr></table></td></tr></table>
+
+Sweet Potato can be cooked in a furnace (10 seconds), in a smoker (5 seconds) or on a campfire (30 seconds), giving 0.35 experience (furnace and smoker only).
 
 ## Usage
 
 ### Food
 
-Eating **Baked Sweet Potato** restores 5 hunger and 6 saturation.
+To eat **Baked Sweet Potato**, press and hold use while it is selected in the hotbar. Eating one restores 5 hunger and 6 saturation.
 
 ### Composting
 
@@ -51,9 +52,9 @@ Placing Baked Sweet Potato into a composter has an 85% chance of raising the com
 
 ### ID
 
-| Name | Identifier | Form | Translation key | Tags |
-| :--- | :--- | :--- | :--- | :--- |
-| **Baked Sweet Potato** | `tastyvanilla:food_baked_sweet_potato` | Item | `item.tastyvanilla.food_baked_sweet_potato` | - |
+| Name | Identifier | Form | Translation key |
+| :--- | :--- | :--- | :--- |
+| **Baked Sweet Potato** | `tastyvanilla:food_baked_sweet_potato` | Item | `item.tastyvanilla.food_baked_sweet_potato` |
 
 ## Navigation
 

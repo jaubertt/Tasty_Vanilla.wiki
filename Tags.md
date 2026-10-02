@@ -266,7 +266,7 @@ Mobs can't spawn inside these.
 
 ## Villager trade tags
 
-The new trades are added to vanilla's `minecraft:<profession>/level_<n>` villager trade tags and to `minecraft:wandering_trader/common`. A data pack can remove them from those tags. See [Villager Trades](Trading).
+The new trades are added to vanilla's `minecraft:<profession>/level_<n>` villager trade tags and to `minecraft:wandering_trader/common`. A data pack can remove them from those tags. See [Trading](Trading).
 
 ## Serene Seasons tags
 
