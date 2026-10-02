@@ -56,7 +56,7 @@ Mix Flour with water or milk and the other ingredients to make a **dough**, then
 
 ## Jams
 
-Craft **Glass Jars** from glass (7 Glass in a U shape makes 7 jars). Six berries, two Sugar or Honey Bottles and a jar make a **Mash**. Cook the mash in a furnace or smoker and it becomes **Jam**: a sweet drink that fills 4 drumsticks, cures Poison like honey, and gives you the jar back.
+Craft **Glass Jars** from glass (7 Glass in a U shape makes 7 jars). Six berries, two Sugar or Honey Bottles and a jar make a **Mash**. Cook the mash in a furnace or smoker and it becomes **[Jam](Jam)**: a sweet drink that fills 4 drumsticks, cures Poison like honey, and gives you the jar back.
 
 ## Cooking
 

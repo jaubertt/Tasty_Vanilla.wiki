@@ -33,7 +33,7 @@
 - [Raspberries](Raspberries)
 - [Strawberry](Strawberry)
 - [White Currants](White-Currants)
-- [Sweet Berry Jam](Sweet-Berry-Jam)
+- [Jam](Jam)
 
 </details>
 
